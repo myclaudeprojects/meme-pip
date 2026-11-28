@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-11-28 12:37:35 EST",
- "generated_ts": 1795887455139,
+ "generated_et": "2026-11-28 12:45:06 EST",
+ "generated_ts": 1795887906943,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -29,28 +29,28 @@
   "chain": "arbitrum",
   "eth": 0.001611460177629799,
   "usdc": 11.751623,
-  "eth_usd": 2.655807232247231,
-  "btc_price": 59428.17812926301,
+  "eth_usd": 2.6548242415388765,
+  "btc_price": 59393.115467933894,
   "btc_price_src": "gmx_tickers",
   "positions": [
    {
     "market": "BTC/USD",
     "side": "long",
     "size_usd": 19000.0,
-    "collateral_usd": 942.2448997992706,
-    "leverage": 20.164609014118973,
+    "collateral_usd": 942.2721856036285,
+    "leverage": 20.16402509836202,
     "entry": 61404.481434791334,
-    "mark": 59428.17812926301,
-    "liq": 58734.55994347194,
-    "pnl_usd": -621.2230151730555,
-    "pnl_pct": -65.93010111335138,
+    "mark": 59393.115467933894,
+    "liq": 58734.66032784381,
+    "pnl_usd": -632.1305796265914,
+    "pnl_pct": -67.08577301596168,
     "key": "0x753F9f099f5d012218932f75bdBE5A567B2Cab9A:0x47c031236e19d024b42f8AE6780E44A573170703:0xaf88d065e77c8cC2239327C5EDb3A432268e5831:true"
    }
   ],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 70.405,
+  "So11111111111111111111111111111111111111112": 70.335,
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 1.176e-05,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9993,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.008491,
@@ -82,13 +82,13 @@
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
-   "mc": 184033334095,
+   "mc": 184033248463,
    "pair": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
    "dex": "pancakeswap"
   },
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": {
    "symbol": "ANTFUN",
-   "mc": 16028958,
+   "mc": 16028957,
    "pair": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
    "dex": "meteora"
   },
@@ -100,13 +100,13 @@
   },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 243061,
+   "mc": 243013,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
    "symbol": "RAY",
-   "mc": 344960782,
+   "mc": 344449745,
    "pair": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
    "dex": "raydium"
   },
@@ -124,13 +124,13 @@
   },
   "AQDy2eb6uqJLfj4kyX3uFvWLdv6X9WuZX2t9PS51SaXo": {
    "symbol": "HEYAMIKO",
-   "mc": 1114975053,
+   "mc": 1117820285,
    "pair": "AimhV5vMU6kG3zdied585L4Yt4ckn29ETre1v2ijZ1XK",
    "dex": "raydium"
   },
   "ShitJuMfPKCQU7LedLERFYapDta7CCdKExPWX2gETRH": {
    "symbol": "SHIT",
-   "mc": 1296371830,
+   "mc": 1296371997,
    "pair": "HtNfUbDaBamCBPWCFiESkXpewvwVLkwrSWRjjV8FNT7i",
    "dex": "raydium"
   },
@@ -193,12 +193,6 @@
    "mc": 5721880,
    "pair": "EkpbWmPzrzFsv2xkJRdvWs61aRuDBVdrJK7WQmctBFnB",
    "dex": "raydium"
-  },
-  "BHpzYcTw92nRCqwtKtJ6zwj2LmYpKKyMvKphU9EqVVei": {
-   "symbol": "Alien Inu",
-   "mc": null,
-   "pair": "CdynovnkDFR3yHRq3FuBSwkaBsReuTKUEEr2UcPYrEMG",
-   "dex": "pumpfun"
   },
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": {
    "symbol": "AVGO",
@@ -271,6 +265,12 @@
    "mc": null,
    "pair": "F5QNr4W1nqer12ksDnMrJL5zMdDYUQeVANFmmUMV6nhF",
    "dex": "pumpswap"
+  },
+  "BHpzYcTw92nRCqwtKtJ6zwj2LmYpKKyMvKphU9EqVVei": {
+   "symbol": "Alien Inu",
+   "mc": null,
+   "pair": "CdynovnkDFR3yHRq3FuBSwkaBsReuTKUEEr2UcPYrEMG",
+   "dex": "pumpfun"
   },
   "kTMiuYFR6sGVfWXwQfosT8qg2GCdNZjaMxwXooZubyT": {
    "symbol": "CSI",
