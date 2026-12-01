@@ -2518,5 +2518,145 @@
     "type": "concept",
     "front": "What is the purpose of confirmations, and what information is required on them?",
     "back": "Broker-dealers must provide trade confirmations to document the terms of purchase and sale transactions. Confirmations are required at or before completion of a transaction, meaning no later than the settlement date. Required information includes the broker-dealer's name and address; whether the trade was a purchase or sale; a complete description of the security, including identity, number, and price; trade date and settlement date; the time of the trade or a statement that the time is available upon request; delivery and payment instructions; capacity of the broker-dealer (agent or principal); commission if agent, or mark-up or mark-down if principal; the market where the trade was effected; any payment for order flow; whether the firm is a market maker in the security; and any control relationships. The confirmation also states whether the firm is a SIPC member. Mutual fund confirmations with front-end loads must show the entire sales load in percentage format, even if zero, plus a breakpoint-discount alert. MSRB Rule G-15 adds municipal-specific items such as yield to worst, call and put features, accrued interest, and AMT status. Unlike order tickets, confirmations must show commission or mark-up/mark-down, the firm's address, and capacity, but they do not show solicited or unsolicited status or whether the trade was discretionary. Confirmations may also be sent to a third party if requested in writing."
+  },
+  {
+    "id": "ch19-term-01",
+    "chapter": 19,
+    "type": "term",
+    "front": "Stopping stock",
+    "back": "An NYSE courtesy from the designated market maker to a public customer. The DMM guarantees a specific price for the order, and the customer is free to hunt for something better elsewhere. If nothing better turns up, the order fills at the guaranteed price. Example: a DMM stops 100 shares of DEF at 10.75; the customer comes back and gets 10.75 if no cheaper offer is found."
+  },
+  {
+    "id": "ch19-term-02",
+    "chapter": 19,
+    "type": "term",
+    "front": "Registered market maker",
+    "back": "A firm registered with FINRA to make two-sided quotes in Nasdaq and OTC stocks. It must stand ready to buy at its bid and sell at its ask, firm for at least one round lot, throughout regular hours (9:30 a.m. to 4 p.m. ET), and must refresh its quote after each execution. Any number of market makers may quote a Nasdaq stock. They may not collude on prices, accept payment from the issuer to make a market, or back away from a firm quote. Level 3 subscribers are the ones who can enter or change quotes."
+  },
+  {
+    "id": "ch19-term-03",
+    "chapter": 19,
+    "type": "term",
+    "front": "NBBO",
+    "back": "National Best Bid and Offer: the highest bid and lowest ask available anywhere in the market, with the shares offered at each. This is the inside market and is what Level 1 displays. The gap between the two is the spread; a narrow spread means an active market. Customers sell at the best bid and buy at the best ask, and Reg NMS bars executing at a price worse than the NBBO."
+  },
+  {
+    "id": "ch19-term-04",
+    "chapter": 19,
+    "type": "term",
+    "front": "Best execution",
+    "back": "The FINRA duty to seek the most favorable terms reasonably available for a customer order, whether the firm acts as agent or principal. Relevant factors are order size, the stock's trading traits, access to accurate market information and technology, and the cost and difficulty of executing in a given market. Both the routing and the executing firm owe it. Firms must review execution quality at least quarterly. Investment advisers face a stricter fiduciary standard: the best price, not just a reasonable one."
+  },
+  {
+    "id": "ch19-term-05",
+    "chapter": 19,
+    "type": "term",
+    "front": "Locate requirement",
+    "back": "A Reg SHO rule: before a short sale, the broker-dealer must identify where the shares can be borrowed so they can be delivered on settlement date, and record that in the customer file. Appearing on an easy-to-borrow list updated within the prior 24 hours satisfies it. It exists to stop naked short selling and fails to deliver; any fail must be closed out by buying the shares."
+  },
+  {
+    "id": "ch19-term-06",
+    "chapter": 19,
+    "type": "term",
+    "front": "Bona fide quote",
+    "back": "A quote or reported trade the firm genuinely believes is legitimate and is ready to honor at the stated price and terms. Fictitious or non-genuine quotes, trades, and offers may not be published in any form. It sits alongside the bans on disruptive quoting, paying to influence a price, and spoofing (flashing a quote with no intent to trade)."
+  },
+  {
+    "id": "ch19-term-07",
+    "chapter": 19,
+    "type": "term",
+    "front": "Consolidated Quotation System",
+    "back": "In the book's reporting summary, CQS is the system tied to NYSE-listed stock trades, with a 10-second reporting window (the body text calls this facility the Consolidated Tape). A trade reported late carries the SLD tag, meaning slightly delayed and out of sequence. Nasdaq and OTC equities go to the FINRA/Nasdaq Trade Reporting Facility, also within 10 seconds. The reported price excludes commissions and mark-ups."
+  },
+  {
+    "id": "ch19-term-08",
+    "chapter": 19,
+    "type": "term",
+    "front": "Inferior price",
+    "back": "A price worse for the customer than one available elsewhere: higher for a buyer, lower for a seller. Filling an order at an inferior price relative to a protected quote is a trade-through, which Reg NMS prohibits. The book also uses the word in its limit-order priority discussion, where price ranks first, then time, then size."
+  },
+  {
+    "id": "ch19-term-09",
+    "chapter": 19,
+    "type": "term",
+    "front": "Dark pool",
+    "back": "A private alternative trading system where institutions trade large blocks anonymously, with no quotes published to the public or other participants. Anonymity limits the price disruption that known big players would cause. A dark pool is not required to register as an exchange but must register as a broker-dealer under SEC and FINRA oversight. The book says there are 50-plus, and up to about 20 percent of NMS trades go through ATSs."
+  },
+  {
+    "id": "ch19-term-10",
+    "chapter": 19,
+    "type": "term",
+    "front": "Trade through",
+    "back": "Executing a customer order at a price worse than the best protected quote shown by another trading center, which violates the Reg NMS Order Protection Rule. Example: the NBBO is 37.52 to 37.59 and a market buy fills at 37.60 elsewhere. The correct fill was 37.59, so routing the order away to get a worse price is the violation."
+  },
+  {
+    "id": "ch19-concept-01",
+    "chapter": 19,
+    "type": "concept",
+    "front": "How do Nasdaq-listed stocks differ from OTC securities?",
+    "back": "Nasdaq is an electronic exchange (no floor, no floor brokers) with listing standards. Its stocks are NMS securities, and competing market makers negotiate quotes with no cap on how many can quote one stock. OTC securities are unlisted and trade on OTC Link through OTC Markets Group tiers: OTCQX, OTCQB, and Pink. A market maker must file Form 211 with FINRA before an OTC stock first quotes; others may join after 30 days of trading. By contrast, the NYSE is an auction market with one DMM per stock."
+  },
+  {
+    "id": "ch19-concept-02",
+    "chapter": 19,
+    "type": "concept",
+    "front": "How do Pink markets, grey markets, and dark pools differ?",
+    "back": "Pink is the bottom OTC Markets Group tier: no financial minimums, audited statements not required, two-sided quotes not required, very high risk. Grey is not a tier but an unofficial market: a stock with no published quotes for four straight trading sessions, highly illiquid. A dark pool is a private institutional ATS where block orders match with no public quotes."
+  },
+  {
+    "id": "ch19-concept-03",
+    "chapter": 19,
+    "type": "concept",
+    "front": "How does an unexecutable customer limit order affect a market maker's quote?",
+    "back": "A buy limit below the offer, or a sell limit above the bid, cannot fill, so it rests on the limit order book and is added to the market maker's quote and size. Example: inside market is 50.64 to 50.66, and a buy limit at 50.65 arrives. The inside bid improves to 50.65, so the market is now 50.65 to 50.66. The Limit Order Display Rule requires showing these orders. Exceptions: marketable orders, orders the customer asked not to display, odd lots, and blocks (over 10,000 shares or 200,000 dollars)."
+  },
+  {
+    "id": "ch19-concept-04",
+    "chapter": 19,
+    "type": "concept",
+    "front": "What are the time-sensitive order types and when does each execute?",
+    "back": "Day: expires at the close if unfilled. GTC: stays until filled or cancelled, subject to the firm's maximum. MOC: aims for the last price of the day, with entry cutoffs of 3:45 p.m. on NYSE and 3:50 p.m. on Nasdaq. FOK: fill everything immediately or cancel. IOC: fill what you can immediately, cancel the remainder. AON: fill the whole order in one trade, no deadline, lowest priority, not accepted on NYSE. OCO: two orders, and if one fills the other cancels. Not held: the broker picks the timing, and it is still not discretionary. Immediate types are FOK and IOC; over-time types are AON and GTC."
+  },
+  {
+    "id": "ch19-concept-05",
+    "chapter": 19,
+    "type": "concept",
+    "front": "What triggers trading halts, and what rules apply?",
+    "back": "News halts: the exchange (or FINRA for unlisted stocks) pauses trading so news can be absorbed, usually under an hour. Market-wide circuit breakers use the S&P 500's prior close. Level 1: down 7 percent before 3:25 p.m., 15-minute halt. Level 2: down 13 percent before 3:25 p.m., 15-minute halt. Each can occur once a day. Level 3: down 20 percent at any time, trading stops for the day. Limit Up-Limit Down: if quotes stay outside the price bands (around a five-minute average) after a 15-second limit state, that stock halts for five minutes. The SEC may suspend a stock for up to 10 days. During halts firms may still take orders, but nothing executes until trading resumes."
+  },
+  {
+    "id": "ch19-concept-06",
+    "chapter": 19,
+    "type": "concept",
+    "front": "Where are orders placed relative to the market price, and why?",
+    "back": "Below the market (BLiSS): buy limits and sell stops. Above the market (SLoBS): sell limits and buy stops. Limits execute at the first price at or better than the limit. Stops are triggered at the stop price and become market orders, so the fill may be worse than the stop. Stop limits become limit orders once triggered, so they may not fill. Example: with the stock at 50, buying at 45 needs a buy limit; buying at 60 if it gets there needs a buy stop. Stops guard profits or cap losses; a buy stop caps loss on a short."
+  },
+  {
+    "id": "ch19-concept-07",
+    "chapter": 19,
+    "type": "concept",
+    "front": "What must an order memorandum show?",
+    "back": "The account, the security and symbol, the time received, the time of entry, the price or special instructions (such as AON, FOK, DNR), whether it was discretionary, whether it was solicited or unsolicited, every representative responsible for the account, anyone else who entered or accepted the order, and any other terms. Orders are marked buy, sell long, or sell short (buy to cover when closing a short). It is prepared before execution and kept even if the order never executes. Changing the account name or ownership before execution needs written approval from a registered principal. A supervisor approves promptly after execution. A voicemail order must be reconfirmed by phone."
+  },
+  {
+    "id": "ch19-concept-08",
+    "chapter": 19,
+    "type": "concept",
+    "front": "What are the best execution and order routing rules?",
+    "back": "Both the routing firm and the executing firm owe best execution, with quality reviewed at least quarterly. Interpositioning, adding a third party between the customer and the market, is a violation unless the customer gets a better result. Under Reg NMS the Order Protection Rule bars trade-throughs and requires routing to the best price. Splitting a large order to fill it is allowed, but trade shredding to earn more is prohibited. Paying for order flow is allowed, but it cannot override the duty to get the customer the best terms. Soft dollars are allowed when the research or services have real value and are disclosed."
+  },
+  {
+    "id": "ch19-concept-09",
+    "chapter": 19,
+    "type": "concept",
+    "front": "What alternatives do firms have for executing orders?",
+    "back": "For a listed stock: the primary exchange, another or regional exchange, or a third market maker. For a Nasdaq or OTC stock: a market maker in that stock. Orders, especially limits, may also go to an ECN, which matches orders electronically, or to another ATS such as a dark pool. A firm may also fill the order from its own inventory, called internalization, and earn a mark-up or mark-down. Regional exchanges and market makers may pay for order flow. The SEC sets no required execution time, but firms advertising speed must not mislead."
+  },
+  {
+    "id": "ch19-concept-10",
+    "chapter": 19,
+    "type": "concept",
+    "front": "Which system receives each trade report, and how fast?",
+    "back": "NYSE stocks: the Consolidated Tape (CQS in the book's chart), 10 seconds, with SLD marking a late report. Nasdaq and OTC equities: the FINRA/Nasdaq TRF, 10 seconds. Corporate bonds, Treasuries, agencies over one year, and securitized products: TRACE, 15 minutes, with both sides reporting. TRACE does not take municipals, money market securities, or foreign sovereign debt. Municipal trades: RTRS within 15 minutes, then public through EMMA. The SEC has approved a one-minute standard, expected to take effect around early 2026. Fourth-market trades are not reported."
   }
 ]
