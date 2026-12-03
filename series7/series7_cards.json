@@ -2658,5 +2658,285 @@
     "type": "concept",
     "front": "Which system receives each trade report, and how fast?",
     "back": "NYSE stocks: the Consolidated Tape (CQS in the book's chart), 10 seconds, with SLD marking a late report. Nasdaq and OTC equities: the FINRA/Nasdaq TRF, 10 seconds. Corporate bonds, Treasuries, agencies over one year, and securitized products: TRACE, 15 minutes, with both sides reporting. TRACE does not take municipals, money market securities, or foreign sovereign debt. Municipal trades: RTRS within 15 minutes, then public through EMMA. The SEC has approved a one-minute standard, expected to take effect around early 2026. Fourth-market trades are not reported."
+  },
+  {
+    "id": "ch20-term-01",
+    "chapter": 20,
+    "type": "term",
+    "front": "Mark to the market",
+    "back": "The end-of-day recalculation of a margin account so that gains and losses show up in its equity. Each day the firm compares the new equity with the Reg T amount (50%) and with minimum maintenance (25% of long market value, 30% of short market value) to decide the account's status: excess equity, restricted, or maintenance call. Firms must make sure equity is sufficient at the end of each day, and many set house minimums stricter than FINRA's."
+  },
+  {
+    "id": "ch20-term-02",
+    "chapter": 20,
+    "type": "term",
+    "front": "Excess equity",
+    "back": "Equity above the Reg T requirement, which is 50% of the current market value of the position (long or short). Excess equity is what creates SMA. Example: short positions worth $60,000 with $40,000 of equity have a Reg T figure of $30,000, so $10,000 of excess equity and $10,000 of SMA. After the opening trade, Reg T works as a benchmark for measuring excess equity, not just as an initial deposit."
+  },
+  {
+    "id": "ch20-term-03",
+    "chapter": 20,
+    "type": "term",
+    "front": "Purchasing power",
+    "back": "The buying power an account draws from its SMA, which is a line of credit. Each $1 of SMA buys up to $2 of securities (2:1) but lets the customer withdraw only $1 of cash (1:1). Either use raises the debit balance by the full purchase or withdrawal, and it cannot push equity below minimum maintenance. Example: $1,000 of SMA buys $2,000 of stock, moving LMV from $12,000 to $14,000 and the debit from $5,000 to $7,000. Leverage cuts both ways: $20,000 of stock bought with $10,000 borrowed that rises 25% lifts equity from $10,000 to $15,000, a 50% gain."
+  },
+  {
+    "id": "ch20-term-04",
+    "chapter": 20,
+    "type": "term",
+    "front": "SRO minimum",
+    "back": "FINRA's initial margin floor, which overrides Reg T on trades under $4,000. Long purchase: deposit $2,000 or 100% of the price, whichever is less. Short sale: deposit $2,000 even if that is more than the full price. Above $4,000, Reg T's 50% governs. Example: a $3,200 long purchase would need $1,600 under Reg T, but FINRA requires $2,000. Exempt securities (Treasuries, munis) skip Reg T and follow SRO rules. House requirements can be stricter than the SRO's, never looser."
+  },
+  {
+    "id": "ch20-term-05",
+    "chapter": 20,
+    "type": "term",
+    "front": "Restricted",
+    "back": "The status of a margin account whose equity is below the Reg T requirement (50%) but not below minimum maintenance (25% long, 30% short). There is no call for more equity and normal trading is allowed, but a sale must send at least 50% of the proceeds toward the debit balance. Example: LMV $9,000 and debit $5,000 give equity of $4,000, which sits between the $2,250 maintenance level and the $4,500 Reg T level."
+  },
+  {
+    "id": "ch20-term-06",
+    "chapter": 20,
+    "type": "term",
+    "front": "Minimum maintenance",
+    "back": "The least equity that must stay in the account: 25% of long market value in a long account, 30% of short market value in a short account. Falling below it triggers a maintenance call, sized to restore minimum maintenance (not Reg T). Example: $80,000 of long stock requires $20,000 of equity, so equity of $18,000 means a $2,000 call. Firms may impose higher house levels. It is checked every day when the account is marked to the market."
+  },
+  {
+    "id": "ch20-term-07",
+    "chapter": 20,
+    "type": "term",
+    "front": "Maintenance market value (aka market value of maintenance)",
+    "back": "The market value at which a maintenance call is triggered. Long account: debit balance divided by 0.75; with a $5,000 debit, a call comes if the long securities fall below about $6,667. Short account: credit balance divided by 1.3, the highest the short market value can climb before a call; with a $120,000 credit balance the limit is $92,307.69. Fluctuating prices don't change the debit or credit balance, so these thresholds hold until the customer acts."
+  },
+  {
+    "id": "ch20-term-08",
+    "chapter": 20,
+    "type": "term",
+    "front": "Marginable securities",
+    "back": "Securities that can be bought on margin and also used as collateral instead of cash. At the 50% Reg T rate, $2 of marginable securities stands in for $1 of cash. Included: exchange-listed stocks, FRB-approved OTC stocks, bonds, closed-end funds, ETFs, and LEAPS with more than nine months to expiration. Mutual funds can't be bought on margin but become usable as collateral after being held 30 days. Most options must be paid in full; premium from selling a covered call reduces the margin deposit."
+  },
+  {
+    "id": "ch20-term-09",
+    "chapter": 20,
+    "type": "term",
+    "front": "Day trading",
+    "back": "Opening and closing the same position in the same trading day. A customer with four or more day trades within five business days is a pattern day trader (PDT). Under the legacy rules a PDT must keep at least $25,000 of equity at all times and gets day-trading buying power of 4 times maintenance margin excess (equity minus the minimum maintenance requirement). The book notes FINRA's new intraday margin framework, effective June 4, 2026, replaces this for firms that have transitioned, with a transition deadline of October 20, 2027."
+  },
+  {
+    "id": "ch20-term-10",
+    "chapter": 20,
+    "type": "term",
+    "front": "Portfolio margin",
+    "back": "An alternative way (FINRA Rule 4210) to set margin based on the greatest projected loss across the positions in a securities class or product group, using pricing conditions and market volatility instead of fixed percentages. It reduces requirements when hedging strategies are used. Firms may offer it only with real-time, intraday monitoring systems. Requirements are generally lower than under standard methods, so customers get more leverage and buying power, along with more risk. It suits sophisticated investors."
+  },
+  {
+    "id": "ch20-concept-01",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How do SRO minimum requirements affect Reg T when a margin position is opened?",
+    "back": "Initial margin is the greater of Reg T (50%) or the FINRA minimum, and FINRA controls below $4,000. Long: $2,000 or the full price, whichever is less. Short: a flat $2,000. Above $4,000, Reg T governs. Examples: long 200 shares at $14 ($2,800) needs $2,000; long 100 shares at $18 ($1,800) needs $1,800; short 100 shares at $8 needs $2,000; long 600 shares at $8 ($4,800) needs $2,400; short 500 shares at $14 ($7,000) needs $3,500. After the opening trade, Reg T becomes the benchmark for excess equity."
+  },
+  {
+    "id": "ch20-concept-02",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How do you set up long and short margin accounts?",
+    "back": "Draw a T-chart that balances like a balance sheet. Long: LMV on the left with the debit balance (DR) and equity (EQ) on the right, where EQ = LMV minus DR. Short: the credit balance (CR) on the left with the short market value (SMV) and EQ on the right, where EQ = CR minus SMV, and CR = SMV plus the equity deposited. Market moves never change DR or CR; only customer actions do. Long: buy $10,000 gives DR $5,000, EQ $5,000. Buy $3,000 gives EQ $2,000 (FINRA minimum), DR $1,000. Short $80,000 gives EQ $40,000, CR $120,000. Short $2,500 gives EQ $2,000, CR $4,500. Track Reg T (50%) and maintenance (25% long, 30% short) beside the chart."
+  },
+  {
+    "id": "ch20-concept-03",
+    "chapter": 20,
+    "type": "concept",
+    "front": "What is the difference between excess equity and SMA?",
+    "back": "Excess equity is a current snapshot: equity minus the Reg T requirement. SMA is a running credit line that excess equity creates and that then stays put. SMA equals the greater of today's excess equity or the previous SMA balance, so it rises with prices but doesn't fall with them; only using it (buying securities or withdrawing cash) reduces it. Example: LMV $12,000, DR $5,000 gives equity $7,000, Reg T $6,000, excess equity and SMA of $1,000. If LMV then falls to $9,000, equity of $4,000 is below Reg T of $4,500, so there is no excess equity, yet SMA stays $1,000 (possibly unusable if it would cause a call)."
+  },
+  {
+    "id": "ch20-concept-04",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How does using SMA to buy or borrow affect a long margin account?",
+    "back": "SMA is borrowed money, so every use increases the debit by the full amount. Buying: $1 of SMA buys up to $2 of securities. Example: $1,000 of SMA buys $2,000, so LMV goes $12,000 to $14,000, DR $5,000 to $7,000, equity stays $7,000, and excess equity and SMA fall to $0. Cash: SMA is withdrawn 1:1; withdrawing $1,000 leaves LMV at $12,000, DR at $6,000, equity at $6,000. Other SMA rules: it can't be used if that breaks minimum maintenance; cash deposits, dividends and interest add dollar for dollar; a sale adds 50% of the proceeds."
+  },
+  {
+    "id": "ch20-concept-05",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How is equity calculated in a short account after the stock rises or falls?",
+    "back": "EQ = CR minus SMV, and CR doesn't change when the price moves. A price drop shrinks SMV and raises equity (good for the short seller); a rise lowers equity dollar for dollar. Example: CR $120,000, SMV $80,000, EQ $40,000. If the stock falls to $75,000 SMV, EQ is $45,000, Reg T is $37,500, so excess equity and SMA are $7,500. Quiz case: 200 shares shorted at $80 means SMV $16,000, EQ $8,000, CR $24,000. If the stock rises $10, equity falls $2,000 (200 x $10) and CR stays $24,000. Interest accrues on open shorts even if the stock is halted or delisted."
+  },
+  {
+    "id": "ch20-concept-06",
+    "chapter": 20,
+    "type": "concept",
+    "front": "What rules apply to restricted accounts?",
+    "back": "A restricted account has equity between minimum maintenance and Reg T. It can trade normally and gets no call. When stock is sold, at least 50% of the proceeds must be applied to the debit; if nothing is withdrawn, the full sale amount lowers the debit and 50% of it is credited to SMA. Example: LMV $9,000, DR $5,000, SMA $1,000. Selling $500 gives LMV $8,500, DR $4,500, equity still $4,000, SMA $1,250. Withdrawing the $250 raises the debit by $250 and cuts SMA by $250. SMA can be used only as far as no maintenance call results."
+  },
+  {
+    "id": "ch20-concept-07",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How do you compute the market value of maintenance, and how is a maintenance call met?",
+    "back": "Long: DR divided by 0.75 (DR $5,000 gives $6,667). Short: CR divided by 1.3 (CR $24,000 gives $18,461.54; CR $120,000 gives $92,307.69). Example call: LMV falls to $6,000 with DR $5,000, so equity is $1,000 against a $1,500 requirement, a $500 call, and SMA can't be used. Meet it with cash of $500, marginable securities worth 4/3 of the call (about $667), or a firm sell-out of 4 times the call ($2,000), applied to the debit. Firms can sell without contacting the customer, and the customer has no right to an extension and owes any shortfall. Losses can exceed the amount deposited."
+  },
+  {
+    "id": "ch20-concept-08",
+    "chapter": 20,
+    "type": "concept",
+    "front": "How do you compute combined equity in a margin account with long and short positions?",
+    "back": "Combined EQ = (LMV + CR) minus (SMV + DR). Minimum maintenance is 25% of LMV plus 30% of SMV. Example: LMV $30,000, SMV $40,000, DR $10,000, CR $50,000. Combined EQ = ($30,000 + $50,000) - ($40,000 + $10,000) = $30,000. Maintenance = (25% x $30,000) + (30% x $40,000) = $7,500 + $12,000 = $19,500. Equity of $30,000 is above that, so there is no call."
+  },
+  {
+    "id": "ch20-concept-09",
+    "chapter": 20,
+    "type": "concept",
+    "front": "Which securities are and are not marginable?",
+    "back": "Can be bought on margin: exchange-listed stocks (NYSE, Nasdaq), FRB-approved OTC stocks, bonds, closed-end funds, ETFs, and LEAPS with more than nine months until expiration. Cannot: IPOs for the first 30 days after the effective date, OTC stocks not approved by the FRB, mutual funds, options with nine months or less to expiration, annuities, and precious metals. Firms may exclude others. Buyers of ordinary options pay the full premium, though selling uncovered calls must happen in a margin account. Covered-call example: 100 shares at $80 with a $600 premium cuts the $4,000 Reg T deposit to $3,400."
+  },
+  {
+    "id": "ch20-concept-10",
+    "chapter": 20,
+    "type": "concept",
+    "front": "What margin rules apply to day traders?",
+    "back": "A day trade opens and closes the same position in one day; four or more in five business days makes a pattern day trader. Legacy rules: at least $25,000 of equity at all times, and buying power of 4 times maintenance margin excess. Example: $80,000 of stock, $30,000 equity, maintenance $20,000 (25%), excess $10,000, buying power $40,000. Exceeding it brings a special call due within five business days; if unmet, cash-only trading for 90 days or until met. Book note: FINRA's intraday margin rules effective June 4, 2026 drop the four-in-five test and $25,000 minimum for firms that have moved over; firms have until October 20, 2027 and may use legacy rules until then."
+  },
+  {
+    "id": "ch21-term-01",
+    "chapter": 21,
+    "type": "term",
+    "front": "Frozen account",
+    "back": "The restricted status placed on an account when a customer fails to pay for a purchase by Reg T settlement (S + 2) and no extension is obtained, or when the customer free rides. The unpaid position is sold out on the morning of the third day and the freeze lasts 90 days. Sells are allowed. Purchases are allowed only if enough funds to pay are in the account before the trade. Firms may choose not to freeze if the payment shortage is $1,000 or less."
+  },
+  {
+    "id": "ch21-term-02",
+    "chapter": 21,
+    "type": "term",
+    "front": "Book entry form",
+    "back": "Ownership recorded electronically on the issuer's books or an agent's records, with no physical certificate issued. It is one of the ways registered securities can be held, along with physical certificates and street name. Because nothing physical is delivered, transfer happens by changing the electronic records. DRS is a form of book-entry holding in which the investor is registered directly with the issuer."
+  },
+  {
+    "id": "ch21-term-03",
+    "chapter": 21,
+    "type": "term",
+    "front": "DRS",
+    "back": "Direct Registration System. The customer holds securities in registered, book-entry form directly on the issuer's records instead of in street name at a brokerage firm. No certificate has to exist, but the holder can print one, and can transfer securities to or from a broker-dealer that is a DTC participant. This differs from street name, where the broker-dealer is the nominal owner on the issuer's books."
+  },
+  {
+    "id": "ch21-term-04",
+    "chapter": 21,
+    "type": "term",
+    "front": "Free riding",
+    "back": "Buying a security and selling it without first paying for the purchase. The firm freezes the account and withholds the sale proceeds until the customer pays for the original purchase. If the customer pays by the Reg T deadline, the freeze is lifted. Example: a customer buys stock Tuesday for regular way settlement the next day, then sells it the same Tuesday for same-day cash payment. The original purchase isn't paid for yet, so the account is frozen."
+  },
+  {
+    "id": "ch21-term-05",
+    "chapter": 21,
+    "type": "term",
+    "front": "DVP",
+    "back": "Delivery versus payment (the buyer's side is receipt versus payment, RVP). Securities and cash move at the same time on the agreed settlement date: securities are debited from the seller and credited to the receiver while funds go from buyer to seller. This lowers counterparty risk and shortens the time assets are unavailable. It is typical for institutional customers with custodian banks. Firms need not send quarterly statements on DVP/RVP accounts when the customer consents in writing, and must restart them promptly on request."
+  },
+  {
+    "id": "ch21-term-06",
+    "chapter": 21,
+    "type": "term",
+    "front": "Signature guarantee",
+    "back": "A stamp, usually from a bank or trustee, certifying the identity of the person who signed a certificate or related document. Transfer agents require it before accepting a transfer because it makes forgery harder and limits their liability and losses if a signature is forged. The guarantee is added after the owner signs and before the certificates go to the transfer agent. Transfer agents can refuse a guarantee they don't recognize."
+  },
+  {
+    "id": "ch21-term-07",
+    "chapter": 21,
+    "type": "term",
+    "front": "Simplified arbitration",
+    "back": "The streamlined FINRA arbitration track for small claims. The text says it may apply to claims of $50,000 or less, though the claim-size table says less than $50,000. A single arbitrator decides by reviewing the documents, and no personal appearances are required. Claims from $50,000 to $100,000 use one arbitrator unless the parties agree in writing to three. Claims over $100,000 use three unless the parties agree in writing to one."
+  },
+  {
+    "id": "ch21-term-08",
+    "chapter": 21,
+    "type": "term",
+    "front": "Mediation",
+    "back": "A voluntary, informal alternative to arbitration in which a trained, neutral mediator from FINRA's pool helps the parties reach a solution. Any matter eligible for arbitration can be mediated, before arbitration starts or during the case until it concludes. Both sides must agree in writing. Either party can quit at any time, and nothing binds them until they sign a settlement agreement, which is then final. It can save the time and cost of arbitration."
+  },
+  {
+    "id": "ch21-term-09",
+    "chapter": 21,
+    "type": "term",
+    "front": "AWC",
+    "back": "Acceptance, Waiver, and Consent. A FINRA settlement in which fines and penalties are imposed without a hearing, and the respondent neither admits nor denies guilt. It is an alternative to the Code of Procedure hearing process. For minor violations with fines of $2,500 or less, FINRA's Minor Rule Violation Plan can avoid a full disciplinary proceeding (the book abbreviates it MVRP). U-4 updates are required for all Code of Procedure violations, AWCs included."
+  },
+  {
+    "id": "ch21-term-10",
+    "chapter": 21,
+    "type": "term",
+    "front": "Statutory disqualification",
+    "back": "A status that makes a person or firm ineligible for registration, so the individual can't become or remain associated with a member firm unless the firm gets a waiver, which is rarely granted. Examples: a felony within the past 10 years, a misdemeanor involving money or securities within the past 10 years, a securities fraud conviction, and expulsion by an SRO or exchange. Any matter leading to it must be reported on the U-4 within 10 days. A willful failure to update the U-4 is itself disqualifying."
+  },
+  {
+    "id": "ch21-concept-01",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What happens when Reg T settlement is violated?",
+    "back": "Reg T allows two business days past the normal settlement date (S + 2) before penalties apply. If the customer hasn't paid by then, the firm may ask its SRO (e.g., FINRA) for more time, but it isn't required to. With no extension, the position is sold out on the morning of the third day and the account is frozen for 90 days; a shortage of $1,000 or less lets the firm leave it unfrozen. While frozen, sells are allowed and purchases require funds already in the account. Buying and selling before paying is free riding, which freezes the account and holds the proceeds until payment."
+  },
+  {
+    "id": "ch21-concept-02",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What is required for settlement and good delivery to occur?",
+    "back": "On the settlement date the security must be delivered in the proper denomination, with correct endorsements, a signature guarantee, and a uniform delivery ticket. Stock goes in round lots of 100 shares or multiples; certificates must add up to groups of 100 (five of 80 shares or six of 75 plus one of 50 fail). Bearer bonds come in $1,000 or $5,000; registered bonds in $1,000 multiples (sometimes $100), up to $100,000 per delivery. Endorsements must match every registered owner exactly; an executor signs for a deceased owner, a custodian or guardian for a minor. A stock or bond power may be detached. Mutilated securities need authentication first."
+  },
+  {
+    "id": "ch21-concept-03",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What is the difference between DRS and street name?",
+    "back": "Street name: the broker-dealer is the nominal owner on the issuer's books and the investor is the beneficial owner, keeping all ownership rights (transfer, distributions, voting). It makes selling easy, with no endorsement needed, and the firm safeguards the securities and passes along notices like tender offers and calls. DRS: the investor is registered directly on the issuer's books in book-entry form, with the option to print certificates or move holdings to or from a DTC-participant broker-dealer. Bearer form, by contrast, has no named owner, and no new U.S. securities are issued that way."
+  },
+  {
+    "id": "ch21-concept-04",
+    "chapter": 21,
+    "type": "concept",
+    "front": "When is arbitration required and when is it optional?",
+    "back": "Required under the Code of Arbitration Procedure for disputes between firms, between representatives, and between firms and representatives. With a customer, arbitration happens only if the customer agreed in writing; a firm usually asks for a pre-dispute agreement at account opening, but the customer need not sign. A customer who signed and later alleges fraud goes to arbitration; one who didn't may sue in court. Sexual harassment or discrimination disputes go to arbitration only if both sides agree. Two public individuals needn't arbitrate. Mediation is always voluntary. Claims are ineligible if more than six years have passed since the event."
+  },
+  {
+    "id": "ch21-concept-05",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What events trigger U-4 updates?",
+    "back": "Amend within 30 days for complaints alleging more than $5,000 in damages and for complaints settled for more than $15,000. Not every complaint triggers an update. Personal information changes also need an update within 30 days; a marriage name change does, but a change in marital status alone does not. All Code of Procedure violations, including AWCs, require updates, and anything leading to statutory disqualification must be reported within 10 days. Failing to update risks a fine or suspension, and a willful failure is disqualifying. For a rep who has left the industry, a FINRA complaint goes on the U-5 within 30 days of the firm being notified. Complaint and settlement information stays in BrokerCheck for 10 years."
+  },
+  {
+    "id": "ch21-concept-06",
+    "chapter": 21,
+    "type": "concept",
+    "front": "Can you explain statutory disqualification?",
+    "back": "It makes a rep or firm ineligible for registration. Triggers include a felony conviction within the past 10 years, a misdemeanor involving money or securities within the past 10 years, a securities fraud conviction, and expulsion by an SRO or an exchange. A willful failure to update a Form U-4 also qualifies. A disqualified person cannot become or remain associated with a member firm unless the firm applies for a waiver, which seldom succeeds. The event must be reported on Form U-4 within 10 days, and U-4 disclosures appear in BrokerCheck."
+  },
+  {
+    "id": "ch21-concept-07",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What is the difference between the Code of Procedure and the Code of Arbitration?",
+    "back": "Code of Procedure is FINRA's disciplinary process against a firm or associated person for violating securities laws, MSRB rules, or FINRA rules. Sanctions: censure, fine, suspension, expulsion or cancellation, barring from association, cease and desist orders, or retaking a qualification exam like the Series 7. FINRA can't imprison anyone but may refer violations to authorities. The respondent can request a hearing and appeal: NAC, then the SEC, then federal courts. Code of Arbitration resolves disputes between parties and gives a final, monetary award with no appeal (court motions to vacate or modify are very limited). Arbitration panels have an odd number of arbitrators, the respondent answers within 45 days, hearing notice is at least 20 days, and awards are paid within 30 days."
+  },
+  {
+    "id": "ch21-concept-08",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What is a customer complaint, and how can one be initiated?",
+    "back": "A written statement from a customer or someone acting for the customer alleging a grievance about an associated person or broker-dealer in connection with a securities transaction. Verbal complaints don't count; tweets and text messages do. Complaints can come from customers, other firms, or regulators. Every written complaint about a rep goes to a principal, even if the rep thinks it is meritless, resolved, or withdrawn, and the firm records the complaint and any action. Reps can't settle privately; a personal email refund is a violation. Firms file a complaint report with FINRA by the 15th day of the month after each quarter and keep records at each OSJ for at least four years."
+  },
+  {
+    "id": "ch21-concept-09",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What are the methods of resolving account errors and when does each apply?",
+    "back": "Execution errors (wrong security, price, or quantity, such as a $33 limit buy filled at $34): the customer isn't responsible, the rep reports it to a principal, and the position goes to the firm's error account. Reporting errors (a confirmation shows $15.00 when the fill was $15.02): the customer is bound to the actual execution if it met the order terms, and the firm sends a corrected confirmation. Allocation errors (trade in the wrong account): cancel and rebill with principal approval. Customer input errors (clicking buy instead of sell): the customer is responsible. Erroneous trades far from the reference price (10%/20% under $25, 5%/10% from $25.01 to $50, 3%/6% over $50, normal/outside hours) can be voided."
+  },
+  {
+    "id": "ch21-concept-10",
+    "chapter": 21,
+    "type": "concept",
+    "front": "What are the types of settlement exceptions?",
+    "back": "Regular way is T + 1 (Friday trade settles Monday). Cash settles the same day. Seller's option: delivery any business day after regular way, with written notice at least one business day before; buyer's option: the buyer picks the date with the same notice. Early delivery needs the counterparty's acceptance. DVP/RVP: simultaneous exchange for institutions. Reg T: S + 2 with sell-out and freeze. When-, as-, and if-issued: conditional trades in new stocks, bonds, Treasuries, and split shares; the confirmation omits settlement date, accrued interest, and total due (SAT) until a final one is sent. Due bills document cash or securities owed, for example a dividend after a late settlement."
   }
 ]
