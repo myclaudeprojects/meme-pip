@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-04 08:06:05 EST",
- "generated_ts": 1796389565041,
+ "generated_et": "2026-12-04 08:08:09 EST",
+ "generated_ts": 1796389689826,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -29,17 +29,18 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9885069827610916,
-  "btc_price": 51826.87315976098,
+  "eth_usd": 0.9883155363275247,
+  "btc_price": 51830.2235771296,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 65.645,
+  "So11111111111111111111111111111111111111112": 65.705,
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 333.67,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 331.18,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9986,
+  "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.006734,
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": 0.000237,
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.26,
   "JDzPbXboQYWVmdxXS3LbvjM52RtsV1QaSv2AzoCiai2o": 0.02831,
@@ -56,7 +57,6 @@
   "3na62iQViLkj52y8GRqb4agaPP2JyoGtEgDLzKry3A7y": 0.05799,
   "LanY52xPRrirYgjn1TfUtYBftXJ7gz7SwFfbNykDZVU": 0.00595,
   "TsXirBSUhpKTA8uB9QCQKjakZgLW5BQGtty9f2jfTM8": 1.0001,
-  "DppTe7BUyZS654Fzr561X8RrvgT6vfDZHGcQp7ESoyB2": 1.001,
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 1.034e-05
  },
  "info": {
@@ -122,13 +122,19 @@
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
-   "mc": 172437070557,
+   "mc": 172437070575,
    "pair": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
    "dex": "pancakeswap"
   },
+  "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": {
+   "symbol": "ANTFUN",
+   "mc": 12712463,
+   "pair": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+   "dex": "meteora"
+  },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 237005,
+   "mc": 237040,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
@@ -164,7 +170,7 @@
   },
   "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo": {
    "symbol": "PYUSD",
-   "mc": 154589888,
+   "mc": 154589878,
    "pair": "E1m2emUUjz3AQEVKfwzohFqyxyJeXDG2ybimsuhNQnmx",
    "dex": "raydium"
   },
@@ -221,12 +227,6 @@
    "mc": 185716708433,
    "pair": "D5xNGCxJX8ia4TVnApCr3wBBihsaEi2r1sKnuLA6ZnXE",
    "dex": "raydium"
-  },
-  "DppTe7BUyZS654Fzr561X8RrvgT6vfDZHGcQp7ESoyB2": {
-   "symbol": "UDS1",
-   "mc": 1001001504,
-   "pair": "FWKdkBg5iWLqMgVNkEu7UYSDNFsHP3J67HdPLUtn2rna",
-   "dex": "orca"
   },
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": {
    "symbol": "BORDR",
