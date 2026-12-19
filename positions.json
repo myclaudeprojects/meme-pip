@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-06 12:15:13 EST",
+  "generated_et": "2026-12-19 16:03:00 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3080,7 +3080,31 @@
       "pnl_usd": -344.59
     }
   ],
-  "manual_positions": [],
+  "manual_positions": [
+    {
+      "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+      "symbol": "BAWK",
+      "status": "manual",
+      "cost_usd": 167.02,
+      "cost_src": "cost_usd",
+      "cost_sol": 2.78882848,
+      "tokens_ui": 520513.545443,
+      "entry_mc": 320900.0,
+      "tp_multiple": null,
+      "tp_target_mc": null,
+      "opened_et": "2026-12-19 16:01 ET",
+      "holding_account": null,
+      "onchain_amount": 520513.545443,
+      "onchain_checked_et": "2026-12-19 16:03:00 EST",
+      "unrealized": {
+        "value_usd": 162.88,
+        "price_usd": 0.0003129157826430267,
+        "pnl_usd": -4.14,
+        "value_sol": 2.717902,
+        "pnl_sol": -0.070926
+      }
+    }
+  ],
   "perp_positions": [],
   "perp_summary": {
     "n": 0,
@@ -3103,15 +3127,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-06 12:15:13 EST",
+    "as_of_et": "2026-12-19 16:03:00 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.0201544,
-    "sol_price_usd": 62.06132434211994,
-    "sol_usd_approx": 1.25,
-    "arc_usdc": 3.386814,
-    "total_cash_usd_approx": 4.64,
-    "note": "Live cash: 0.0202 SOL + Arc USDC $3.39 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1796577313659
+    "sol_native": 0.029221594,
+    "sol_price_usd": 59.927436797654416,
+    "sol_usd_approx": 1.75,
+    "arc_usdc": 0.009379,
+    "total_cash_usd_approx": 1.76,
+    "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797714180971
   },
   "recent_notes": [
     {
@@ -3178,15 +3202,20 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-06 12:15:13 EST",
-    "generated_ts": 1796577313139,
+    "generated_et": "2026-12-19 16:03:00 EST",
+    "generated_ts": 1797714180629,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 0.0201544,
+    "sol": 0.029221594,
     "tokens": [
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
         "amount": 95165.645591,
+        "program": "token-2022"
+      },
+      {
+        "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+        "amount": 520513.545443,
         "program": "token-2022"
       },
       {
@@ -3196,25 +3225,25 @@
       },
       {
         "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
-        "amount": 0.00273115,
+        "amount": 0.00273467,
         "program": "token-2022"
       }
     ],
     "prices": {
-      "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump": 2.5161842852301666e-06,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9991522777083703,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 318.57009399606574
+      "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 0.0003129157826430267,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990766516909666,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 389.7162445141853
     }
   },
   "realized": {
-    "generated_et": "2026-12-06 12:15:13 EST",
+    "generated_et": "2026-12-19 16:03:00 EST",
     "n_trades": 112,
     "n_known": 112,
     "n_unknown": 0,
     "realized_pnl_sol": 36.715036,
     "realized_pnl_usd": 4849.18,
     "today": {
-      "date": "2026-12-06",
+      "date": "2026-12-19",
       "n": 0,
       "pnl_sol": 0,
       "pnl_usd": 0
@@ -3225,101 +3254,76 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-06 12:15:13 EST",
+    "as_of_et": "2026-12-19 16:03:00 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.0201544,
-    "sol_price_usd": 62.06132434211994,
-    "sol_usd_approx": 1.25,
-    "arc_usdc": 3.386814,
-    "total_cash_usd_approx": 4.64,
-    "note": "Live cash: 0.0202 SOL + Arc USDC $3.39 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1796577313659
+    "sol_native": 0.029221594,
+    "sol_price_usd": 59.927436797654416,
+    "sol_usd_approx": 1.75,
+    "arc_usdc": 0.009379,
+    "total_cash_usd_approx": 1.76,
+    "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797714180971
   },
   "unrealized": {
-    "n": 0,
-    "value_usd": 0.0,
-    "cost_usd": 0.0,
-    "pnl_usd": 0.0,
-    "pnl_sol": null,
-    "sol_price_usd": 62.06132434211994,
-    "as_of_et": "2026-12-06 12:15:13 EST"
+    "n": 1,
+    "value_usd": 162.88,
+    "cost_usd": 167.02,
+    "pnl_usd": -4.14,
+    "pnl_sol": -0.070926,
+    "sol_price_usd": 59.927436797654416,
+    "as_of_et": "2026-12-19 16:03:00 EST"
   },
-  "holder_history": {},
+  "holder_history": {
+    "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
+      "symbol": "BAWK",
+      "created_ts": 1797623661.0,
+      "created_src": "Jupiter firstPool.createdAt",
+      "m": [
+        [
+          1797714113,
+          1563
+        ],
+        [
+          1797714173,
+          1556
+        ]
+      ],
+      "d": [
+        [
+          1797627713,
+          822
+        ],
+        [
+          1797692513,
+          1418
+        ],
+        [
+          1797692573,
+          1419
+        ],
+        [
+          1797710513,
+          1499
+        ],
+        [
+          1797710573,
+          1506
+        ],
+        [
+          1797713813,
+          1567
+        ],
+        [
+          1797713873,
+          1582
+        ]
+      ]
+    }
+  },
   "scanner_first_seen": {
     "tracking_since": "2026-10-10 09:12:55 EDT",
-    "last_scan_ts": 1796102074.2440526,
-    "tokens": {
-      "ArpPsesHXKbGeJsHdquM6acT3uNs7BChyetJjiNYpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "godspeed"
-      },
-      "3ZAnpeVBHAvZsySNMXp4g9nYaE1jsx6khgh29VYKpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "SUPERCORE"
-      },
-      "D3S6J9s1byrNBt3ZKwEDiPsNRqHtoEP8zQKdhyBdpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "PIERRE"
-      },
-      "55A3VxMBfzw6uSe64zms5iMPw9k6kx9WzzusbCU6pump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "Gato"
-      },
-      "Ez7eEs53hQiXgCGmcbhdX5i1jgg2gC3F6MoeosuVpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "LUKE"
-      },
-      "2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "1"
-      },
-      "5ubruMYpgKqw9ip5J1qrXbVGmMdn2VCsMg421B4bpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "onboard"
-      },
-      "HqmFi85adLD8BQA7en1HfajdAfzVFps5REgQaYuw6Ax8": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "WEFT"
-      },
-      "HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "FEELSGOOD"
-      },
-      "DvdmEnztCmXwBnAbedD48XVGZJSxq31zNvnyftXdpump": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "pill"
-      },
-      "NTRNDMqQSiwEC2jJs3wJiZS6bpGYQJtMNQJgiX3WyV6": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "NTRNDM"
-      },
-      "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "AMD"
-      },
-      "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "ENA"
-      },
-      "ysPp2Bt2j2UQu2tZwtSJz7JxyrmQ8GJcNJE5NyDoS5a": {
-        "first_seen": 1796102074,
-        "last_seen": 1796102074,
-        "symbol": "MUSK4"
-      }
-    }
+    "last_scan_ts": 1796970350.7913353,
+    "tokens": {}
   },
   "holder_history_note": "m = measured Jupiter holderCount samples (box recorder, ~1/min, older points downsampled); d = derived from Jupiter holderChange % windows; created_ts = token launch (Jupiter firstPool.createdAt)"
 }
