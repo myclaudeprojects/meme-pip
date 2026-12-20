@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-20 02:37:28 EST",
+  "generated_et": "2026-12-20 02:40:24 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3095,13 +3095,13 @@
       "opened_et": "2026-12-19 16:01 ET",
       "holding_account": null,
       "onchain_amount": 520513.545443,
-      "onchain_checked_et": "2026-12-20 02:37:28 EST",
+      "onchain_checked_et": "2026-12-20 02:40:24 EST",
       "unrealized": {
-        "value_usd": 130.09,
-        "price_usd": 0.00024992966283566756,
-        "pnl_usd": -36.93,
-        "value_sol": 2.1833,
-        "pnl_sol": -0.605529
+        "value_usd": 131.91,
+        "price_usd": 0.0002534226226553851,
+        "pnl_usd": -35.11,
+        "value_sol": 2.212681,
+        "pnl_sol": -0.576147
       }
     }
   ],
@@ -3127,15 +3127,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-20 02:37:29 EST",
+    "as_of_et": "2026-12-20 02:40:24 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029221594,
-    "sol_price_usd": 59.58493569853367,
+    "sol_price_usd": 59.615415320791875,
     "sol_usd_approx": 1.74,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.75,
     "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797752249220
+    "as_of_ts": 1797752425049
   },
   "recent_notes": [
     {
@@ -3202,8 +3202,8 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-20 02:37:28 EST",
-    "generated_ts": 1797752248842,
+    "generated_et": "2026-12-20 02:40:24 EST",
+    "generated_ts": 1797752424588,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
     "sol": 0.029221594,
@@ -3230,13 +3230,13 @@
       }
     ],
     "prices": {
-      "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 0.00024992966283566756,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.999120006282508,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 389.76198821132516
+      "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 0.0002534226226553851,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.999091862962235,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 389.61547172739097
     }
   },
   "realized": {
-    "generated_et": "2026-12-20 02:37:29 EST",
+    "generated_et": "2026-12-20 02:40:24 EST",
     "n_trades": 112,
     "n_known": 112,
     "n_unknown": 0,
@@ -3254,24 +3254,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-20 02:37:29 EST",
+    "as_of_et": "2026-12-20 02:40:24 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029221594,
-    "sol_price_usd": 59.58493569853367,
+    "sol_price_usd": 59.615415320791875,
     "sol_usd_approx": 1.74,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.75,
     "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797752249220
+    "as_of_ts": 1797752425049
   },
   "unrealized": {
     "n": 1,
-    "value_usd": 130.09,
+    "value_usd": 131.91,
     "cost_usd": 167.02,
-    "pnl_usd": -36.93,
-    "pnl_sol": -0.605528,
-    "sol_price_usd": 59.58493569853367,
-    "as_of_et": "2026-12-20 02:37:29 EST"
+    "pnl_usd": -35.11,
+    "pnl_sol": -0.576147,
+    "sol_price_usd": 59.615415320791875,
+    "as_of_et": "2026-12-20 02:40:24 EST"
   },
   "holder_history": {
     "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
@@ -4014,6 +4014,14 @@
         [
           1797752247,
           1493
+        ],
+        [
+          1797752307,
+          1491
+        ],
+        [
+          1797752425,
+          1490
         ]
       ],
       "d": [
@@ -4348,6 +4356,10 @@
         [
           1797665847,
           1357
+        ],
+        [
+          1797666025,
+          1353
         ],
         [
           1797692513,
@@ -4746,12 +4758,8 @@
           1524
         ],
         [
-          1797730724,
-          1523
-        ],
-        [
-          1797730784,
-          1523
+          1797730825,
+          1521
         ],
         [
           1797730905,
@@ -5814,6 +5822,14 @@
           1545
         ],
         [
+          1797748707,
+          1546
+        ],
+        [
+          1797748825,
+          1544
+        ],
+        [
           1797748903,
           1545
         ],
@@ -5864,6 +5880,10 @@
         [
           1797751947,
           1491
+        ],
+        [
+          1797752125,
+          1492
         ]
       ]
     }
