@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-19 22:00:42 EST",
+  "generated_et": "2026-12-19 22:05:45 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3095,13 +3095,13 @@
       "opened_et": "2026-12-19 16:01 ET",
       "holding_account": null,
       "onchain_amount": 520513.545443,
-      "onchain_checked_et": "2026-12-19 22:00:42 EST",
+      "onchain_checked_et": "2026-12-19 22:05:45 EST",
       "unrealized": {
-        "value_usd": 150.11,
-        "price_usd": 0.00028839346132391366,
-        "pnl_usd": -16.91,
-        "value_sol": 2.526075,
-        "pnl_sol": -0.262754
+        "value_usd": 151.05,
+        "price_usd": 0.00029019230298417073,
+        "pnl_usd": -15.97,
+        "value_sol": 2.555877,
+        "pnl_sol": -0.232951
       }
     }
   ],
@@ -3127,15 +3127,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-19 22:00:43 EST",
+    "as_of_et": "2026-12-19 22:05:45 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029221594,
-    "sol_price_usd": 59.42528370327187,
-    "sol_usd_approx": 1.74,
+    "sol_price_usd": 59.09870163338858,
+    "sol_usd_approx": 1.73,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.75,
+    "total_cash_usd_approx": 1.74,
     "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797735643302
+    "as_of_ts": 1797735945449
   },
   "recent_notes": [
     {
@@ -3202,8 +3202,8 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-19 22:00:42 EST",
-    "generated_ts": 1797735642907,
+    "generated_et": "2026-12-19 22:05:45 EST",
+    "generated_ts": 1797735945056,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
     "sol": 0.029221594,
@@ -3230,13 +3230,13 @@
       }
     ],
     "prices": {
-      "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 0.00028839346132391366,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990958863790558,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 388.4920873456622
+      "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 0.00029019230298417073,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.999060336401917,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 390.9746058670873
     }
   },
   "realized": {
-    "generated_et": "2026-12-19 22:00:43 EST",
+    "generated_et": "2026-12-19 22:05:45 EST",
     "n_trades": 112,
     "n_known": 112,
     "n_unknown": 0,
@@ -3254,24 +3254,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-19 22:00:43 EST",
+    "as_of_et": "2026-12-19 22:05:45 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029221594,
-    "sol_price_usd": 59.42528370327187,
-    "sol_usd_approx": 1.74,
+    "sol_price_usd": 59.09870163338858,
+    "sol_usd_approx": 1.73,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.75,
+    "total_cash_usd_approx": 1.74,
     "note": "Live cash: 0.0292 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797735643302
+    "as_of_ts": 1797735945449
   },
   "unrealized": {
     "n": 1,
-    "value_usd": 150.11,
+    "value_usd": 151.05,
     "cost_usd": 167.02,
-    "pnl_usd": -16.91,
-    "pnl_sol": -0.262753,
-    "sol_price_usd": 59.42528370327187,
-    "as_of_et": "2026-12-19 22:00:43 EST"
+    "pnl_usd": -15.97,
+    "pnl_sol": -0.232951,
+    "sol_price_usd": 59.09870163338858,
+    "as_of_et": "2026-12-19 22:05:45 EST"
   },
   "holder_history": {
     "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
@@ -3282,18 +3282,6 @@
         [
           1797714113,
           1563
-        ],
-        [
-          1797714173,
-          1556
-        ],
-        [
-          1797714233,
-          1556
-        ],
-        [
-          1797714293,
-          1558
         ],
         [
           1797714353,
@@ -3674,6 +3662,26 @@
         [
           1797735636,
           1529
+        ],
+        [
+          1797735696,
+          1530
+        ],
+        [
+          1797735756,
+          1529
+        ],
+        [
+          1797735816,
+          1530
+        ],
+        [
+          1797735876,
+          1528
+        ],
+        [
+          1797735936,
+          1527
         ]
       ],
       "d": [
@@ -3852,6 +3860,10 @@
         [
           1797649236,
           1293
+        ],
+        [
+          1797649536,
+          1313
         ],
         [
           1797692513,
@@ -4040,22 +4052,6 @@
         [
           1797714036,
           1572
-        ],
-        [
-          1797714053,
-          1571
-        ],
-        [
-          1797714113,
-          1562
-        ],
-        [
-          1797714173,
-          1556
-        ],
-        [
-          1797714270,
-          1560
         ],
         [
           1797714330,
@@ -4634,6 +4630,26 @@
           1520
         ],
         [
+          1797732096,
+          1521
+        ],
+        [
+          1797732156,
+          1522
+        ],
+        [
+          1797732216,
+          1522
+        ],
+        [
+          1797732276,
+          1527
+        ],
+        [
+          1797732336,
+          1532
+        ],
+        [
           1797732494,
           1535
         ],
@@ -4700,6 +4716,26 @@
         [
           1797735336,
           1535
+        ],
+        [
+          1797735396,
+          1535
+        ],
+        [
+          1797735456,
+          1531
+        ],
+        [
+          1797735516,
+          1528
+        ],
+        [
+          1797735576,
+          1527
+        ],
+        [
+          1797735636,
+          1529
         ]
       ]
     }
