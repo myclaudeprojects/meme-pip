@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-21 14:34:49 EST",
- "generated_ts": 1797881689822,
+ "generated_et": "2026-12-21 14:36:56 EST",
+ "generated_ts": 1797881816543,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -37,16 +37,16 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9260671992231368,
-  "btc_price": 44741.276960932446,
+  "eth_usd": 0.926205291732595,
+  "btc_price": 44750.78698396956,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 57.12,
+  "So11111111111111111111111111111111111111112": 57.14,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9991,
-  "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 0.0001826,
+  "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 0.0001825,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.004922,
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": 0.0002222,
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1.2,
@@ -67,7 +67,7 @@
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 396.16,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 398.7,
   "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump": 4.98e-06,
-  "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1857.27,
+  "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1858.37,
   "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 2.491e-05
  },
  "info": {
@@ -79,7 +79,7 @@
   },
   "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": {
    "symbol": "INUTILITY",
-   "mc": 182644,
+   "mc": 182508,
    "pair": "Djw3GgvvTvCTebWJiSR2J1gPJKkYSnXVrYmrQy7xWjmF",
    "dex": "raydium"
   },
@@ -91,7 +91,7 @@
   },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 222283,
+   "mc": 222288,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
@@ -103,7 +103,7 @@
   },
   "JDzPbXboQYWVmdxXS3LbvjM52RtsV1QaSv2AzoCiai2o": {
    "symbol": "FO",
-   "mc": 23208723,
+   "mc": 23208720,
    "pair": "AXXo7N2gcLeVyo8nDsN99UW8Fv6NCsa2DP21WD3SKtM3",
    "dex": "meteora"
   },
@@ -221,6 +221,12 @@
    "pair": "7cjZ8DFboSbDmgcK6hdndSSsdE7A2Q8GZqcS1JPbYHgj",
    "dex": "pumpfun"
   },
+  "FvBMRgvYcRido57vGXX1Mo2ptcHfMQFb69RrL8eR6dxG": {
+   "symbol": "MISANTHROPIC",
+   "mc": null,
+   "pair": "2AzH3rGqLUgirrjb2GvWUgvVK5Az9K2tPuwFLTq9XGNc",
+   "dex": "pumpfun"
+  },
   "FRQGvspgPt3ArX2YXL8kwn3A7n1siQhFdGfcWZQP7nTZ": {
    "symbol": "RUNNER",
    "mc": null,
@@ -231,12 +237,6 @@
    "symbol": "Moneycoin",
    "mc": null,
    "pair": "FFHECXQmp9bFFsf7ZUR9wVE8MdRQnQvGDj58zhVgduWC",
-   "dex": "pumpfun"
-  },
-  "FvBMRgvYcRido57vGXX1Mo2ptcHfMQFb69RrL8eR6dxG": {
-   "symbol": "MISANTHROPIC",
-   "mc": null,
-   "pair": "2AzH3rGqLUgirrjb2GvWUgvVK5Az9K2tPuwFLTq9XGNc",
    "dex": "pumpfun"
   },
   "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump": {
@@ -287,52 +287,16 @@
    "pair": "AMuKmj2e5ADWjJ7w8uQSyUFa3taJXp7FAyyeSR392pjV",
    "dex": "pumpfun"
   },
-  "HpPK8afdvMeUnXyHxP21vbWpAssohKg3Crn3rg8Xybbu": {
-   "symbol": "QINU",
-   "mc": null,
-   "pair": "7M8NGfiDZZPRFn1gDPZyFJyCTXocLRVEEDhNrnXf4up4",
-   "dex": "pumpfun"
-  },
   "3mbk4vnW3aqyAJQfyFb6LfYwcoiVwFcmuhffaywGoxz3": {
    "symbol": "QI",
    "mc": null,
    "pair": "AdFH5heZhfV6SXF8ogThN3rKxNjniZwDKqyokAVd5hD1",
    "dex": "pumpfun"
   },
-  "8FgjRW4cxr9Xhk6JJXm281392ES2M3KWn541mqTnK9NP": {
-   "symbol": "qBitcoin",
+  "HpPK8afdvMeUnXyHxP21vbWpAssohKg3Crn3rg8Xybbu": {
+   "symbol": "QINU",
    "mc": null,
-   "pair": "6At92Bosk4NYZCAymbEz1u8c93JGZkkRYbmkpm3ZahFM",
-   "dex": "pumpfun"
-  },
-  "F7HGGCZGoemPDC2zbSR6euwShRFwB6tJ5TxG7gPvy48A": {
-   "symbol": "QPAD",
-   "mc": null,
-   "pair": "BfAixaMQv1fsXQbcLgBDR2yVKLxMowcy4kg5nmor1mai",
-   "dex": "pumpfun"
-  },
-  "XokErdBEyio4mAMmrcasc6GgRrxRGmz17kgwHTkJXro": {
-   "symbol": "QPEPE",
-   "mc": null,
-   "pair": "CaUyeEnjNXHbLcEUrAPRagN9tnoi62Z3deEyWY586u7g",
-   "dex": "pumpfun"
-  },
-  "36RPrcUg6U7JEsHj9szDB5EX5hCLQURspCJff9yAcdxc": {
-   "symbol": "qBTC",
-   "mc": null,
-   "pair": "88ASNzcwBnQsu18DQuDhgsKq9KiuTw4tug6WWG28rY6n",
-   "dex": "pumpfun"
-  },
-  "AyPhsaSsLkCp5z1ZjG3ds16wM3yynX5FdM2X3xp6zB97": {
-   "symbol": "QB",
-   "mc": null,
-   "pair": "84ipLMNWGkFfvkyLZecsGkPdx9EENnYkU7h1tHeRRGHm",
-   "dex": "pumpfun"
-  },
-  "8hP8NKT5gSbjVjYp5wkPoUyX333pSfuyPRWREtLipump": {
-   "symbol": "QQuantum",
-   "mc": null,
-   "pair": "EknbYocKp4kprxhWvLH7qQNr1kQy61TsJGsieLPFbbSn",
+   "pair": "7M8NGfiDZZPRFn1gDPZyFJyCTXocLRVEEDhNrnXf4up4",
    "dex": "pumpfun"
   },
   "6wCpmyQa52QQVt8cGeZmjcMTWf3jUm9MVkx78G92HNzo": {
@@ -341,16 +305,52 @@
    "pair": "EmMANbmc4xQVaBqAoGu5E2QCfWwqoKtZcLMw2iMgAEDd",
    "dex": "pumpfun"
   },
-  "5gAG31cw4zv2dbphXJVMDhfLx6sUaZXzJ6SHJr8Y8JRm": {
-   "symbol": "PQS",
+  "AyPhsaSsLkCp5z1ZjG3ds16wM3yynX5FdM2X3xp6zB97": {
+   "symbol": "QB",
    "mc": null,
-   "pair": "28x9iBoE5XHTSkHbNMcA775PSmczLj2Lh8zurykgJMZy",
+   "pair": "84ipLMNWGkFfvkyLZecsGkPdx9EENnYkU7h1tHeRRGHm",
+   "dex": "pumpfun"
+  },
+  "36RPrcUg6U7JEsHj9szDB5EX5hCLQURspCJff9yAcdxc": {
+   "symbol": "qBTC",
+   "mc": null,
+   "pair": "88ASNzcwBnQsu18DQuDhgsKq9KiuTw4tug6WWG28rY6n",
    "dex": "pumpfun"
   },
   "9hUP8DwezBQF12xU4zBL4KwQemihkLgnMXyfDP6qk8yM": {
    "symbol": "QKID",
    "mc": null,
    "pair": "HCSbRTkBPV4st7WQFTrRFRRWZzc1CQsHrsU4JtNaXmX3",
+   "dex": "pumpfun"
+  },
+  "8FgjRW4cxr9Xhk6JJXm281392ES2M3KWn541mqTnK9NP": {
+   "symbol": "qBitcoin",
+   "mc": null,
+   "pair": "6At92Bosk4NYZCAymbEz1u8c93JGZkkRYbmkpm3ZahFM",
+   "dex": "pumpfun"
+  },
+  "8hP8NKT5gSbjVjYp5wkPoUyX333pSfuyPRWREtLipump": {
+   "symbol": "QQuantum",
+   "mc": null,
+   "pair": "EknbYocKp4kprxhWvLH7qQNr1kQy61TsJGsieLPFbbSn",
+   "dex": "pumpfun"
+  },
+  "5gAG31cw4zv2dbphXJVMDhfLx6sUaZXzJ6SHJr8Y8JRm": {
+   "symbol": "PQS",
+   "mc": null,
+   "pair": "28x9iBoE5XHTSkHbNMcA775PSmczLj2Lh8zurykgJMZy",
+   "dex": "pumpfun"
+  },
+  "XokErdBEyio4mAMmrcasc6GgRrxRGmz17kgwHTkJXro": {
+   "symbol": "QPEPE",
+   "mc": null,
+   "pair": "CaUyeEnjNXHbLcEUrAPRagN9tnoi62Z3deEyWY586u7g",
+   "dex": "pumpfun"
+  },
+  "F7HGGCZGoemPDC2zbSR6euwShRFwB6tJ5TxG7gPvy48A": {
+   "symbol": "QPAD",
+   "mc": null,
+   "pair": "BfAixaMQv1fsXQbcLgBDR2yVKLxMowcy4kg5nmor1mai",
    "dex": "pumpfun"
   },
   "H7cEYUGvARpXBXw5hkbRvEsR7FCFd1wUm9eZ6qMapump": {
@@ -379,7 +379,7 @@
   },
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
    "symbol": "OPENAI",
-   "mc": 2130153,
+   "mc": 2131415,
    "pair": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
    "dex": "raydium"
   },
@@ -387,6 +387,12 @@
    "symbol": "ASTRA",
    "mc": null,
    "pair": "9kHAf5rTrKeUTfJVy5RWhvMfRRQepKU7JHTsp6jLxGmk",
+   "dex": "pumpfun"
+  },
+  "8k9aQGJSuaWmJDd2yB2X4Qp8hGfrKayYuASRzMLBpump": {
+   "symbol": "ARTIFICIAL",
+   "mc": null,
+   "pair": "HyBsbgeVRJ9vtAz4edrBu1DwMr5pGjGwzPQeXx8QRetY",
    "dex": "pumpfun"
   },
   "JAWYU58siLAdhVhuUxkpibD41ksUNWCtrLV47ZHmpump": {
@@ -413,16 +419,16 @@
    "pair": "Gp5c67sFReySbxUxNfTJQHcCUxHh6AkJX7MFihDFura3",
    "dex": "pumpfun"
   },
-  "9YDT3XmxYeRv2FdGzwk5VLWG7q3xxvxrB7XGWbadoizk": {
-   "symbol": "ADA",
-   "mc": null,
-   "pair": "3bBbuLXx8SjgWVwHqUrAzs95CzgkKcAYxXRBbBZChJyG",
-   "dex": "pumpfun"
-  },
   "EmEsqjwzbwL1wjq2im7aGYdriVqq5yKWfqJNpwPMJHQb": {
    "symbol": "Donut",
    "mc": null,
    "pair": "DUaif19SmBDPAp5XDA782wTd68UeZ2jP67FT62EGsTw4",
+   "dex": "pumpfun"
+  },
+  "9YDT3XmxYeRv2FdGzwk5VLWG7q3xxvxrB7XGWbadoizk": {
+   "symbol": "ADA",
+   "mc": null,
+   "pair": "3bBbuLXx8SjgWVwHqUrAzs95CzgkKcAYxXRBbBZChJyG",
    "dex": "pumpfun"
   },
   "FavbnN1setSaELH84C9KvYowbFtMAaaQjjkyDExypump": {
@@ -435,12 +441,6 @@
    "symbol": "CatGPT",
    "mc": null,
    "pair": "GbVVA3Y9mB8H5BBKdPU7AzF5wnVGuNfDovEmQmQqvZEd",
-   "dex": "pumpfun"
-  },
-  "Bvztef4jugKvWqWN7b3W7wdZBFELF5MgdQB7hGbJpump": {
-   "symbol": "Wedding",
-   "mc": null,
-   "pair": "6oQ6x4HpgfSAFGzBXxCeei24iugAALECMJq4NHZ5WpPT",
    "dex": "pumpfun"
   },
   "8JTmbfK3b5Zj35BwcNQoMnt99cDqBuN2FfoWhPjxpump": {
