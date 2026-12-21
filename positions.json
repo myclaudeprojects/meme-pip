@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-21 10:45:00 EST",
+  "generated_et": "2026-12-21 10:54:43 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3400,15 +3400,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-21 10:45:01 EST",
+    "as_of_et": "2026-12-21 10:54:43 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029321537,
-    "sol_price_usd": 57.61604809542812,
+    "sol_price_usd": 57.659429782263096,
     "sol_usd_approx": 1.69,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.7,
     "note": "Live cash: 0.0293 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797867901476
+    "as_of_ts": 1797868484005
   },
   "recent_notes": [
     {
@@ -3475,12 +3475,17 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-21 10:45:00 EST",
-    "generated_ts": 1797867900940,
+    "generated_et": "2026-12-21 10:54:43 EST",
+    "generated_ts": 1797868483494,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
     "sol": 0.029321537,
     "tokens": [
+      {
+        "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+        "amount": 105555.682616,
+        "program": "token-2022"
+      },
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
         "amount": 95165.645591,
@@ -3503,13 +3508,14 @@
       }
     ],
     "prices": {
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9987501228037345,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1228.98198234655,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 392.4674024379961
+      "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 0.002869268129765473,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9987449250901915,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1231.519761840405,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 394.13007057555325
     }
   },
   "realized": {
-    "generated_et": "2026-12-21 10:45:01 EST",
+    "generated_et": "2026-12-21 10:54:43 EST",
     "n_trades": 123,
     "n_known": 123,
     "n_unknown": 0,
@@ -3527,15 +3533,15 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-21 10:45:01 EST",
+    "as_of_et": "2026-12-21 10:54:43 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.029321537,
-    "sol_price_usd": 57.61604809542812,
+    "sol_price_usd": 57.659429782263096,
     "sol_usd_approx": 1.69,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.7,
     "note": "Live cash: 0.0293 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797867901476
+    "as_of_ts": 1797868484005
   },
   "unrealized": {
     "n": 0,
@@ -3543,8 +3549,8 @@
     "cost_usd": 0.0,
     "pnl_usd": 0.0,
     "pnl_sol": null,
-    "sol_price_usd": 57.61604809542812,
-    "as_of_et": "2026-12-21 10:45:01 EST"
+    "sol_price_usd": 57.659429782263096,
+    "as_of_et": "2026-12-21 10:54:43 EST"
   },
   "holder_history": {},
   "scanner_first_seen": {
