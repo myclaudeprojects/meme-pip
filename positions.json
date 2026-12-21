@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-20 22:15:00 EST",
+  "generated_et": "2026-12-20 22:16:40 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3240,33 +3240,36 @@
       "proceeds_usd": 78.35,
       "pnl_sol": -0.352997,
       "pnl_usd": -20.75
-    }
-  ],
-  "manual_positions": [
+    },
     {
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "kind": "manual",
+      "source": "meteora/SOLC_POSITION.json",
       "symbol": "SOLC",
-      "status": "manual",
-      "cost_usd": 78.31,
-      "cost_src": "cost_usd",
+      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "status": "closed",
+      "entry_et": "2026-12-20 21:53 ET",
+      "exit_et": "2026-12-20 22:15 ET",
       "cost_sol": 1.330119565,
-      "tokens_ui": 340131.655135,
-      "entry_mc": 223050.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2026-12-20 21:53 ET",
-      "holding_account": null,
-      "onchain_amount": 340131.655135,
-      "onchain_checked_et": "2026-12-20 22:15:00 EST",
-      "unrealized": {
-        "value_usd": 56.79,
-        "price_usd": 0.00016697544166420974,
-        "pnl_usd": -21.52,
-        "value_sol": 0.96199,
-        "pnl_sol": -0.36813
-      }
+      "cost_usd": 78.31,
+      "file_proceeds_sol": 0.998450489,
+      "file_proceeds_usd": 59.01,
+      "sell_sigs": [
+        "4KAEr8vqkYYp5UyTS4zF3mnwAYWAT9rtvc4gXEgM1Fa2SJPkR7GgAQ56LLJxEdZVKgT4n5fMgMDRof1zvVEAe3yL"
+      ],
+      "buy_sig": "5SrUYE24uMqdrJFgJiVSgdXjv7eaKq783sBaveQ9WWULsshvkXkU1CY34K44WDkoKDUoknyJwDgxCZCBCv5BpQM9",
+      "exit_reason": "owner manual sell (\"Ya sell it now. I think its a flop\") 2026-12-20 22:15 ET via fast_sell.mjs",
+      "flags": [],
+      "onchain_proceeds_sol": 0.998450489,
+      "proceeds_sol": 0.998450489,
+      "proceeds_src": "on-chain",
+      "sol_px_at_sell": 59.1016,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 59.01,
+      "pnl_sol": -0.331669,
+      "pnl_usd": -19.3
     }
   ],
+  "manual_positions": [],
   "perp_positions": [],
   "perp_summary": {
     "n": 0,
@@ -3289,15 +3292,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-20 22:15:00 EST",
+    "as_of_et": "2026-12-20 22:16:40 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.029992661,
-    "sol_price_usd": 59.03766315252768,
-    "sol_usd_approx": 1.77,
+    "sol_native": 1.02844315,
+    "sol_price_usd": 59.08412568350841,
+    "sol_usd_approx": 60.76,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.78,
-    "note": "Live cash: 0.0300 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797822901167
+    "total_cash_usd_approx": 60.77,
+    "note": "Live cash: 1.0284 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797823000744
   },
   "recent_notes": [
     {
@@ -3364,20 +3367,15 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-20 22:15:00 EST",
-    "generated_ts": 1797822900719,
+    "generated_et": "2026-12-20 22:16:40 EST",
+    "generated_ts": 1797823000365,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 0.029992661,
+    "sol": 1.02844315,
     "tokens": [
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
         "amount": 95165.645591,
-        "program": "token-2022"
-      },
-      {
-        "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-        "amount": 340131.655135,
         "program": "token-2022"
       },
       {
@@ -3397,509 +3395,50 @@
       }
     ],
     "prices": {
-      "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": 0.00016697544166420974,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990756627832728,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1285.4106450852248,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990761960219491,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1318.872909607519,
       "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 391.1310891158569
     }
   },
   "realized": {
-    "generated_et": "2026-12-20 22:15:00 EST",
-    "n_trades": 118,
-    "n_known": 118,
+    "generated_et": "2026-12-20 22:16:40 EST",
+    "n_trades": 119,
+    "n_known": 119,
     "n_unknown": 0,
-    "realized_pnl_sol": 35.257098,
-    "realized_pnl_usd": 4761.21,
+    "realized_pnl_sol": 34.925429,
+    "realized_pnl_usd": 4741.91,
     "today": {
       "date": "2026-12-20",
-      "n": 6,
-      "pnl_sol": -1.457938,
-      "pnl_usd": -87.97
+      "n": 7,
+      "pnl_sol": -1.789607,
+      "pnl_usd": -107.27
     },
     "wins": 28,
-    "losses": 90,
+    "losses": 91,
     "unknown": [],
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-20 22:15:00 EST",
+    "as_of_et": "2026-12-20 22:16:40 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.029992661,
-    "sol_price_usd": 59.03766315252768,
-    "sol_usd_approx": 1.77,
+    "sol_native": 1.02844315,
+    "sol_price_usd": 59.08412568350841,
+    "sol_usd_approx": 60.76,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.78,
-    "note": "Live cash: 0.0300 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797822901167
+    "total_cash_usd_approx": 60.77,
+    "note": "Live cash: 1.0284 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797823000744
   },
   "unrealized": {
-    "n": 1,
-    "value_usd": 56.79,
-    "cost_usd": 78.31,
-    "pnl_usd": -21.52,
-    "pnl_sol": -0.36813,
-    "sol_price_usd": 59.03766315252768,
-    "as_of_et": "2026-12-20 22:15:00 EST"
+    "n": 0,
+    "value_usd": 0.0,
+    "cost_usd": 0.0,
+    "pnl_usd": 0.0,
+    "pnl_sol": null,
+    "sol_price_usd": 59.08412568350841,
+    "as_of_et": "2026-12-20 22:16:40 EST"
   },
-  "holder_history": {
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
-      "symbol": "SOLC",
-      "created_ts": 1797812768.0,
-      "created_src": "Jupiter firstPool.createdAt",
-      "m": [
-        [
-          1797820082,
-          489
-        ],
-        [
-          1797820142,
-          493
-        ],
-        [
-          1797820202,
-          498
-        ],
-        [
-          1797820262,
-          518
-        ],
-        [
-          1797820322,
-          554
-        ],
-        [
-          1797820382,
-          565
-        ],
-        [
-          1797820442,
-          561
-        ],
-        [
-          1797820502,
-          575
-        ],
-        [
-          1797820562,
-          586
-        ],
-        [
-          1797820622,
-          591
-        ],
-        [
-          1797820682,
-          617
-        ],
-        [
-          1797820743,
-          676
-        ],
-        [
-          1797820803,
-          707
-        ],
-        [
-          1797820863,
-          730
-        ],
-        [
-          1797820923,
-          723
-        ],
-        [
-          1797820983,
-          736
-        ],
-        [
-          1797821043,
-          728
-        ],
-        [
-          1797821704,
-          749
-        ],
-        [
-          1797821764,
-          758
-        ],
-        [
-          1797821824,
-          754
-        ],
-        [
-          1797821884,
-          756
-        ],
-        [
-          1797821944,
-          749
-        ],
-        [
-          1797822004,
-          745
-        ],
-        [
-          1797822064,
-          752
-        ],
-        [
-          1797822124,
-          761
-        ],
-        [
-          1797822184,
-          763
-        ],
-        [
-          1797822245,
-          748
-        ],
-        [
-          1797822305,
-          751
-        ],
-        [
-          1797822365,
-          734
-        ],
-        [
-          1797822425,
-          739
-        ],
-        [
-          1797822485,
-          732
-        ],
-        [
-          1797822545,
-          738
-        ],
-        [
-          1797822605,
-          735
-        ],
-        [
-          1797822665,
-          730
-        ],
-        [
-          1797822725,
-          740
-        ],
-        [
-          1797822785,
-          736
-        ],
-        [
-          1797822845,
-          738
-        ]
-      ],
-      "d": [
-        [
-          1797812768,
-          86
-        ],
-        [
-          1797816482,
-          356
-        ],
-        [
-          1797816542,
-          356
-        ],
-        [
-          1797816602,
-          321
-        ],
-        [
-          1797816662,
-          316
-        ],
-        [
-          1797816722,
-          308
-        ],
-        [
-          1797816782,
-          307
-        ],
-        [
-          1797816842,
-          307
-        ],
-        [
-          1797816902,
-          304
-        ],
-        [
-          1797816962,
-          302
-        ],
-        [
-          1797817022,
-          299
-        ],
-        [
-          1797817082,
-          300
-        ],
-        [
-          1797817143,
-          299
-        ],
-        [
-          1797817203,
-          298
-        ],
-        [
-          1797817263,
-          291
-        ],
-        [
-          1797817323,
-          293
-        ],
-        [
-          1797817383,
-          291
-        ],
-        [
-          1797817443,
-          287
-        ],
-        [
-          1797818104,
-          265
-        ],
-        [
-          1797818164,
-          262
-        ],
-        [
-          1797818224,
-          260
-        ],
-        [
-          1797818284,
-          259
-        ],
-        [
-          1797818344,
-          259
-        ],
-        [
-          1797818404,
-          258
-        ],
-        [
-          1797818464,
-          259
-        ],
-        [
-          1797818524,
-          258
-        ],
-        [
-          1797818584,
-          257
-        ],
-        [
-          1797818645,
-          254
-        ],
-        [
-          1797818705,
-          253
-        ],
-        [
-          1797818765,
-          252
-        ],
-        [
-          1797818825,
-          252
-        ],
-        [
-          1797818885,
-          260
-        ],
-        [
-          1797818945,
-          258
-        ],
-        [
-          1797819005,
-          263
-        ],
-        [
-          1797819065,
-          268
-        ],
-        [
-          1797819125,
-          270
-        ],
-        [
-          1797819185,
-          272
-        ],
-        [
-          1797819245,
-          270
-        ],
-        [
-          1797819782,
-          377
-        ],
-        [
-          1797819842,
-          447
-        ],
-        [
-          1797819902,
-          486
-        ],
-        [
-          1797819962,
-          510
-        ],
-        [
-          1797820022,
-          497
-        ],
-        [
-          1797820082,
-          489
-        ],
-        [
-          1797820142,
-          493
-        ],
-        [
-          1797820202,
-          498
-        ],
-        [
-          1797820262,
-          518
-        ],
-        [
-          1797820322,
-          554
-        ],
-        [
-          1797820382,
-          565
-        ],
-        [
-          1797820443,
-          561
-        ],
-        [
-          1797820503,
-          575
-        ],
-        [
-          1797820563,
-          583
-        ],
-        [
-          1797820623,
-          591
-        ],
-        [
-          1797820683,
-          616
-        ],
-        [
-          1797820743,
-          673
-        ],
-        [
-          1797821404,
-          753
-        ],
-        [
-          1797821464,
-          754
-        ],
-        [
-          1797821524,
-          753
-        ],
-        [
-          1797821584,
-          751
-        ],
-        [
-          1797821644,
-          756
-        ],
-        [
-          1797821704,
-          749
-        ],
-        [
-          1797821764,
-          756
-        ],
-        [
-          1797821824,
-          755
-        ],
-        [
-          1797821884,
-          756
-        ],
-        [
-          1797821945,
-          749
-        ],
-        [
-          1797822005,
-          743
-        ],
-        [
-          1797822065,
-          753
-        ],
-        [
-          1797822125,
-          761
-        ],
-        [
-          1797822185,
-          763
-        ],
-        [
-          1797822245,
-          748
-        ],
-        [
-          1797822305,
-          750
-        ],
-        [
-          1797822365,
-          737
-        ],
-        [
-          1797822425,
-          739
-        ],
-        [
-          1797822485,
-          733
-        ],
-        [
-          1797822545,
-          737
-        ]
-      ]
-    }
-  },
+  "holder_history": {},
   "scanner_first_seen": {
     "tracking_since": "2026-10-10 09:12:55 EDT",
     "last_scan_ts": 1797740661.459471,
