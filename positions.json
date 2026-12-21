@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-21 17:10:50 EST",
+  "generated_et": "2026-12-21 17:28:16 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3392,13 +3392,13 @@
       "opened_et": "2026-12-21 10:56 ET",
       "holding_account": null,
       "onchain_amount": 3771942.227648,
-      "onchain_checked_et": "2026-12-21 17:10:50 EST",
+      "onchain_checked_et": "2026-12-21 17:28:16 EST",
       "unrealized": {
-        "value_usd": 16.4,
-        "price_usd": 4.3485267240044265e-06,
-        "pnl_usd": -278.07,
-        "value_sol": 0.284073,
-        "pnl_sol": -4.828955
+        "value_usd": 16.82,
+        "price_usd": 4.459551325886897e-06,
+        "pnl_usd": -277.65,
+        "value_sol": 0.291577,
+        "pnl_sol": -4.82145
       }
     }
   ],
@@ -3424,15 +3424,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-21 17:10:51 EST",
+    "as_of_et": "2026-12-21 17:28:17 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.028410268,
-    "sol_price_usd": 57.74011955809336,
+    "sol_price_usd": 57.69023593789529,
     "sol_usd_approx": 1.64,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.65,
     "note": "Live cash: 0.0284 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797891051761
+    "as_of_ts": 1797892097912
   },
   "recent_notes": [
     {
@@ -3499,8 +3499,8 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-21 17:10:50 EST",
-    "generated_ts": 1797891050792,
+    "generated_et": "2026-12-21 17:28:16 EST",
+    "generated_ts": 1797892096622,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
     "sol": 0.028410268,
@@ -3532,14 +3532,14 @@
       }
     ],
     "prices": {
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.998742515069927,
-      "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump": 4.3485267240044265e-06,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1247.0360756632674,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 396.9109421981883
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9987723199191196,
+      "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump": 4.459551325886897e-06,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1246.6610357143165,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 396.1104050066967
     }
   },
   "realized": {
-    "generated_et": "2026-12-21 17:10:51 EST",
+    "generated_et": "2026-12-21 17:28:17 EST",
     "n_trades": 123,
     "n_known": 123,
     "n_unknown": 0,
@@ -3557,24 +3557,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-21 17:10:51 EST",
+    "as_of_et": "2026-12-21 17:28:17 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 0.028410268,
-    "sol_price_usd": 57.74011955809336,
+    "sol_price_usd": 57.69023593789529,
     "sol_usd_approx": 1.64,
     "arc_usdc": 0.009379,
     "total_cash_usd_approx": 1.65,
     "note": "Live cash: 0.0284 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797891051761
+    "as_of_ts": 1797892097912
   },
   "unrealized": {
     "n": 1,
-    "value_usd": 16.4,
+    "value_usd": 16.82,
     "cost_usd": 294.47,
-    "pnl_usd": -278.07,
-    "pnl_sol": -4.828954,
-    "sol_price_usd": 57.74011955809336,
-    "as_of_et": "2026-12-21 17:10:51 EST"
+    "pnl_usd": -277.65,
+    "pnl_sol": -4.82145,
+    "sol_price_usd": 57.69023593789529,
+    "as_of_et": "2026-12-21 17:28:17 EST"
   },
   "holder_history": {
     "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump": {
@@ -3599,40 +3599,12 @@
           418
         ],
         [
-          1797869560,
-          411
-        ],
-        [
-          1797869620,
-          412
-        ],
-        [
           1797869723,
           407
         ],
         [
-          1797869783,
-          393
-        ],
-        [
-          1797869843,
-          389
-        ],
-        [
-          1797869957,
-          373
-        ],
-        [
           1797870017,
           364
-        ],
-        [
-          1797870077,
-          363
-        ],
-        [
-          1797870137,
-          361
         ],
         [
           1797870520,
@@ -4161,6 +4133,14 @@
         [
           1797891048,
           234
+        ],
+        [
+          1797891183,
+          234
+        ],
+        [
+          1797892097,
+          234
         ]
       ],
       "d": [
@@ -4189,55 +4169,15 @@
           418
         ],
         [
-          1797869448,
-          418
-        ],
-        [
-          1797869483,
-          419
-        ],
-        [
-          1797869542,
-          411
-        ],
-        [
-          1797869543,
-          411
-        ],
-        [
-          1797869657,
-          404
-        ],
-        [
           1797869717,
           407
-        ],
-        [
-          1797869777,
-          392
-        ],
-        [
-          1797869837,
-          389
         ],
         [
           1797870220,
           363
         ],
         [
-          1797870280,
-          356
-        ],
-        [
           1797870398,
-          340
-        ],
-        [
-          1797870403,
-          340
-        ],
-        [
-          1797870458,
           340
         ],
         [
@@ -4969,12 +4909,20 @@
           240
         ],
         [
+          1797887583,
+          241
+        ],
+        [
           1797887637,
           240
         ],
         [
           1797887698,
           240
+        ],
+        [
+          1797888497,
+          239
         ],
         [
           1797888573,
