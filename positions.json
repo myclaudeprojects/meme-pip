@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-21 04:43:27 EST",
+  "generated_et": "2026-12-21 04:45:30 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3294,32 +3294,36 @@
       "proceeds_usd": 68.46,
       "pnl_sol": 0.159436,
       "pnl_usd": 9.52
-    }
-  ],
-  "manual_positions": [
+    },
     {
-      "mint": "0xe03EF8e90B02f048B7091A706B65CB8f35717777",
+      "kind": "manual",
+      "source": "meteora/C2_POSITION.json",
       "symbol": "C2",
-      "status": "manual",
+      "mint": "0xe03EF8e90B02f048B7091A706B65CB8f35717777",
+      "status": "closed",
+      "entry_et": "2026-12-20 23:39 ET",
+      "exit_et": "2026-12-21 04:43 ET",
+      "cost_sol": 1.157279641,
       "cost_usd": 66.08,
-      "cost_src": "cost_usd",
-      "cost_sol": null,
-      "tokens_ui": 594672.9258384062,
-      "entry_mc": 111116.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2026-12-20 23:39 ET",
-      "holding_account": null,
-      "onchain_amount": 0.0,
-      "onchain_checked_et": "2026-12-21 04:43:27 EST",
-      "onchain_src": "bsc balanceOf 8488",
-      "unrealized": {
-        "value_usd": 0.0,
-        "price_usd": 1.435e-05,
-        "pnl_usd": -66.08
-      }
+      "file_proceeds_sol": 0.145237636,
+      "file_proceeds_usd": 8.44,
+      "sell_sigs": [],
+      "buy_sig": null,
+      "exit_reason": "owner manual sell 2026-12-21 04:42 ET (\"Sell c2 and add it to the sol\") via /workspace/bsc-buy/sell_c2.mjs 100 --send --slip=300",
+      "flags": [
+        "no sell sig on disk: proceeds from position file only (not chain-verified)"
+      ],
+      "onchain_proceeds_sol": null,
+      "proceeds_sol": 0.145237636,
+      "proceeds_src": "position file",
+      "sol_px_at_sell": 58.1117,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 8.44,
+      "pnl_sol": -1.012042,
+      "pnl_usd": -57.64
     }
   ],
+  "manual_positions": [],
   "perp_positions": [],
   "perp_summary": {
     "n": 0,
@@ -3342,15 +3346,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-21 04:43:28 EST",
+    "as_of_et": "2026-12-21 04:45:30 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.0305544,
-    "sol_price_usd": 58.11298950821642,
-    "sol_usd_approx": 1.78,
+    "sol_native": 5.212240124,
+    "sol_price_usd": 58.061756102521116,
+    "sol_usd_approx": 302.63,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.79,
-    "note": "Live cash: 0.0306 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797846208263
+    "total_cash_usd_approx": 302.64,
+    "note": "Live cash: 5.2122 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797846330944
   },
   "recent_notes": [
     {
@@ -3417,11 +3421,11 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-21 04:43:27 EST",
-    "generated_ts": 1797846207739,
+    "generated_et": "2026-12-21 04:45:30 EST",
+    "generated_ts": 1797846330618,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 0.0305544,
+    "sol": 5.212240124,
     "tokens": [
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
@@ -3445,58 +3449,50 @@
       }
     ],
     "prices": {
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990953476872422,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1214.867293847435,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990788556207425,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1200.2833768905907,
       "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 391.71797193170255
     }
   },
   "realized": {
-    "generated_et": "2026-12-21 04:43:28 EST",
-    "n_trades": 120,
-    "n_known": 120,
+    "generated_et": "2026-12-21 04:45:30 EST",
+    "n_trades": 121,
+    "n_known": 121,
     "n_unknown": 0,
-    "realized_pnl_sol": 35.084865,
-    "realized_pnl_usd": 4751.43,
+    "realized_pnl_sol": 34.072823,
+    "realized_pnl_usd": 4693.79,
     "today": {
       "date": "2026-12-21",
-      "n": 0,
-      "pnl_sol": 0,
-      "pnl_usd": 0
+      "n": 1,
+      "pnl_sol": -1.012042,
+      "pnl_usd": -57.64
     },
     "wins": 29,
-    "losses": 91,
+    "losses": 92,
     "unknown": [],
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-21 04:43:28 EST",
+    "as_of_et": "2026-12-21 04:45:30 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.0305544,
-    "sol_price_usd": 58.11298950821642,
-    "sol_usd_approx": 1.78,
+    "sol_native": 5.212240124,
+    "sol_price_usd": 58.061756102521116,
+    "sol_usd_approx": 302.63,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 1.79,
-    "note": "Live cash: 0.0306 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797846208263
+    "total_cash_usd_approx": 302.64,
+    "note": "Live cash: 5.2122 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797846330944
   },
   "unrealized": {
-    "n": 1,
+    "n": 0,
     "value_usd": 0.0,
-    "cost_usd": 66.08,
-    "pnl_usd": -66.08,
+    "cost_usd": 0.0,
+    "pnl_usd": 0.0,
     "pnl_sol": null,
-    "sol_price_usd": 58.11298950821642,
-    "as_of_et": "2026-12-21 04:43:28 EST"
+    "sol_price_usd": 58.061756102521116,
+    "as_of_et": "2026-12-21 04:45:30 EST"
   },
-  "holder_history": {
-    "0xe03EF8e90B02f048B7091A706B65CB8f35717777": {
-      "symbol": "C2",
-      "created_ts": null,
-      "created_src": null,
-      "m": [],
-      "d": []
-    }
-  },
+  "holder_history": {},
   "scanner_first_seen": {
     "tracking_since": "2026-10-10 09:12:55 EDT",
     "last_scan_ts": 1797740661.459471,
