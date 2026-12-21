@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-21 05:05:26 EST",
+  "generated_et": "2026-12-21 05:06:29 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3321,33 +3321,36 @@
       "proceeds_usd": 8.44,
       "pnl_sol": -1.012042,
       "pnl_usd": -57.64
-    }
-  ],
-  "manual_positions": [
+    },
     {
-      "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+      "kind": "manual",
+      "source": "meteora/MIRIN_POSITION.json",
       "symbol": "MIRIN",
-      "status": "manual",
-      "cost_usd": 300.05,
-      "cost_src": "cost_usd",
+      "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+      "status": "closed",
+      "entry_et": "2026-12-21 04:59 ET",
+      "exit_et": "2026-12-21 05:05 ET",
       "cost_sol": 5.170207597,
-      "tokens_ui": 1515329.4204,
-      "entry_mc": 193722.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2026-12-21 04:59 ET",
-      "holding_account": null,
-      "onchain_amount": 1515329.4204,
-      "onchain_checked_et": "2026-12-21 05:05:26 EST",
-      "unrealized": {
-        "value_usd": 307.8,
-        "price_usd": 0.00020312301312028916,
-        "pnl_usd": 7.75,
-        "value_sol": 5.306468,
-        "pnl_sol": 0.136261
-      }
+      "cost_usd": 300.05,
+      "file_proceeds_sol": 5.052894377,
+      "file_proceeds_usd": 293.16,
+      "sell_sigs": [
+        "3NJGi3ynTSff8rckbRWCmXSrrhPUDxVoAvF2ZiLZD6YW7PZYyNxefTkDTervrYWNYRY9d92q3GDpTD4jP3jpGmSm"
+      ],
+      "buy_sig": "58VFqHJ9DNA3vW41Qvcp9ygH4wWbAsEKA4nCmhS2gUNo7q4rybqDYEWKz5YAtBrHzQbqQPwYZBbqv7KzHhLMbAdd",
+      "exit_reason": "owner manual sell 2026-12-21 05:05 ET (\"Sell it.\") via fast_sell.mjs",
+      "flags": [],
+      "onchain_proceeds_sol": 5.052894377,
+      "proceeds_sol": 5.052894377,
+      "proceeds_src": "on-chain",
+      "sol_px_at_sell": 58.0182,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 293.16,
+      "pnl_sol": -0.117313,
+      "pnl_usd": -6.89
     }
   ],
+  "manual_positions": [],
   "perp_positions": [],
   "perp_summary": {
     "n": 0,
@@ -3370,15 +3373,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-21 05:05:27 EST",
+    "as_of_et": "2026-12-21 05:06:29 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.042032528,
-    "sol_price_usd": 58.00435454315896,
-    "sol_usd_approx": 2.44,
+    "sol_native": 5.094926905,
+    "sol_price_usd": 58.00113023859695,
+    "sol_usd_approx": 295.51,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 2.45,
-    "note": "Live cash: 0.0420 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797847527124
+    "total_cash_usd_approx": 295.52,
+    "note": "Live cash: 5.0949 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797847589478
   },
   "recent_notes": [
     {
@@ -3445,11 +3448,11 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-21 05:05:26 EST",
-    "generated_ts": 1797847526695,
+    "generated_et": "2026-12-21 05:06:29 EST",
+    "generated_ts": 1797847589155,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 0.042032528,
+    "sol": 5.094926905,
     "tokens": [
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
@@ -3470,145 +3473,53 @@
         "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
         "amount": 0.00273467,
         "program": "token-2022"
-      },
-      {
-        "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-        "amount": 1515329.4204,
-        "program": "token-2022"
       }
     ],
     "prices": {
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990397104339658,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1214.845748058682,
-      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 391.6162200160987,
-      "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 0.00020312301312028916
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9990308006992024,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1197.0662688256339,
+      "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 391.6162200160987
     }
   },
   "realized": {
-    "generated_et": "2026-12-21 05:05:27 EST",
-    "n_trades": 121,
-    "n_known": 121,
+    "generated_et": "2026-12-21 05:06:29 EST",
+    "n_trades": 122,
+    "n_known": 122,
     "n_unknown": 0,
-    "realized_pnl_sol": 34.072823,
-    "realized_pnl_usd": 4693.79,
+    "realized_pnl_sol": 33.95551,
+    "realized_pnl_usd": 4686.9,
     "today": {
       "date": "2026-12-21",
-      "n": 1,
-      "pnl_sol": -1.012042,
-      "pnl_usd": -57.64
+      "n": 2,
+      "pnl_sol": -1.129355,
+      "pnl_usd": -64.53
     },
     "wins": 29,
-    "losses": 92,
+    "losses": 93,
     "unknown": [],
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-21 05:05:27 EST",
+    "as_of_et": "2026-12-21 05:06:29 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 0.042032528,
-    "sol_price_usd": 58.00435454315896,
-    "sol_usd_approx": 2.44,
+    "sol_native": 5.094926905,
+    "sol_price_usd": 58.00113023859695,
+    "sol_usd_approx": 295.51,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 2.45,
-    "note": "Live cash: 0.0420 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1797847527124
+    "total_cash_usd_approx": 295.52,
+    "note": "Live cash: 5.0949 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1797847589478
   },
   "unrealized": {
-    "n": 1,
-    "value_usd": 307.8,
-    "cost_usd": 300.05,
-    "pnl_usd": 7.75,
-    "pnl_sol": 0.13626,
-    "sol_price_usd": 58.00435454315896,
-    "as_of_et": "2026-12-21 05:05:27 EST"
+    "n": 0,
+    "value_usd": 0.0,
+    "cost_usd": 0.0,
+    "pnl_usd": 0.0,
+    "pnl_sol": null,
+    "sol_price_usd": 58.00113023859695,
+    "as_of_et": "2026-12-21 05:06:29 EST"
   },
-  "holder_history": {
-    "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
-      "symbol": "MIRIN",
-      "created_ts": 1797841213.0,
-      "created_src": "Jupiter firstPool.createdAt",
-      "m": [
-        [
-          1797847220,
-          1352
-        ],
-        [
-          1797847280,
-          1353
-        ],
-        [
-          1797847341,
-          1389
-        ],
-        [
-          1797847401,
-          1407
-        ],
-        [
-          1797847461,
-          1401
-        ],
-        [
-          1797847521,
-          1402
-        ]
-      ],
-      "d": [
-        [
-          1797841213,
-          40
-        ],
-        [
-          1797843620,
-          913
-        ],
-        [
-          1797843680,
-          885
-        ],
-        [
-          1797843741,
-          884
-        ],
-        [
-          1797843801,
-          881
-        ],
-        [
-          1797843861,
-          878
-        ],
-        [
-          1797843921,
-          886
-        ],
-        [
-          1797846920,
-          1247
-        ],
-        [
-          1797846980,
-          1238
-        ],
-        [
-          1797847041,
-          1249
-        ],
-        [
-          1797847101,
-          1273
-        ],
-        [
-          1797847161,
-          1318
-        ],
-        [
-          1797847221,
-          1349
-        ]
-      ]
-    }
-  },
+  "holder_history": {},
   "scanner_first_seen": {
     "tracking_since": "2026-10-10 09:12:55 EDT",
     "last_scan_ts": 1797740661.459471,
