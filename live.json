@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-22 10:30:30 EST",
- "generated_ts": 1797953430772,
+ "generated_et": "2026-12-22 10:32:38 EST",
+ "generated_ts": 1797953558505,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -37,16 +37,16 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9209326686441928,
-  "btc_price": 45332.45064235999,
+  "eth_usd": 0.9219495316683846,
+  "btc_price": 45418.296562394295,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 57.27,
+  "So11111111111111111111111111111111111111112": 57.28,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.999,
-  "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 0.0001215,
+  "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 0.00012,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.00493,
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": 0.0002215,
   "JDzPbXboQYWVmdxXS3LbvjM52RtsV1QaSv2AzoCiai2o": 0.0232,
@@ -67,7 +67,7 @@
   "Cxpq8jppQdBs5YLUV1tF7WVQ6Wk7btp3GukDehHYD6ae": 0.0715,
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 385.45,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 395.91,
-  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0002032,
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0002141,
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1840.19,
   "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 2.163e-05,
   "7tWFogvm3EyPmHsGMrQBiw1wBpXxdF88dZW5HkeTL4tH": 1.279e-05,
@@ -76,13 +76,13 @@
  "info": {
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
-   "mc": 170012960634,
+   "mc": 170012975255,
    "pair": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
    "dex": "pancakeswap"
   },
   "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": {
    "symbol": "INUTILITY",
-   "mc": 121573,
+   "mc": 120035,
    "pair": "Djw3GgvvTvCTebWJiSR2J1gPJKkYSnXVrYmrQy7xWjmF",
    "dex": "raydium"
   },
@@ -94,7 +94,7 @@
   },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 221565,
+   "mc": 221564,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
@@ -232,7 +232,7 @@
   },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "symbol": "OBLIT",
-   "mc": 202928,
+   "mc": 213845,
    "pair": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
    "dex": "pumpswap"
   },
@@ -284,12 +284,6 @@
    "pair": "96mKjQhri8aNQUkaP7NBrkBUEGsYwq3sfaFL2bNfwcBJ",
    "dex": "pumpfun"
   },
-  "J9ruzyZvN7wmsJfQr53xA86C9JeasNh5vreZge8Spump": {
-   "symbol": "MANIFESTING",
-   "mc": null,
-   "pair": "4xWd5j3az5St7vgAXYxYThWCb8MWdKPdWPUb7ZnqLs53",
-   "dex": "pumpfun"
-  },
   "EmEsqjwzbwL1wjq2im7aGYdriVqq5yKWfqJNpwPMJHQb": {
    "symbol": "Donut",
    "mc": null,
@@ -300,6 +294,12 @@
    "symbol": "CatGPT",
    "mc": null,
    "pair": "GbVVA3Y9mB8H5BBKdPU7AzF5wnVGuNfDovEmQmQqvZEd",
+   "dex": "pumpfun"
+  },
+  "J9ruzyZvN7wmsJfQr53xA86C9JeasNh5vreZge8Spump": {
+   "symbol": "MANIFESTING",
+   "mc": null,
+   "pair": "4xWd5j3az5St7vgAXYxYThWCb8MWdKPdWPUb7ZnqLs53",
    "dex": "pumpfun"
   },
   "FZdRZWQFjPQsGH5omFc49KrhjDpJYN6aBqt9HeMupump": {
@@ -324,6 +324,12 @@
    "symbol": "LipReading",
    "mc": null,
    "pair": "4aivJZbwKsZiowHG6Tt9vnuVT66juVaf117YSjBKKeoL",
+   "dex": "pumpfun"
+  },
+  "88kyvmsSHj1v46xRinWCyrWJgELNYeojMUnqMbbGrNrs": {
+   "symbol": "ASSTRA",
+   "mc": null,
+   "pair": "7fJzQswBGfaeTj57k23ne51gCTVU4YpAZ6TgdYiYVm7b",
    "dex": "pumpfun"
   },
   "2Wcy869Nig5V8HgHTXc6zL4XaWgZEu4MShNtkU6tpump": {
@@ -355,12 +361,6 @@
    "mc": 12799,
    "pair": "8Hkj8A3NmiwRnEF7vunindrBSvMn9ME8xpjqCjMLHcXS",
    "dex": "raydium"
-  },
-  "FU8nSKgpgna2uLcYKhUifY1ptvKV4UGJLqE18FUxpump": {
-   "symbol": "ASTRA",
-   "mc": null,
-   "pair": "HMQnjybz3aAC1k1fNCow1UWicLgWjW8bkCosCEX7ZPop",
-   "dex": "pumpfun"
   },
   "CeiwP43gua1eqMSd4W6dUAC5LzYW257Jp48NzCNrgRga": {
    "symbol": "DOTS",
