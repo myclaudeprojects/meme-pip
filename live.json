@@ -1,10 +1,10 @@
 {
- "generated_et": "2026-12-24 07:20:01 EST",
- "generated_ts": 1798114801069,
+ "generated_et": "2026-12-24 07:22:08 EST",
+ "generated_ts": 1798114928196,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-  "sol": 21.170926978,
+  "sol": 19.516527547,
   "tokens": [
    {
     "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
@@ -13,6 +13,10 @@
    {
     "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
     "amount": 95165.645591
+   },
+   {
+    "mint": "AMniGMTpqxFn7yXjr7ssCvVq3rMzUsj2v7rHvNHFpump",
+    "amount": 7723503.904047
    },
    {
     "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
@@ -37,15 +41,15 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9793834617384811,
-  "btc_price": 48189.02886338492,
+  "eth_usd": 0.9810594026487234,
+  "btc_price": 48278.63213386377,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 60.47,
-  "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 7.392e-06,
+  "So11111111111111111111111111111111111111112": 60.56,
+  "AMniGMTpqxFn7yXjr7ssCvVq3rMzUsj2v7rHvNHFpump": 1.236e-05,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9991,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.004821,
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": 0.0002292,
@@ -68,16 +72,17 @@
   "HWvb22ZYq75QT74c6nWNx4mo8uCAUaTAXkHW8CCLsp3G": 1.091,
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 400.21,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 397.92,
+  "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 7.392e-06,
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1769.94,
-  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 0.0001265,
-  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0001314
+  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 0.0001267,
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0001256
  },
  "info": {
-  "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": {
-   "symbol": "BORDR",
-   "mc": 7392,
-   "pair": "4xp7kN4nVt19caq4kM629vL8vJEqpSFVdZAh27wvYPh8",
-   "dex": "meteora"
+  "AMniGMTpqxFn7yXjr7ssCvVq3rMzUsj2v7rHvNHFpump": {
+   "symbol": "KNITMAS",
+   "mc": 12368.89,
+   "pair": "4gNLUrqXJHzeXq9wtHaURsec3cxL4UsZBNLjn9D3b7gU",
+   "dex": "pumpfun"
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
@@ -265,28 +270,28 @@
    "pair": "8cZHXLorXtTtSaLQdqr416ZA7ywnjJFQtdw5VLberUwS",
    "dex": "pumpfun"
   },
+  "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": {
+   "symbol": "BORDR",
+   "mc": 7392,
+   "pair": "4xp7kN4nVt19caq4kM629vL8vJEqpSFVdZAh27wvYPh8",
+   "dex": "meteora"
+  },
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
    "symbol": "OPENAI",
-   "mc": 2030001,
+   "mc": 2030000,
    "pair": "4HTy7aTjPm5PTSEws2yWRDPX6gjWM6sC2dV5mv9u8JsH",
    "dex": "meteora"
+  },
+  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": {
+   "symbol": "CLANKER",
+   "mc": 126782,
+   "pair": "8X8hrVkkfJGeEaPxYEkxhrfennG39WMgby9LBda8y6vj",
+   "dex": "raydium"
   },
   "DFM82mVdPTDkprUAdtYcjjf8ghoEKq1ZhyDALsgXpump": {
    "symbol": "year",
    "mc": null,
    "pair": "JAvBvbNHof1p9ieTgyWzmgzVaYoxLcyqVVfYud7vkDAn",
-   "dex": "pumpfun"
-  },
-  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": {
-   "symbol": "CLANKER",
-   "mc": 126521,
-   "pair": "8X8hrVkkfJGeEaPxYEkxhrfennG39WMgby9LBda8y6vj",
-   "dex": "raydium"
-  },
-  "JAWYU58siLAdhVhuUxkpibD41ksUNWCtrLV47ZHmpump": {
-   "symbol": "Critterz",
-   "mc": null,
-   "pair": "7r1hjZxryBiDMzNXJRjH2rSudvoKZhqpsZv5Uqy9Nd9J",
    "dex": "pumpfun"
   },
   "Ew4GXAvg9aDYCaWTCcAp1jF9LKHNdMAjCgWPiqjkpump": {
@@ -305,6 +310,12 @@
    "symbol": "ASTRA",
    "mc": null,
    "pair": "9kHAf5rTrKeUTfJVy5RWhvMfRRQepKU7JHTsp6jLxGmk",
+   "dex": "pumpfun"
+  },
+  "JAWYU58siLAdhVhuUxkpibD41ksUNWCtrLV47ZHmpump": {
+   "symbol": "Critterz",
+   "mc": null,
+   "pair": "7r1hjZxryBiDMzNXJRjH2rSudvoKZhqpsZv5Uqy9Nd9J",
    "dex": "pumpfun"
   },
   "9nLVAcMWTfucn8hBLLj8r6uFSEzgLvPGh8woiGxJpump": {
@@ -351,7 +362,7 @@
   },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "symbol": "OBLIT",
-   "mc": 131242,
+   "mc": 125458,
    "pair": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
    "dex": "pumpswap"
   }
