@@ -318,8 +318,9 @@
       const rPnl = p.snap && p.snap.realized_pnl_usd != null ? Number(p.snap.realized_pnl_usd) : null;
       if (rSold != null) totRealSold += rSold;
       if (rPnl != null) totRealPnl += rPnl;
+      const rExitMc = p.snap && p.snap.avg_exit_mc != null ? Number(p.snap.avg_exit_mc) : null;
       const realCell = (rPnl != null || rSold != null)
-        ? `<td class="${rPnl == null ? "muted" : cls(rPnl)}">${rPnl == null ? "-" : sgnUsd(rPnl)}${rSold != null ? `<div class="muted" style="font-size:11px">sold ${C.fmtUsd(rSold)}</div>` : ""}</td>`
+        ? `<td class="${rPnl == null ? "muted" : cls(rPnl)}">${rPnl == null ? "-" : sgnUsd(rPnl)}${rSold != null ? `<div class="muted" style="font-size:11px">sold ${C.fmtUsd(rSold)}</div>` : ""}${rExitMc ? `<div class="muted" style="font-size:11px">avg exit MC $${C.fmtK(rExitMc)}</div>` : ""}</td>`
         : `<td class="muted">-</td>`;
       let bar = '<span class="muted">cost unknown client-side</span>';
       if (mult != null) {
