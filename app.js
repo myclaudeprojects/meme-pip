@@ -305,8 +305,8 @@
         (S.walletErr ? `<div class="msg err">Wallet read failed: ${esc(S.walletErr)}</div>` : "");
       return pos;
     }
-    let html = '<div class="wrap"><table><thead><tr><th class="l">Token</th><th>Tokens held</th><th>Value (live)</th><th>Cost</th><th>PnL $</th><th>PnL %</th><th>Multiple</th><th class="l">Progress to TP</th><th>Holders</th><th>Δ5m</th><th>Δ1h</th><th class="l">Trend</th></tr></thead><tbody>';
-    let totV = 0, totC = 0;
+    let html = '<div class="wrap"><table><thead><tr><th class="l">Token</th><th>Tokens held</th><th>Value (live)</th><th>Cost</th><th>PnL $</th><th>PnL %</th><th>Realized</th><th>Multiple</th><th class="l">Progress to TP</th><th>Holders</th><th>Δ5m</th><th>Δ1h</th><th class="l">Trend</th></tr></thead><tbody>';
+    let totV = 0, totC = 0, totRealSold = 0, totRealPnl = 0;
     for (const p of pos) {
       const info = S.info[p.mint]; if (info) pushHist(p.mint, info.holders, info.hc5);
       const sym = (info && info.symbol) || (p.snap && p.snap.symbol) || short(p.mint);
@@ -314,6 +314,13 @@
       const mult = cost && p.value != null ? p.value / cost : null;
       const pnl = cost && p.value != null ? p.value - cost : null;
       if (pnl != null && p.amount > 0) { totV += p.value; totC += cost; }
+      const rSold = p.snap && p.snap.realized_sold_usd != null ? Number(p.snap.realized_sold_usd) : null;
+      const rPnl = p.snap && p.snap.realized_pnl_usd != null ? Number(p.snap.realized_pnl_usd) : null;
+      if (rSold != null) totRealSold += rSold;
+      if (rPnl != null) totRealPnl += rPnl;
+      const realCell = (rPnl != null || rSold != null)
+        ? `<td class="${rPnl == null ? "muted" : cls(rPnl)}">${rPnl == null ? "-" : sgnUsd(rPnl)}${rSold != null ? `<div class="muted" style="font-size:11px">sold ${C.fmtUsd(rSold)}</div>` : ""}</td>`
+        : `<td class="muted">-</td>`;
       let bar = '<span class="muted">cost unknown client-side</span>';
       if (mult != null) {
         const w = Math.max(0, Math.min(1, mult / tp)) * 100;
@@ -329,13 +336,13 @@
       const buyLink = mcLine + ((p.snap && p.snap.buy_sig) ? `<div class="muted" style="font-size:11px"><a href="https://solscan.io/tx/${esc(p.snap.buy_sig)}" target="_blank" rel="noopener">buy tx</a>${p.snap.cost_sol ? " · " + Number(p.snap.cost_sol).toFixed(4) + " SOL" : ""}</div>` : "");
       html += `<tr><td class="l"><a href="${dex(p.mint)}" target="_blank" rel="noopener">${esc(sym)}</a> ${(p.mint === "4iWwcHf9tH6J6UjRgG9rXosXVxNdcKUFuqh1rbps6H7J" || p.mint === "mN8pEpVV4z7kvRS8QFWAmxKdAoKbLXPkdMHVuQgxFr5") ? `<a href="https://bordrless.app/token/${encodeURIComponent(p.mint)}" target="_blank" rel="noopener" style="font-size:11px">Bordrless</a>` : `<a href="https://pump.fun/coin/${encodeURIComponent(p.mint)}" target="_blank" rel="noopener" style="font-size:11px">pump.fun</a>`} <a href="https://phantom.app/ul/browse/${encodeURIComponent("https://rooms.notrandom.fun/" + p.mint)}?ref=${encodeURIComponent("https://rooms.notrandom.fun")}" target="_blank" rel="noopener" style="font-size:11px">chat</a>${tag}${miss}${buyLink}</td>` +
         `<td>${p.amount != null ? Number(p.amount).toLocaleString("en-US", { maximumFractionDigits: 0 }) : "-"}</td><td>${C.fmtUsd(p.value)}<div class="muted" style="font-size:11px" title="${esc(S.pxSrc[p.mint] || "")}">${S.prices[p.mint] != null ? "@ $" + Number(S.prices[p.mint]).toPrecision(4) + (S.pxSrc[p.mint] ? " · " + esc(S.pxSrc[p.mint].split(" x ")[0]) : "") : ""}</div></td><td>${cost ? C.fmtUsd(cost) : "-"}</td>` +
-        `<td class="${pnl == null ? "muted" : cls(pnl)}">${sgnUsd(pnl)}</td><td class="${pnl == null ? "muted" : cls(pnl)}">${pnl == null ? "-" : sgnPct(pnl / cost * 100)}</td>` +
+        `<td class="${pnl == null ? "muted" : cls(pnl)}">${sgnUsd(pnl)}</td><td class="${pnl == null ? "muted" : cls(pnl)}">${pnl == null ? "-" : sgnPct(pnl / cost * 100)}</td>${realCell}` +
         `<td class="${mult == null ? "muted" : mult >= 1 ? "pos" : "neg"}">${mult == null ? "-" : mult.toFixed(2) + "×"}</td>` +
         `<td class="l">${bar}</td><td>${info ? info.holders.toLocaleString() : "-"}</td>` +
         `<td class="${cls(info && info.hc5)}">${info ? C.fmtPct(info.hc5) : "-"}</td><td class="${cls(info && info.hc1)}">${info ? C.fmtPct(info.hc1) : "-"}</td>` +
         `<td class="l"><a href="#" class="spark-link" data-mint="${esc(p.mint)}" title="Click for holder details">${spark(p.mint)}</a><div style="font-size:11px">${holderSignal(p.mint, info)}</div></td></tr>`;
     }
-    if (totC) html += `<tr class="bk-sum"><td class="l" colspan="2">Total open</td><td>${C.fmtUsd(totV)}</td><td>${C.fmtUsd(totC)}</td><td class="${cls(totV - totC)}">${sgnUsd(totV - totC)}</td><td class="${cls(totV - totC)}">${sgnPct((totV / totC - 1) * 100)}</td><td colspan="6"></td></tr>`;
+    if (totC) html += `<tr class="bk-sum"><td class="l" colspan="2">Total open</td><td>${C.fmtUsd(totV)}</td><td>${C.fmtUsd(totC)}</td><td class="${cls(totV - totC)}">${sgnUsd(totV - totC)}</td><td class="${cls(totV - totC)}">${sgnPct((totV / totC - 1) * 100)}</td><td class="${totRealSold ? cls(totRealPnl) : "muted"}">${totRealSold ? sgnUsd(totRealPnl) + `<div class="muted" style="font-size:11px">sold ${C.fmtUsd(totRealSold)}</div>` : "-"}</td><td colspan="6"></td></tr>`;
     html += "</tbody></table></div>";
     if (S.walletErr) html += `<div class="msg err">Live wallet read failed (${esc(S.walletErr)}). Rows above come from the snapshot.</div>`;
     $("positions").innerHTML = html; saveHist();
