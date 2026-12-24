@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-23 21:15:06 EST",
- "generated_ts": 1798078506211,
+ "generated_et": "2026-12-23 21:17:13 EST",
+ "generated_ts": 1798078633370,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -37,14 +37,14 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9630446070966822,
-  "btc_price": 47189.41275623274,
+  "eth_usd": 0.9625738371780748,
+  "btc_price": 47178.041586057916,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 59.21,
+  "So11111111111111111111111111111111111111112": 59.15,
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 7.451e-06,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.999,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.004883,
@@ -68,10 +68,10 @@
   "8f2A2KmEpydjSCz1mPHCDAKEMGYRPwrTuV8PnAjFtFtc": 0.9998,
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 400.71,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 397.99,
-  "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1975.19,
-  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 7.736e-05,
-  "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 5.172e-05,
-  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 9.222e-05
+  "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1987.85,
+  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 7.878e-05,
+  "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 5.131e-05,
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 9.084e-05
  },
  "info": {
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": {
@@ -88,19 +88,19 @@
   },
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": {
    "symbol": "ANTFUN",
-   "mc": 9218749,
+   "mc": 9218748,
    "pair": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
    "dex": "meteora"
   },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 228725,
+   "mc": 228704,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
   "JDzPbXboQYWVmdxXS3LbvjM52RtsV1QaSv2AzoCiai2o": {
    "symbol": "FO",
-   "mc": 22751408,
+   "mc": 22751416,
    "pair": "AXXo7N2gcLeVyo8nDsN99UW8Fv6NCsa2DP21WD3SKtM3",
    "dex": "meteora"
   },
@@ -262,9 +262,15 @@
   },
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
    "symbol": "OPENAI",
-   "mc": 2265400,
+   "mc": 2279925,
    "pair": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
    "dex": "raydium"
+  },
+  "FTVxciVdmELjws1rEuw5FqR3jrpzeB6MrNwxAcGapump": {
+   "symbol": "L",
+   "mc": null,
+   "pair": "25wSBEB9koTDvqfuxgJxYEKymwXtNBqu5jHe49sKsz6p",
+   "dex": "pumpfun"
   },
   "8KE8Ksumq5MmR9jQeAW3ceKacTq7zm7mofke82JRpump": {
    "symbol": "POB",
@@ -298,7 +304,7 @@
   },
   "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": {
    "symbol": "CLANKER",
-   "mc": 77364,
+   "mc": 78780,
    "pair": "8X8hrVkkfJGeEaPxYEkxhrfennG39WMgby9LBda8y6vj",
    "dex": "raydium"
   },
@@ -320,12 +326,6 @@
    "pair": "7r1hjZxryBiDMzNXJRjH2rSudvoKZhqpsZv5Uqy9Nd9J",
    "dex": "pumpfun"
   },
-  "4NroYXWo8btoe2nxXXPFtFz3hbQZfurVx8iM41y9PYRJ": {
-   "symbol": "DAUGHTER",
-   "mc": null,
-   "pair": "EagdzHZazXSJGgudLKQt6acTtwpEcUEiRuuJ81wpuggb",
-   "dex": "pumpfun"
-  },
   "DpMfWbSxv2neVQzT8ko3ZhFvjq3FMrePrCWeEDT5pump": {
    "symbol": "CatGPT",
    "mc": null,
@@ -340,15 +340,9 @@
   },
   "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": {
    "symbol": "GPT",
-   "mc": 51728,
+   "mc": 51311,
    "pair": "Epi6SRByqT4AhJ3MGx7p2n1mVntumzRLiajE29Ao51T9",
    "dex": "raydium"
-  },
-  "CAmTSPdiaqV2Lz7HzCxhKPwdyGem2SYknTVgpLyApump": {
-   "symbol": "frogemoji",
-   "mc": null,
-   "pair": "6mMqGyCWu2itLtQc9n2rpZgprDZbmVkrYexrkBdLLcNY",
-   "dex": "pumpfun"
   },
   "FZdRZWQFjPQsGH5omFc49KrhjDpJYN6aBqt9HeMupump": {
    "symbol": "SCAM",
@@ -362,9 +356,15 @@
    "pair": "EVo37GU2HAqRauKNQCHRmW2HntjMdEe79p2HXSbWhFwW",
    "dex": "pumpfun"
   },
+  "wLnMAmNTMxfdZ66vm4ZJczwYpp3fd48GiFMKA4Xpump": {
+   "symbol": "SCAM",
+   "mc": null,
+   "pair": "3ite29UFh82P3FNSybDYqEcMPtAqvRZRjQKDYzLtqhBn",
+   "dex": "pumpfun"
+  },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "symbol": "OBLIT",
-   "mc": 92097,
+   "mc": 90724,
    "pair": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
    "dex": "pumpswap"
   },
