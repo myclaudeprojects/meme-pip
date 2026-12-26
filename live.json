@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-25 20:35:24 EST",
- "generated_ts": 1798248924846,
+ "generated_et": "2026-12-25 20:37:31 EST",
+ "generated_ts": 1798249051990,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -41,14 +41,14 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9985908744176611,
-  "btc_price": 50002.46561672231,
+  "eth_usd": 0.9996328451708453,
+  "btc_price": 50040.64941311476,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 61.46,
+  "So11111111111111111111111111111111111111112": 61.5,
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": 7.105e-06,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9994,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.004749,
@@ -73,10 +73,10 @@
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 400.57,
   "FQTMJnnnCzfYiUss4wwfqc37AVke4xoY9NUeUjuAunob": 4.038e-06,
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1842.31,
-  "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 0.0001191,
-  "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 7.329e-05,
-  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 5.803e-05,
-  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0001319
+  "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 0.0001197,
+  "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 7.328e-05,
+  "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": 5.845e-05,
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 0.0001337
  },
  "info": {
   "6Mix12LiHrQFojaQEnfPUC65Qkwd6X4Y5Qg93oFbordr": {
@@ -87,7 +87,7 @@
   },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
-   "mc": 169828545901,
+   "mc": 169826850564,
    "pair": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
    "dex": "pancakeswap"
   },
@@ -249,15 +249,9 @@
   },
   "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": {
    "symbol": "GPT",
-   "mc": 119127,
+   "mc": 119705,
    "pair": "Epi6SRByqT4AhJ3MGx7p2n1mVntumzRLiajE29Ao51T9",
    "dex": "raydium"
-  },
-  "DxmYT2UAcVpuRvREk7dZzF3cXWwvtbJUMaAFMTfUpump": {
-   "symbol": "LLM",
-   "mc": null,
-   "pair": "EktSUcpDhnWVqXJQ2QR2pxPG1ArzawVgnM1ariDbqge9",
-   "dex": "pumpfun"
   },
   "SuY4jPkZzeQfJCWC5pskwfKKsJV1dL5exLrmdxoEcCW": {
    "symbol": "OPAI",
@@ -273,7 +267,7 @@
   },
   "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
    "symbol": "Ultron",
-   "mc": 73291,
+   "mc": 73282,
    "pair": "7MzxhgG1t8Ecfkzkezk2ydkTMmQBeUKedx1GjUYZcFrJ",
    "dex": "raydium"
   },
@@ -291,7 +285,7 @@
   },
   "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK": {
    "symbol": "CLANKER",
-   "mc": 58039,
+   "mc": 58459,
    "pair": "8X8hrVkkfJGeEaPxYEkxhrfennG39WMgby9LBda8y6vj",
    "dex": "raydium"
   },
@@ -299,6 +293,12 @@
    "symbol": "ASTRA",
    "mc": null,
    "pair": "9kHAf5rTrKeUTfJVy5RWhvMfRRQepKU7JHTsp6jLxGmk",
+   "dex": "pumpfun"
+  },
+  "DxmYT2UAcVpuRvREk7dZzF3cXWwvtbJUMaAFMTfUpump": {
+   "symbol": "LLM",
+   "mc": null,
+   "pair": "EktSUcpDhnWVqXJQ2QR2pxPG1ArzawVgnM1ariDbqge9",
    "dex": "pumpfun"
   },
   "JAWYU58siLAdhVhuUxkpibD41ksUNWCtrLV47ZHmpump": {
@@ -315,7 +315,7 @@
   },
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
    "symbol": "OBLIT",
-   "mc": 131745,
+   "mc": 133563,
    "pair": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
    "dex": "pumpswap"
   }
