@@ -1,6 +1,6 @@
 {
- "generated_et": "2026-12-29 18:53:14 EST",
- "generated_ts": 1798588394944,
+ "generated_et": "2026-12-29 18:55:22 EST",
+ "generated_ts": 1798588522411,
  "source": "box live_snapshot.py (public RPC + DexScreener + Coinbase + GMX API)",
  "sol_wallet": {
   "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
@@ -49,20 +49,20 @@
   "chain": "arbitrum",
   "eth": 0.000627693224809799,
   "usdc": 0.0,
-  "eth_usd": 0.9635907002022667,
-  "btc_price": 48004.85561842516,
+  "eth_usd": 0.9640112546628892,
+  "btc_price": 48020.0272102957,
   "btc_price_src": "gmx_tickers",
   "positions": [],
   "error": null
  },
  "prices": {
-  "So11111111111111111111111111111111111111112": 59.25,
+  "So11111111111111111111111111111111111111112": 59.26,
   "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 403.26,
   "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": 401.085,
-  "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 0.0002327,
+  "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 0.0002341,
   "9NxrSCxmPL4YhQ3t3hAnhtzvnJ8jA27WZEY3WrqWpump": 4.105e-06,
-  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 862.12,
-  "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 7.469e-05,
+  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 864.9,
+  "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 6.809e-05,
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9991,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 0.004655,
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": 0.0002268,
@@ -84,7 +84,7 @@
   "BjoiTRBDn4rbCRGScNtG2a1gq3UNArsdMsRBu3kEDvrY": 0.9998,
   "Cxpq8jppQdBs5YLUV1tF7WVQ6Wk7btp3GukDehHYD6ae": 0.0715,
   "91pHodjqCTZ4EvRbXYqno8ZEZ1koaVySdX68Yrva69xF": 0.01,
-  "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.0001057,
+  "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.0001082,
   "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1743.96,
   "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 6.618e-05,
   "8RAFGyzajpYX96ppL7MXEL5DwjBSnbAqjBTfhUXDhVYj": 3.079e-05,
@@ -121,9 +121,15 @@
   },
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
    "symbol": "PCT",
-   "mc": 229756,
+   "mc": 231098,
    "pair": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
    "dex": "pumpswap"
+  },
+  "5eLbcqATo6a5VJnxdmQHYLBEGs4Vt8AUoM7rPpJMpump": {
+   "symbol": "LUNA",
+   "mc": null,
+   "pair": "7kov3xKwLxfUDv1p57KTt7NCYbLDnpHmdAxfNDpKtXSc",
+   "dex": "pumpfun"
   },
   "CBRFa41R2FaVTtpNo51bwZt1opejygu4zpdorwE9q72x": {
    "symbol": "NOVALUE",
@@ -135,12 +141,6 @@
    "symbol": "NOVALUE",
    "mc": null,
    "pair": "6asr9aW1HQi8S8amGgsvfX3N1SBceGrtZuYwo1cmgT52",
-   "dex": "pumpfun"
-  },
-  "5eLbcqATo6a5VJnxdmQHYLBEGs4Vt8AUoM7rPpJMpump": {
-   "symbol": "LUNA",
-   "mc": null,
-   "pair": "7kov3xKwLxfUDv1p57KTt7NCYbLDnpHmdAxfNDpKtXSc",
    "dex": "pumpfun"
   },
   "9NxrSCxmPL4YhQ3t3hAnhtzvnJ8jA27WZEY3WrqWpump": {
@@ -259,20 +259,38 @@
   },
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "symbol": "ZEC",
-   "mc": 21292,
+   "mc": 21360,
    "pair": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "dex": "orca"
   },
   "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": {
    "symbol": "mimbo",
-   "mc": 72423,
+   "mc": 66021,
    "pair": "GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D",
    "dex": "pumpswap"
+  },
+  "8G5yxRcQUsRatyjAomgdKc5H69xTtPjJKdYRPYdDQ8LF": {
+   "symbol": "HLP",
+   "mc": null,
+   "pair": "FAbFq4hoCwuHPdwPk1q7gzmupRjqL4qqjQ3cQR38qZFG",
+   "dex": "pumpfun"
   },
   "EHua6TsX8xnsDVt1SQJDNE1kqDMsvCU7FiatREZUqpZw": {
    "symbol": "NOVALUE",
    "mc": null,
    "pair": "5SZEvSBtNhcCEHUbz2q1TNcaQDPM58Eadr8MeXobvxve",
+   "dex": "pumpfun"
+  },
+  "Bf8qPgVVSvLGALR6hibMXqihnZuDzMNn3AW4PfRcQoiS": {
+   "symbol": "NOVALUE",
+   "mc": null,
+   "pair": "5ATYkBxHP5umyLLVfBQmtWDRfJ3EgWauQ3xrpxCVXBYZ",
+   "dex": "pumpfun"
+  },
+  "9jUgMF7T5QMySd3iThN7LrzWGUCqyXwSuPBPt7A5e3mN": {
+   "symbol": "GLSLWN",
+   "mc": null,
+   "pair": "7AuJdrcB7NFHvBo3gqQRiq4dazLB5vaDji4if5oFchfw",
    "dex": "pumpfun"
   },
   "4FYvR3dr2zPj7jSFSWhm8zkcaXdmuH4vbjcSRJyZ2A8K": {
@@ -285,12 +303,6 @@
    "symbol": "NOVALUE",
    "mc": null,
    "pair": "3FZm6RSCU74S9cBvpX78Zdjme3rCWmPbLikVnFyJMErJ",
-   "dex": "pumpfun"
-  },
-  "9jUgMF7T5QMySd3iThN7LrzWGUCqyXwSuPBPt7A5e3mN": {
-   "symbol": "GLSLWN",
-   "mc": null,
-   "pair": "7AuJdrcB7NFHvBo3gqQRiq4dazLB5vaDji4if5oFchfw",
    "dex": "pumpfun"
   },
   "Fh9bQyEky2GHKBipXzo4FULAeaiZUL3FXFU4EUApgnyt": {
@@ -315,12 +327,6 @@
    "symbol": "ELLADO",
    "mc": null,
    "pair": "8DzkeHEwNK6V3rgKNHfjNL9u1c7xJGx8fLepv2bgo141",
-   "dex": "pumpfun"
-  },
-  "Bf8qPgVVSvLGALR6hibMXqihnZuDzMNn3AW4PfRcQoiS": {
-   "symbol": "NOVALUE",
-   "mc": null,
-   "pair": "5ATYkBxHP5umyLLVfBQmtWDRfJ3EgWauQ3xrpxCVXBYZ",
    "dex": "pumpfun"
   },
   "GJSXDiKJ4xunmDx7tCWZt9qHdi3LfH7usJzNzNmjpWr": {
@@ -419,12 +425,6 @@
    "pair": "5kSgbowzFYrvkwd966dYff3YZDCjSU2KoWVoKscnFfif",
    "dex": "pumpfun"
   },
-  "FFPku1rE9mfv2bxYR3iG9wdTssXSX9KWFouUx4uZ9iAQ": {
-   "symbol": "NOVALUE",
-   "mc": null,
-   "pair": "H4B6DyKz8Pf7hdNy6ayqk1rbSQQqvUcmifdBdZAiiVRu",
-   "dex": "pumpfun"
-  },
   "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
    "symbol": "USDT",
    "mc": 169201323791,
@@ -439,13 +439,13 @@
   },
   "AXGmqhcKcPC4bC7vNpxGtu5oEwoEEnyeQUdw9YwYWF1q": {
    "symbol": "URKO",
-   "mc": 226876,
+   "mc": 226866,
    "pair": "BmBq2MPZVWJAicnXmZn7s9AyLDMtJMkGK8YrwuGR2hVB",
    "dex": "raydium"
   },
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
    "symbol": "RAY",
-   "mc": 338816740,
+   "mc": 338744529,
    "pair": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
    "dex": "raydium"
   },
@@ -475,13 +475,13 @@
   },
   "9wSHyqsVmrYJS4buwV7MMhBTSDNDEZ8a6ubPzUVgfP3q": {
    "symbol": "CKS",
-   "mc": 16140643489,
+   "mc": 16159315954,
    "pair": "FvYQfx9WZetQhcE3zLG32jJTxmskqAhbgASE1dEPa2xv",
    "dex": "raydium"
   },
   "6eAecVV5kkahx9RLrMWW2RPuRdWqBJkHePAaX8iQHCya": {
    "symbol": "VJRA",
-   "mc": 27582890,
+   "mc": 27583896,
    "pair": "7tRxsHPnNEfuErqoSC6eVBmCB6subfiqVuJ9NGWNBanD",
    "dex": "raydium"
   },
@@ -553,7 +553,7 @@
   },
   "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
    "symbol": "ZEC",
-   "mc": 105760,
+   "mc": 108240,
    "pair": "2WaAGw3wRk1RPQhu2rc3rqnmaeMPJzU7GsgzLivTeMk6",
    "dex": "raydium"
   },
