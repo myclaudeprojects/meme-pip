@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-29 13:10:50 EST",
+  "generated_et": "2026-12-29 13:15:22 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3741,28 +3741,28 @@
       "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
       "symbol": "ZEC",
       "status": "manual",
-      "cost_usd": 500.0,
+      "cost_usd": 750.01,
       "cost_src": "cost_usd",
-      "cost_sol": 8.496872827,
-      "tokens_ui": 4217881.490897,
-      "entry_mc": 118543.0,
+      "cost_sol": 12.737525412,
+      "tokens_ui": 6401145.962095,
+      "entry_mc": 117168.0,
       "tp_multiple": null,
       "tp_target_mc": null,
       "opened_et": "2026-12-29 13:04 ET",
       "holding_account": null,
       "realized_sold_usd": null,
       "realized_pnl_usd": null,
-      "original_cost_usd": 500.0,
+      "original_cost_usd": 750.01,
       "avg_exit_mc": null,
       "cost_basis_mode": null,
-      "onchain_amount": 4217881.490897,
-      "onchain_checked_et": "2026-12-29 13:10:50 EST",
+      "onchain_amount": 6401145.962095,
+      "onchain_checked_et": "2026-12-29 13:15:22 EST",
       "unrealized": {
-        "value_usd": 499.88,
-        "price_usd": 0.00011851506392151271,
-        "pnl_usd": -0.12,
-        "value_sol": 8.476053,
-        "pnl_sol": -0.02082
+        "value_usd": 679.79,
+        "price_usd": 0.00010619892918563408,
+        "pnl_usd": -70.22,
+        "value_sol": 11.538925,
+        "pnl_sol": -1.198601
       }
     }
   ],
@@ -3788,15 +3788,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-29 13:10:52 EST",
+    "as_of_et": "2026-12-29 13:15:24 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 72.921948602,
-    "sol_price_usd": 58.97586064092933,
-    "sol_usd_approx": 4300.63,
+    "sol_native": 68.681296017,
+    "sol_price_usd": 58.91318864988941,
+    "sol_usd_approx": 4046.23,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 4300.64,
-    "note": "Live cash: 72.9219 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798567852720
+    "total_cash_usd_approx": 4046.24,
+    "note": "Live cash: 68.6813 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1798568125302
   },
   "recent_notes": [
     {
@@ -3863,11 +3863,11 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-29 13:10:50 EST",
-    "generated_ts": 1798567850930,
+    "generated_et": "2026-12-29 13:15:22 EST",
+    "generated_ts": 1798568122729,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 72.921948602,
+    "sol": 68.681296017,
     "tokens": [
       {
         "mint": "7X9N8rJ3AsMHHT8jtLs38thybK4Wr2bEx39k4moLpump",
@@ -3881,7 +3881,7 @@
       },
       {
         "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
-        "amount": 4217881.490897,
+        "amount": 6401145.962095,
         "program": "token-2022"
       },
       {
@@ -3901,15 +3901,15 @@
       }
     ],
     "prices": {
-      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 860.5577220401777,
-      "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.00011851506392151271,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9988178292774478,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1140.2937016386736,
+      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 858.9577623580061,
+      "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.00010619892918563408,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9988223915272846,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1169.8733706460566,
       "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 401.7781919217419
     }
   },
   "realized": {
-    "generated_et": "2026-12-29 13:10:52 EST",
+    "generated_et": "2026-12-29 13:15:24 EST",
     "n_trades": 133,
     "n_known": 124,
     "n_unknown": 9,
@@ -3995,24 +3995,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-29 13:10:52 EST",
+    "as_of_et": "2026-12-29 13:15:24 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 72.921948602,
-    "sol_price_usd": 58.97586064092933,
-    "sol_usd_approx": 4300.63,
+    "sol_native": 68.681296017,
+    "sol_price_usd": 58.91318864988941,
+    "sol_usd_approx": 4046.23,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 4300.64,
-    "note": "Live cash: 72.9219 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798567852720
+    "total_cash_usd_approx": 4046.24,
+    "note": "Live cash: 68.6813 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
+    "as_of_ts": 1798568125302
   },
   "unrealized": {
     "n": 1,
-    "value_usd": 499.88,
-    "cost_usd": 500.0,
-    "pnl_usd": -0.12,
-    "pnl_sol": -0.02082,
-    "sol_price_usd": 58.97586064092933,
-    "as_of_et": "2026-12-29 13:10:52 EST"
+    "value_usd": 679.79,
+    "cost_usd": 750.01,
+    "pnl_usd": -70.22,
+    "pnl_sol": -1.1986,
+    "sol_price_usd": 58.91318864988941,
+    "as_of_et": "2026-12-29 13:15:24 EST"
   },
   "holder_history": {
     "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
@@ -4271,6 +4271,10 @@
         [
           1798567851,
           772
+        ],
+        [
+          1798568119,
+          775
         ]
       ],
       "d": [
@@ -4543,6 +4547,10 @@
           802
         ],
         [
+          1798564519,
+          800
+        ],
+        [
           1798565069,
           815
         ],
@@ -4597,6 +4605,10 @@
         [
           1798567551,
           765
+        ],
+        [
+          1798567819,
+          773
         ]
       ]
     }
