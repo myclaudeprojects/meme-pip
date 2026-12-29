@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-29 13:45:13 EST",
+  "generated_et": "2026-12-29 13:46:17 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -3741,28 +3741,28 @@
       "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
       "symbol": "ZEC",
       "status": "manual",
-      "cost_usd": 869.23,
+      "cost_usd": 812.09,
       "cost_src": "cost_usd",
-      "cost_sol": 14.771506068,
-      "tokens_ui": 7110225.402725,
+      "cost_sol": 13.800417324,
+      "tokens_ui": 6642794.402725,
       "entry_mc": 122251.0,
       "tp_multiple": null,
       "tp_target_mc": null,
       "opened_et": "2026-12-29 13:04 ET",
       "holding_account": null,
-      "realized_sold_usd": 147.01,
-      "realized_pnl_usd": 16.22,
+      "realized_sold_usd": 220.02,
+      "realized_pnl_usd": 32.09,
       "original_cost_usd": 1000.02,
-      "avg_exit_mc": 137640.0,
+      "avg_exit_mc": 143858.0,
       "cost_basis_mode": null,
       "onchain_amount": 6642794.402725,
-      "onchain_checked_et": "2026-12-29 13:45:13 EST",
+      "onchain_checked_et": "2026-12-29 13:46:17 EST",
       "unrealized": {
-        "value_usd": 1129.97,
-        "price_usd": 0.00017010429849848715,
-        "pnl_usd": 260.74,
-        "value_sol": 19.219132,
-        "pnl_sol": 4.447626
+        "value_usd": 997.94,
+        "price_usd": 0.00015022821335910594,
+        "pnl_usd": 185.85,
+        "value_sol": 16.954991,
+        "pnl_sol": 3.154574
       }
     }
   ],
@@ -3788,15 +3788,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2026-12-29 13:45:14 EST",
+    "as_of_et": "2026-12-29 13:46:19 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 68.162945972,
-    "sol_price_usd": 58.79390725096249,
-    "sol_usd_approx": 4007.57,
+    "sol_price_usd": 58.85789795874433,
+    "sol_usd_approx": 4011.93,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 4007.58,
+    "total_cash_usd_approx": 4011.94,
     "note": "Live cash: 68.1629 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798569914889
+    "as_of_ts": 1798569979322
   },
   "recent_notes": [
     {
@@ -3863,8 +3863,8 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2026-12-29 13:45:13 EST",
-    "generated_ts": 1798569913439,
+    "generated_et": "2026-12-29 13:46:17 EST",
+    "generated_ts": 1798569977515,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
     "sol": 68.162945972,
@@ -3901,15 +3901,15 @@
       }
     ],
     "prices": {
-      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 840.179928865038,
-      "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.00017010429849848715,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9988670806352293,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1166.4554923403111,
+      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 841.3219776426677,
+      "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": 0.00015022821335910594,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.998820795605573,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1144.048238711482,
       "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 397.99809754468095
     }
   },
   "realized": {
-    "generated_et": "2026-12-29 13:45:14 EST",
+    "generated_et": "2026-12-29 13:46:19 EST",
     "n_trades": 133,
     "n_known": 124,
     "n_unknown": 9,
@@ -3995,24 +3995,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2026-12-29 13:45:14 EST",
+    "as_of_et": "2026-12-29 13:46:19 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
     "sol_native": 68.162945972,
-    "sol_price_usd": 58.79390725096249,
-    "sol_usd_approx": 4007.57,
+    "sol_price_usd": 58.85789795874433,
+    "sol_usd_approx": 4011.93,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 4007.58,
+    "total_cash_usd_approx": 4011.94,
     "note": "Live cash: 68.1629 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798569914889
+    "as_of_ts": 1798569979322
   },
   "unrealized": {
     "n": 1,
-    "value_usd": 1129.97,
-    "cost_usd": 869.23,
-    "pnl_usd": 260.74,
-    "pnl_sol": 4.447626,
-    "sol_price_usd": 58.79390725096249,
-    "as_of_et": "2026-12-29 13:45:14 EST"
+    "value_usd": 997.94,
+    "cost_usd": 812.09,
+    "pnl_usd": 185.85,
+    "pnl_sol": 3.154574,
+    "sol_price_usd": 58.85789795874433,
+    "as_of_et": "2026-12-29 13:46:19 EST"
   },
   "holder_history": {
     "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
@@ -4375,6 +4375,10 @@
         [
           1798569909,
           807
+        ],
+        [
+          1798569969,
+          808
         ]
       ],
       "d": [
@@ -4787,6 +4791,10 @@
           785
         ],
         [
+          1798566369,
+          787
+        ],
+        [
           1798567218,
           756
         ],
@@ -4897,6 +4905,10 @@
         [
           1798569609,
           801
+        ],
+        [
+          1798569669,
+          798
         ]
       ]
     }
