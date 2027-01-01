@@ -1,5 +1,5 @@
 {
-  "generated_et": "2027-01-01 01:34:58 EST",
+  "generated_et": "2027-01-01 01:35:35 EST",
   "state_updated_et": "10/18/2026, 19:01:31 ET",
   "read_only_note": "Snapshot from state.json + position files + public chain reads. No keys, no signing.",
   "params": {
@@ -131,6 +131,90 @@
     },
     {
       "kind": "manual",
+      "source": "meteora/GOAT2_POSITION.json",
+      "symbol": "GOAT2",
+      "mint": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
+      "status": "closed",
+      "entry_et": "2027-01-01T00:44:00-0500",
+      "exit_et": null,
+      "cost_sol": null,
+      "cost_usd": null,
+      "file_proceeds_sol": 11.311221865,
+      "file_proceeds_usd": 677.7099999999999,
+      "sell_sigs": [],
+      "buy_sig": null,
+      "exit_reason": null,
+      "flags": [
+        "no sell sig on disk: proceeds from position file only (not chain-verified)",
+        "cost UNKNOWN"
+      ],
+      "onchain_proceeds_sol": null,
+      "proceeds_sol": 11.311221865,
+      "proceeds_src": "position file",
+      "sol_px_at_sell": 59.9148,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 677.71,
+      "pnl_sol": null,
+      "pnl_usd": null
+    },
+    {
+      "kind": "manual",
+      "source": "meteora/HERPES_POSITION.json",
+      "symbol": "HERPES",
+      "mint": "CVVfXnYcXEZs8uY8t7XrAtrDfcWK6y4CqtNb971FWXVE",
+      "status": "closed",
+      "entry_et": "2027-01-01T01:21:00-0500",
+      "exit_et": null,
+      "cost_sol": null,
+      "cost_usd": null,
+      "file_proceeds_sol": 3.589,
+      "file_proceeds_usd": 215.49,
+      "sell_sigs": [],
+      "buy_sig": null,
+      "exit_reason": null,
+      "flags": [
+        "no sell sig on disk: proceeds from position file only (not chain-verified)",
+        "cost UNKNOWN"
+      ],
+      "onchain_proceeds_sol": null,
+      "proceeds_sol": 3.589,
+      "proceeds_src": "position file",
+      "sol_px_at_sell": 60.0418,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 215.49,
+      "pnl_sol": null,
+      "pnl_usd": null
+    },
+    {
+      "kind": "manual",
+      "source": "meteora/LASTSTOP_POSITION.json",
+      "symbol": "LASTSTOP",
+      "mint": "pnyH8KtEKn77tKzciuAUEzsKiMDUEzWxsf1Do47pump",
+      "status": "closed",
+      "entry_et": "2027-01-01T01:25:00-0500",
+      "exit_et": null,
+      "cost_sol": null,
+      "cost_usd": null,
+      "file_proceeds_sol": 0.681731281,
+      "file_proceeds_usd": 40.99,
+      "sell_sigs": [],
+      "buy_sig": null,
+      "exit_reason": null,
+      "flags": [
+        "no sell sig on disk: proceeds from position file only (not chain-verified)",
+        "cost UNKNOWN"
+      ],
+      "onchain_proceeds_sol": null,
+      "proceeds_sol": 0.681731281,
+      "proceeds_src": "position file",
+      "sol_px_at_sell": 60.1263,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 40.99,
+      "pnl_sol": null,
+      "pnl_usd": null
+    },
+    {
+      "kind": "manual",
       "source": "meteora/PAIR_POSITION.json",
       "symbol": "PAIR",
       "mint": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
@@ -238,6 +322,34 @@
       "sol_px_at_sell": 59.834,
       "usd_src": "file SOL px at sell",
       "proceeds_usd": 21.95,
+      "pnl_sol": null,
+      "pnl_usd": null
+    },
+    {
+      "kind": "manual",
+      "source": "meteora/SIP_POSITION.json",
+      "symbol": "SIP",
+      "mint": "J4xJFwttqUPnJvsYTVkhiUKsueL1rNbNVxa3objApump",
+      "status": "closed",
+      "entry_et": "2027-01-01T01:05:00-0500",
+      "exit_et": null,
+      "cost_sol": null,
+      "cost_usd": null,
+      "file_proceeds_sol": 0.895219894,
+      "file_proceeds_usd": 53.8,
+      "sell_sigs": [],
+      "buy_sig": null,
+      "exit_reason": null,
+      "flags": [
+        "no sell sig on disk: proceeds from position file only (not chain-verified)",
+        "cost UNKNOWN"
+      ],
+      "onchain_proceeds_sol": null,
+      "proceeds_sol": 0.895219894,
+      "proceeds_src": "position file",
+      "sol_px_at_sell": 60.097,
+      "usd_src": "file SOL px at sell",
+      "proceeds_usd": 53.8,
       "pnl_sol": null,
       "pnl_usd": null
     },
@@ -4739,81 +4851,29 @@
   ],
   "manual_positions": [
     {
-      "mint": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
-      "symbol": "GOAT2",
+      "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+      "symbol": "AGENT4B",
       "status": "manual",
-      "cost_usd": 0.0,
+      "cost_usd": 400.0,
       "cost_src": "cost_usd (net)",
       "cost_sol": null,
-      "tokens_ui": 1624339.531864,
-      "entry_mc": 24231.0,
+      "tokens_ui": 2043987.701712,
+      "entry_mc": 187950.0,
       "tp_multiple": null,
       "tp_target_mc": null,
-      "opened_et": "2027-01-01T00:44:00-0500",
-      "holding_account": null,
-      "realized_sold_usd": 619.68,
-      "realized_pnl_usd": null,
-      "original_cost_usd": 400.05,
-      "avg_exit_mc": null,
-      "cost_basis_mode": "net",
-      "onchain_amount": 0.0,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
-      "unrealized": {
-        "value_usd": 0.0,
-        "price_usd": 3.827967918742602e-05,
-        "pnl_usd": null
-      }
-    },
-    {
-      "mint": "CVVfXnYcXEZs8uY8t7XrAtrDfcWK6y4CqtNb971FWXVE",
-      "symbol": "HERPES",
-      "status": "manual",
-      "cost_usd": 400.05,
-      "cost_src": "cost_usd (net)",
-      "cost_sol": null,
-      "tokens_ui": 20564229.526275,
-      "entry_mc": 19454.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2027-01-01T01:21:00-0500",
+      "opened_et": "2027-01-01T01:34:00-0500",
       "holding_account": null,
       "realized_sold_usd": 0.0,
       "realized_pnl_usd": null,
-      "original_cost_usd": 400.05,
+      "original_cost_usd": 400.0,
       "avg_exit_mc": null,
       "cost_basis_mode": "net",
-      "onchain_amount": 0.0,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
+      "onchain_amount": 2043987.701712,
+      "onchain_checked_et": "2027-01-01 01:35:35 EST",
       "unrealized": {
-        "value_usd": 0.0,
-        "price_usd": 1.2635021415945418e-05,
-        "pnl_usd": -400.05
-      }
-    },
-    {
-      "mint": "pnyH8KtEKn77tKzciuAUEzsKiMDUEzWxsf1Do47pump",
-      "symbol": "LASTSTOP",
-      "status": "manual",
-      "cost_usd": 48.05,
-      "cost_src": "cost_usd (net)",
-      "cost_sol": null,
-      "tokens_ui": 23577441.848903,
-      "entry_mc": 2036.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2027-01-01T01:25:00-0500",
-      "holding_account": null,
-      "realized_sold_usd": 0.0,
-      "realized_pnl_usd": null,
-      "original_cost_usd": 48.05,
-      "avg_exit_mc": null,
-      "cost_basis_mode": "net",
-      "onchain_amount": 0.0,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
-      "unrealized": {
-        "value_usd": 0.0,
-        "price_usd": 1.7583592807286928e-06,
-        "pnl_usd": -48.05
+        "value_usd": 356.08,
+        "price_usd": 0.00017421053644241905,
+        "pnl_usd": -43.92
       }
     },
     {
@@ -4835,37 +4895,11 @@
       "avg_exit_mc": null,
       "cost_basis_mode": "net",
       "onchain_amount": 6539851.060832,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
+      "onchain_checked_et": "2027-01-01 01:35:35 EST",
       "unrealized": {
         "value_usd": 116.74,
         "price_usd": 1.7850349125846854e-05,
         "pnl_usd": 16.74
-      }
-    },
-    {
-      "mint": "J4xJFwttqUPnJvsYTVkhiUKsueL1rNbNVxa3objApump",
-      "symbol": "SIP",
-      "status": "manual",
-      "cost_usd": 150.05,
-      "cost_src": "cost_usd (net)",
-      "cost_sol": null,
-      "tokens_ui": 25923350.075829,
-      "entry_mc": 5788.0,
-      "tp_multiple": null,
-      "tp_target_mc": null,
-      "opened_et": "2027-01-01T01:05:00-0500",
-      "holding_account": null,
-      "realized_sold_usd": 0.0,
-      "realized_pnl_usd": null,
-      "original_cost_usd": 150.05,
-      "avg_exit_mc": null,
-      "cost_basis_mode": "net",
-      "onchain_amount": 0.0,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
-      "unrealized": {
-        "value_usd": 0.0,
-        "price_usd": 2.040782957403912e-06,
-        "pnl_usd": -150.05
       }
     },
     {
@@ -4887,7 +4921,7 @@
       "avg_exit_mc": 694798.0,
       "cost_basis_mode": "net",
       "reentry": {
-        "supply": 947573931.377248,
+        "supply": 947573931.37176,
         "reentry_usd": 2680.0,
         "reentry_tokens": 6461610.941454,
         "all_buys_usd": 5970.0,
@@ -4897,17 +4931,17 @@
         "reentry_avg_mc": 393013.16,
         "all_buys_avg_mc": 280606.79,
         "breakeven_mc": 99890.32,
-        "as_of_ts": 1798785298662
+        "as_of_ts": 1798785335660
       },
       "reentry_avg_mc": 393013.16,
       "all_buys_avg_mc": 280606.79,
       "breakeven_mc": 99890.32,
-      "onchain_amount": 14220844.908473,
-      "onchain_checked_et": "2027-01-01 01:34:58 EST",
+      "onchain_amount": 14221742.038937,
+      "onchain_checked_et": "2027-01-01 01:35:35 EST",
       "unrealized": {
-        "value_usd": 13433.26,
-        "price_usd": 0.0009446174406734172,
-        "pnl_usd": 11952.14
+        "value_usd": 12718.57,
+        "price_usd": 0.0008943049296564437,
+        "pnl_usd": 11237.45
       }
     }
   ],
@@ -4933,15 +4967,15 @@
     }
   },
   "cash_snapshot": {
-    "as_of_et": "2027-01-01 01:35:00 EST",
+    "as_of_et": "2027-01-01 01:35:37 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 4.727397989,
-    "sol_price_usd": 60.09277828520361,
-    "sol_usd_approx": 284.08,
+    "sol_native": 4.727397991,
+    "sol_price_usd": 60.101312731995066,
+    "sol_usd_approx": 284.12,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 284.09,
+    "total_cash_usd_approx": 284.13,
     "note": "Live cash: 4.7274 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798785300305
+    "as_of_ts": 1798785337471
   },
   "recent_notes": [
     {
@@ -5008,11 +5042,11 @@
   ],
   "wallet_onchain": {
     "address": "9UpbfLG7qJAjEQK44FzY1ZtAS22jpb97fW9mYwZAgRgk",
-    "generated_et": "2027-01-01 01:34:58 EST",
-    "generated_ts": 1798785298664,
+    "generated_et": "2027-01-01 01:35:35 EST",
+    "generated_ts": 1798785335661,
     "source": "box dashboard_snapshot.py getTokenAccountsByOwner (SPL + Token-2022) + Bordrless holdings",
     "ok": true,
-    "sol": 4.727397989,
+    "sol": 4.727397991,
     "tokens": [
       {
         "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
@@ -5051,7 +5085,7 @@
       },
       {
         "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-        "amount": 14220844.908473,
+        "amount": 14221742.038937,
         "program": "token-2022"
       },
       {
@@ -5146,37 +5180,37 @@
       }
     ],
     "prices": {
-      "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 0.00012112561759275535,
-      "3WmpU5zjxR498KgKkkNbbm2pA721Mu7DyhwZUgmqcT1x": 1.0490508783841783e-05,
-      "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw": 3.176932126957218e-05,
+      "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 0.00014501239605768914,
+      "3WmpU5zjxR498KgKkkNbbm2pA721Mu7DyhwZUgmqcT1x": 6.995106903313908e-06,
+      "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw": 3.040592694115223e-05,
       "4K9K8r2hhkrnUw2RWa3EV9DptRY4PMLXzWFdGyqEpump": 2.4938233615531994e-06,
       "6m6aN5YFrRK3H8q8RiB7pNM6kHJse14s7Cqmcf5Epump": 1.6504960883365015e-06,
       "8qhncbyPqQFDWdiJcyydAn8DWMU17Hd1bnxpKvQgPs86": 7.424771967753634e-06,
-      "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 0.0009446174406734172,
-      "9MMg3eBDTuuF5dhEMZqo8xkLsdFhQZAUM9RwdKbmKPVk": 6.543898410311217e-06,
-      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 1019.1722920412826,
+      "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 0.0008943049296564437,
+      "9MMg3eBDTuuF5dhEMZqo8xkLsdFhQZAUM9RwdKbmKPVk": 6.1441553901758065e-06,
+      "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": 1021.4223425502786,
       "Aq1bPMdv1AT7nF4KAJ6MoozyUZVzKMcGrx41BWoHpump": 2.465238191850854e-06,
       "CvAeH6fJbsfTbWf2ntFL6hrT6m67uVevQNPjdTRqTray": 1.6464282307346039e-06,
       "EhRvJTXPdTkXaT2noTEoYkgoMmM2z14sUVoPtXE4kyKN": 1.719167372732156e-06,
-      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9986658395268707,
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 0.9986336374166856,
       "FBoXGH8AT28KehJ4TfSX2B7MD6ChEBitDnKcipXBpump": 1.9736763439024358e-06,
       "GD5rZmFnmQmSoHUnquRSGC8F85CZCZQKxSUpVbNFo7N": 6.009929958070829e-06,
       "GEPzbCXgxQoeWBBtnh1MFF9nZB7StpLmMLLh32da6Xzn": 1.8422956406874625e-06,
-      "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump": 2.491965960909896e-05,
+      "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump": 2.548636194259023e-05,
       "GYDZrHLa4zTqNAjKJtUKXYW78yL27dphHGJfbLWqpump": 1.507660593674606e-06,
-      "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": 0.00018354638106299345,
+      "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": 0.00017421053644241905,
       "H4mFufiuoRaGSP3STT9eF23kPDNDPYL8r76KssqNpump": 1.7631242334787653e-06,
       "Ho6Q8Q4emqnyRyC5c6ETV2d1Wdiv6trsERqnCrpazpks": 5.520140810426472e-06,
       "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump": 1.7850349125846854e-05,
-      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1091.8828777083102,
+      "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": 1091.7096253058764,
       "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": 389.09663711616076
     }
   },
   "realized": {
-    "generated_et": "2027-01-01 01:35:00 EST",
-    "n_trades": 166,
+    "generated_et": "2027-01-01 01:35:37 EST",
+    "n_trades": 170,
     "n_known": 150,
-    "n_unknown": 16,
+    "n_unknown": 20,
     "realized_pnl_sol": 27.549545,
     "realized_pnl_usd": 4757.1,
     "today": {
@@ -5213,6 +5247,30 @@
         ]
       },
       {
+        "symbol": "GOAT2",
+        "source": "meteora/GOAT2_POSITION.json",
+        "flags": [
+          "no sell sig on disk: proceeds from position file only (not chain-verified)",
+          "cost UNKNOWN"
+        ]
+      },
+      {
+        "symbol": "HERPES",
+        "source": "meteora/HERPES_POSITION.json",
+        "flags": [
+          "no sell sig on disk: proceeds from position file only (not chain-verified)",
+          "cost UNKNOWN"
+        ]
+      },
+      {
+        "symbol": "LASTSTOP",
+        "source": "meteora/LASTSTOP_POSITION.json",
+        "flags": [
+          "no sell sig on disk: proceeds from position file only (not chain-verified)",
+          "cost UNKNOWN"
+        ]
+      },
+      {
         "symbol": "PAIR",
         "source": "meteora/PAIR_POSITION.json",
         "flags": [
@@ -5239,6 +5297,14 @@
       {
         "symbol": "SAC",
         "source": "meteora/SAC_POSITION.json",
+        "flags": [
+          "no sell sig on disk: proceeds from position file only (not chain-verified)",
+          "cost UNKNOWN"
+        ]
+      },
+      {
+        "symbol": "SIP",
+        "source": "meteora/SIP_POSITION.json",
         "flags": [
           "no sell sig on disk: proceeds from position file only (not chain-verified)",
           "cost UNKNOWN"
@@ -5315,24 +5381,24 @@
     "method": "proceeds = wallet SOL change of each sell tx (chain) when every listed sell sig resolves and is not below the file figure; else the position file's recorded proceeds. USD = proceeds_sol x SOL price at sell recorded in the file (else SOL price at entry). Excludes Liar's Dice Arc wallets."
   },
   "cash": {
-    "as_of_et": "2027-01-01 01:35:00 EST",
+    "as_of_et": "2027-01-01 01:35:37 EST",
     "source": "live: Solana getBalance + Arc USDC balanceOf (box)",
-    "sol_native": 4.727397989,
-    "sol_price_usd": 60.09277828520361,
-    "sol_usd_approx": 284.08,
+    "sol_native": 4.727397991,
+    "sol_price_usd": 60.101312731995066,
+    "sol_usd_approx": 284.12,
     "arc_usdc": 0.009379,
-    "total_cash_usd_approx": 284.09,
+    "total_cash_usd_approx": 284.13,
     "note": "Live cash: 4.7274 SOL + Arc USDC $0.01 (Liar's Dice Arc wallets excluded)",
-    "as_of_ts": 1798785300305
+    "as_of_ts": 1798785337471
   },
   "unrealized": {
-    "n": 5,
-    "value_usd": 13550.0,
-    "cost_usd": 2179.27,
-    "pnl_usd": 11370.73,
+    "n": 3,
+    "value_usd": 13191.4,
+    "cost_usd": 1981.12,
+    "pnl_usd": 11210.28,
     "pnl_sol": null,
-    "sol_price_usd": 60.09277828520361,
-    "as_of_et": "2027-01-01 01:35:00 EST"
+    "sol_price_usd": 60.101312731995066,
+    "as_of_et": "2027-01-01 01:35:37 EST"
   },
   "holder_history": {
     "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
@@ -6083,10 +6149,6 @@
         [
           1798763454,
           169972
-        ],
-        [
-          1798763680,
-          170010
         ],
         [
           1798763740,
@@ -7431,6 +7493,10 @@
         [
           1798785272,
           193591
+        ],
+        [
+          1798785333,
+          193575
         ]
       ],
       "d": [
@@ -7519,8 +7585,8 @@
           5637
         ],
         [
-          1798629350,
-          5633
+          1798629652,
+          5629
         ],
         [
           1798629953,
@@ -7603,8 +7669,8 @@
           5561
         ],
         [
-          1798642808,
-          5558
+          1798643110,
+          5560
         ],
         [
           1798643411,
@@ -7623,8 +7689,8 @@
           5499
         ],
         [
-          1798645523,
-          5496
+          1798645824,
+          5502
         ],
         [
           1798646126,
@@ -7687,8 +7753,8 @@
           5564
         ],
         [
-          1798654212,
-          5560
+          1798654602,
+          5564
         ],
         [
           1798655080,
@@ -7707,8 +7773,8 @@
           5573
         ],
         [
-          1798656952,
-          5573
+          1798657254,
+          5574
         ],
         [
           1798657556,
@@ -7771,8 +7837,8 @@
           5586
         ],
         [
-          1798666234,
-          5514
+          1798666535,
+          5513
         ],
         [
           1798667083,
@@ -7791,8 +7857,8 @@
           5488
         ],
         [
-          1798669509,
-          5493
+          1798669811,
+          5492
         ],
         [
           1798670113,
@@ -7811,8 +7877,8 @@
           5479
         ],
         [
-          1798672244,
-          5481
+          1798672612,
+          5486
         ],
         [
           1798672854,
@@ -7835,8 +7901,8 @@
           5533
         ],
         [
-          1798675504,
-          5526
+          1798675805,
+          5521
         ],
         [
           1798676107,
@@ -7855,8 +7921,8 @@
           5508
         ],
         [
-          1798678229,
-          5504
+          1798678530,
+          5506
         ],
         [
           1798678832,
@@ -7875,8 +7941,8 @@
           5513
         ],
         [
-          1798680943,
-          5513
+          1798681327,
+          5544
         ],
         [
           1798681507,
@@ -7895,8 +7961,8 @@
           5922
         ],
         [
-          1798683614,
-          5950
+          1798683915,
+          5955
         ],
         [
           1798684217,
@@ -7919,8 +7985,8 @@
           5973
         ],
         [
-          1798686949,
-          6006
+          1798687201,
+          6007
         ],
         [
           1798687502,
@@ -7939,8 +8005,8 @@
           6017
         ],
         [
-          1798689602,
-          6023
+          1798689903,
+          6017
         ],
         [
           1798690205,
@@ -7959,8 +8025,8 @@
           6027
         ],
         [
-          1798692316,
-          6023
+          1798692618,
+          6028
         ],
         [
           1798692920,
@@ -7979,8 +8045,8 @@
           6044
         ],
         [
-          1798695044,
-          6043
+          1798695345,
+          6041
         ],
         [
           1798695647,
@@ -7999,16 +8065,16 @@
           6071
         ],
         [
-          1798697751,
-          6078
+          1798698027,
+          6101
         ],
         [
-          1798698329,
-          6181
+          1798698627,
+          6903
         ],
         [
-          1798699038,
-          12197
+          1798698933,
+          10911
         ],
         [
           1798699626,
@@ -8023,8 +8089,8 @@
           18116
         ],
         [
-          1798701339,
-          19708
+          1798701641,
+          20472
         ],
         [
           1798701942,
@@ -8043,8 +8109,8 @@
           35546
         ],
         [
-          1798704036,
-          36162
+          1798704337,
+          36845
         ],
         [
           1798704639,
@@ -8063,8 +8129,8 @@
           48946
         ],
         [
-          1798706704,
-          50567
+          1798707005,
+          51861
         ],
         [
           1798707307,
@@ -8083,12 +8149,12 @@
           56670
         ],
         [
-          1798709405,
-          57289
+          1798709706,
+          59510
         ],
         [
-          1798710008,
-          60586
+          1798710310,
+          62009
         ],
         [
           1798710611,
@@ -8103,12 +8169,12 @@
           67600
         ],
         [
-          1798712150,
-          68789
+          1798712443,
+          69496
         ],
         [
-          1798712745,
-          71886
+          1798713037,
+          75124
         ],
         [
           1798713300,
@@ -8127,8 +8193,8 @@
           81752
         ],
         [
-          1798715417,
-          82217
+          1798715718,
+          82932
         ],
         [
           1798716005,
@@ -8147,8 +8213,8 @@
           86934
         ],
         [
-          1798718100,
-          87776
+          1798718401,
+          88936
         ],
         [
           1798718703,
@@ -8167,12 +8233,12 @@
           93133
         ],
         [
-          1798720846,
-          93859
+          1798721129,
+          94077
         ],
         [
-          1798721400,
-          96754
+          1798721748,
+          98129
         ],
         [
           1798722050,
@@ -8187,12 +8253,12 @@
           102032
         ],
         [
-          1798723537,
-          102199
+          1798723839,
+          102487
         ],
         [
-          1798724100,
-          103278
+          1798724402,
+          104174
         ],
         [
           1798724704,
@@ -8211,8 +8277,8 @@
           107413
         ],
         [
-          1798726814,
-          107613
+          1798727116,
+          108003
         ],
         [
           1798727400,
@@ -8231,12 +8297,12 @@
           113024
         ],
         [
-          1798729511,
-          114344
+          1798729813,
+          114607
         ],
         [
-          1798730114,
-          114865
+          1798730416,
+          115690
         ],
         [
           1798730705,
@@ -8251,12 +8317,12 @@
           119716
         ],
         [
-          1798732211,
-          119960
+          1798732513,
+          120285
         ],
         [
-          1798732814,
-          120547
+          1798733115,
+          121564
         ],
         [
           1798733417,
@@ -8271,12 +8337,12 @@
           126898
         ],
         [
-          1798734901,
-          127164
+          1798735210,
+          127611
         ],
         [
-          1798735511,
-          128193
+          1798735813,
+          128523
         ],
         [
           1798736100,
@@ -8291,12 +8357,12 @@
           134837
         ],
         [
-          1798737650,
-          137101
+          1798737940,
+          137844
         ],
         [
-          1798738242,
-          139156
+          1798738544,
+          141099
         ],
         [
           1798738846,
@@ -8315,12 +8381,12 @@
           144909
         ],
         [
-          1798740907,
-          145323
+          1798741208,
+          145510
         ],
         [
-          1798741537,
-          146167
+          1798741839,
+          146239
         ],
         [
           1798742140,
@@ -8335,12 +8401,12 @@
           148651
         ],
         [
-          1798743625,
-          149215
+          1798743900,
+          149811
         ],
         [
-          1798744222,
-          150634
+          1798744536,
+          152019
         ],
         [
           1798744817,
@@ -8355,12 +8421,12 @@
           154945
         ],
         [
-          1798746307,
-          155310
+          1798746600,
+          155386
         ],
         [
-          1798746925,
-          155732
+          1798747227,
+          155852
         ],
         [
           1798747522,
@@ -8375,12 +8441,12 @@
           157191
         ],
         [
-          1798749017,
-          157384
+          1798749335,
+          157547
         ],
         [
-          1798749641,
-          157730
+          1798749900,
+          157747
         ],
         [
           1798750241,
@@ -8399,12 +8465,12 @@
           159450
         ],
         [
-          1798752309,
-          159558
+          1798752611,
+          159569
         ],
         [
-          1798752913,
-          159555
+          1798753214,
+          160082
         ],
         [
           1798753515,
@@ -8419,12 +8485,12 @@
           160828
         ],
         [
-          1798755005,
-          161301
+          1798755307,
+          161573
         ],
         [
-          1798755608,
-          161830
+          1798755910,
+          161768
         ],
         [
           1798756212,
@@ -8439,12 +8505,12 @@
           162187
         ],
         [
-          1798757700,
-          162103
+          1798758002,
+          162067
         ],
         [
-          1798758304,
-          162011
+          1798758605,
+          161972
         ],
         [
           1798758907,
@@ -8459,12 +8525,12 @@
           167579
         ],
         [
-          1798760447,
-          167831
+          1798760727,
+          167943
         ],
         [
-          1798761000,
-          168557
+          1798761302,
+          168764
         ],
         [
           1798761604,
@@ -8479,12 +8545,8 @@
           169626
         ],
         [
-          1798763129,
-          169876
-        ],
-        [
-          1798763681,
-          170010
+          1798763431,
+          169964
         ],
         [
           1798763743,
@@ -8495,12 +8557,12 @@
           170017
         ],
         [
-          1798763967,
-          170049
+          1798763942,
+          170055
         ],
         [
-          1798764088,
-          170146
+          1798764027,
+          170065
         ],
         [
           1798764127,
@@ -8515,12 +8577,12 @@
           170165
         ],
         [
-          1798764307,
-          170550
+          1798764268,
+          170517
         ],
         [
-          1798764368,
-          171186
+          1798764329,
+          171088
         ],
         [
           1798764389,
@@ -8535,12 +8597,12 @@
           171191
         ],
         [
-          1798764570,
-          171162
+          1798764548,
+          171181
         ],
         [
-          1798764691,
-          171144
+          1798764630,
+          171150
         ],
         [
           1798764693,
@@ -8555,12 +8617,12 @@
           171110
         ],
         [
-          1798764986,
-          171492
+          1798764932,
+          171110
         ],
         [
-          1798765046,
-          173517
+          1798764992,
+          171492
         ],
         [
           1798765053,
@@ -8579,7 +8641,7 @@
           174092
         ],
         [
-          1798765294,
+          1798765288,
           174248
         ],
         [
@@ -8599,12 +8661,12 @@
           175905
         ],
         [
-          1798765589,
-          176045
+          1798765535,
+          175905
         ],
         [
-          1798765649,
-          176116
+          1798765596,
+          176045
         ],
         [
           1798765656,
@@ -8619,11 +8681,11 @@
           176147
         ],
         [
-          1798765837,
-          176149
+          1798765830,
+          176147
         ],
         [
-          1798765897,
+          1798765891,
           176167
         ],
         [
@@ -8643,8 +8705,8 @@
           176424
         ],
         [
-          1798766233,
-          176451
+          1798766199,
+          176433
         ],
         [
           1798766259,
@@ -8663,8 +8725,8 @@
           176701
         ],
         [
-          1798766501,
-          176763
+          1798766474,
+          176747
         ],
         [
           1798766535,
@@ -8683,12 +8745,12 @@
           176861
         ],
         [
-          1798766776,
-          176960
+          1798766742,
+          176868
         ],
         [
-          1798766836,
-          176957
+          1798766802,
+          176960
         ],
         [
           1798766863,
@@ -8703,11 +8765,11 @@
           176962
         ],
         [
-          1798767043,
+          1798767017,
           177226
         ],
         [
-          1798767104,
+          1798767077,
           177468
         ],
         [
@@ -8727,8 +8789,8 @@
           177660
         ],
         [
-          1798767607,
-          177796
+          1798767547,
+          177713
         ],
         [
           1798767641,
@@ -8747,8 +8809,8 @@
           177848
         ],
         [
-          1798767939,
-          177877
+          1798767879,
+          177854
         ],
         [
           1798767993,
@@ -8767,7 +8829,7 @@
           178346
         ],
         [
-          1798768301,
+          1798768286,
           178393
         ],
         [
@@ -8787,12 +8849,12 @@
           178514
         ],
         [
-          1798768588,
-          178525
+          1798768542,
+          178514
         ],
         [
-          1798768648,
-          178532
+          1798768603,
+          178525
         ],
         [
           1798768663,
@@ -8811,7 +8873,7 @@
           178645
         ],
         [
-          1798768904,
+          1798768889,
           178667
         ],
         [
@@ -8831,8 +8893,8 @@
           178732
         ],
         [
-          1798769191,
-          178833
+          1798769145,
+          178731
         ],
         [
           1798769206,
@@ -8851,8 +8913,8 @@
           179099
         ],
         [
-          1798769507,
-          179340
+          1798769447,
+          179207
         ],
         [
           1798769533,
@@ -8871,11 +8933,11 @@
           179464
         ],
         [
-          1798769774,
+          1798769749,
           179486
         ],
         [
-          1798769835,
+          1798769809,
           179501
         ],
         [
@@ -8895,8 +8957,8 @@
           179606
         ],
         [
-          1798770110,
-          179634
+          1798770076,
+          179625
         ],
         [
           1798770136,
@@ -8915,8 +8977,8 @@
           179898
         ],
         [
-          1798770377,
-          179901
+          1798770352,
+          179899
         ],
         [
           1798770412,
@@ -8935,8 +8997,8 @@
           179945
         ],
         [
-          1798770698,
-          180095
+          1798770653,
+          179998
         ],
         [
           1798770713,
@@ -8955,8 +9017,8 @@
           180520
         ],
         [
-          1798771075,
-          180639
+          1798771015,
+          180518
         ],
         [
           1798771119,
@@ -8979,8 +9041,8 @@
           180692
         ],
         [
-          1798771420,
-          180634
+          1798771377,
+          180638
         ],
         [
           1798771437,
@@ -8999,8 +9061,8 @@
           180662
         ],
         [
-          1798771678,
-          180655
+          1798771661,
+          180661
         ],
         [
           1798771722,
@@ -9019,7 +9081,7 @@
           180856
         ],
         [
-          1798771963,
+          1798771919,
           180862
         ],
         [
@@ -9083,7 +9145,7 @@
           180971
         ],
         [
-          1798772824,
+          1798772807,
           180984
         ],
         [
@@ -9103,8 +9165,8 @@
           181033
         ],
         [
-          1798773109,
-          181026
+          1798773065,
+          181030
         ],
         [
           1798773126,
@@ -9167,7 +9229,7 @@
           181468
         ],
         [
-          1798773970,
+          1798773953,
           181509
         ],
         [
@@ -9187,8 +9249,8 @@
           181718
         ],
         [
-          1798774255,
-          181832
+          1798774212,
+          181718
         ],
         [
           1798774272,
@@ -9271,7 +9333,7 @@
           182660
         ],
         [
-          1798775400,
+          1798775358,
           182730
         ],
         [
@@ -9355,8 +9417,8 @@
           183729
         ],
         [
-          1798776546,
-          183905
+          1798776518,
+          183872
         ],
         [
           1798776578,
@@ -9439,8 +9501,8 @@
           185377
         ],
         [
-          1798777663,
-          185400
+          1798777693,
+          185403
         ],
         [
           1798777724,
@@ -9523,8 +9585,8 @@
           186683
         ],
         [
-          1798778809,
-          186687
+          1798778839,
+          186692
         ],
         [
           1798778869,
@@ -9543,8 +9605,8 @@
           186704
         ],
         [
-          1798779080,
-          186711
+          1798779124,
+          186708
         ],
         [
           1798779140,
@@ -9607,7 +9669,7 @@
           187200
         ],
         [
-          1798779982,
+          1798779999,
           187194
         ],
         [
@@ -9627,8 +9689,8 @@
           187472
         ],
         [
-          1798780255,
-          187780
+          1798780300,
+          187808
         ],
         [
           1798780315,
@@ -9691,7 +9753,7 @@
           188683
         ],
         [
-          1798781250,
+          1798781265,
           188696
         ],
         [
@@ -9711,8 +9773,8 @@
           188869
         ],
         [
-          1798781506,
-          188864
+          1798781552,
+          188987
         ],
         [
           1798781566,
@@ -9727,112 +9789,116 @@
           189014
         ],
         [
-          1798781807,
-          189079
+          1798781747,
+          189019
         ],
         [
           1798781868,
           189147
         ],
         [
-          1798781988,
-          189213
+          1798781928,
+          189208
         ],
         [
-          1798782109,
-          189451
+          1798782048,
+          189274
         ],
         [
-          1798782229,
-          189633
+          1798782169,
+          189478
         ],
         [
-          1798782350,
-          189702
+          1798782290,
+          189659
+        ],
+        [
+          1798782424,
+          189755
         ],
         [
           1798782484,
           189777
         ],
         [
-          1798782545,
-          189898
+          1798782618,
+          190070
         ],
         [
-          1798782679,
-          190148
+          1798782739,
+          190264
         ],
         [
-          1798782799,
-          190349
+          1798782860,
+          190429
         ],
         [
-          1798782920,
-          190487
-        ],
-        [
-          1798783041,
-          190541
+          1798782980,
+          190505
         ],
         [
           1798783101,
           190596
         ],
         [
-          1798783221,
-          190659
+          1798783161,
+          190606
         ],
         [
-          1798783342,
-          190709
+          1798783282,
+          190662
         ],
         [
-          1798783463,
-          190921
+          1798783402,
+          190826
         ],
         [
-          1798783615,
-          191083
+          1798783555,
+          190997
         ],
         [
           1798783675,
           191181
         ],
         [
-          1798784007,
-          191711
+          1798783796,
+          191371
         ],
         [
-          1798784127,
-          191864
+          1798784067,
+          191806
         ],
         [
-          1798784248,
-          192073
+          1798784188,
+          191976
         ],
         [
-          1798784369,
-          192267
+          1798784309,
+          192157
         ],
         [
           1798784429,
           192343
         ],
         [
-          1798784550,
-          192521
+          1798784490,
+          192423
         ],
         [
-          1798784670,
-          192728
+          1798784610,
+          192627
         ],
         [
-          1798784791,
-          192897
+          1798784731,
+          192813
         ],
         [
-          1798784972,
-          193181
+          1798784852,
+          193004
+        ],
+        [
+          1798785033,
+          193278
         ]
       ]
     },
@@ -10772,6 +10838,10 @@
         [
           1798785272,
           7949
+        ],
+        [
+          1798785333,
+          7944
         ]
       ],
       "d": [
@@ -12328,6 +12398,10 @@
           7898
         ],
         [
+          1798781733,
+          7895
+        ],
+        [
           1798782799,
           7918
         ],
@@ -12450,818 +12524,923 @@
         [
           1798784972,
           7956
+        ],
+        [
+          1798785033,
+          7952
         ]
       ]
     },
-    "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump": {
-      "symbol": "G.O.A.T",
-      "created_ts": 1798780899.0,
+    "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": {
+      "symbol": "AGENT4",
+      "created_ts": 1798775585.0,
       "created_src": "Jupiter firstPool.createdAt",
       "m": [
         [
+          1798778837,
+          14289
+        ],
+        [
+          1798778897,
+          14420
+        ],
+        [
+          1798778958,
+          14835
+        ],
+        [
+          1798779018,
+          15179
+        ],
+        [
+          1798779078,
+          15379
+        ],
+        [
+          1798779139,
+          15713
+        ],
+        [
+          1798779199,
+          15836
+        ],
+        [
+          1798779259,
+          16248
+        ],
+        [
+          1798779320,
+          16521
+        ],
+        [
+          1798779380,
+          16872
+        ],
+        [
+          1798779440,
+          17087
+        ],
+        [
+          1798779501,
+          17322
+        ],
+        [
+          1798779561,
+          17684
+        ],
+        [
+          1798779621,
+          18116
+        ],
+        [
+          1798779695,
+          18778
+        ],
+        [
+          1798779755,
+          19504
+        ],
+        [
+          1798779816,
+          19827
+        ],
+        [
+          1798779876,
+          20186
+        ],
+        [
+          1798779937,
+          20525
+        ],
+        [
+          1798779997,
+          20775
+        ],
+        [
+          1798780057,
+          21082
+        ],
+        [
+          1798780118,
+          21345
+        ],
+        [
+          1798780178,
+          21746
+        ],
+        [
+          1798780238,
+          22054
+        ],
+        [
+          1798780299,
+          23197
+        ],
+        [
+          1798780359,
+          25131
+        ],
+        [
+          1798780419,
+          26291
+        ],
+        [
+          1798780479,
+          26895
+        ],
+        [
+          1798780540,
+          27083
+        ],
+        [
+          1798780600,
+          27598
+        ],
+        [
+          1798780660,
+          27856
+        ],
+        [
+          1798780721,
+          29538
+        ],
+        [
+          1798780781,
+          29783
+        ],
+        [
+          1798780841,
+          30810
+        ],
+        [
+          1798780902,
+          31703
+        ],
+        [
+          1798780962,
+          31885
+        ],
+        [
+          1798781022,
+          32201
+        ],
+        [
+          1798781083,
+          32338
+        ],
+        [
+          1798781143,
+          32838
+        ],
+        [
+          1798781203,
+          32969
+        ],
+        [
+          1798781263,
+          33170
+        ],
+        [
+          1798781324,
+          33365
+        ],
+        [
+          1798781384,
+          33570
+        ],
+        [
+          1798781444,
+          33750
+        ],
+        [
+          1798781504,
+          33999
+        ],
+        [
+          1798781565,
+          34729
+        ],
+        [
+          1798781625,
+          35577
+        ],
+        [
+          1798781685,
+          35937
+        ],
+        [
+          1798781745,
+          36449
+        ],
+        [
+          1798781806,
+          36845
+        ],
+        [
+          1798781866,
+          37988
+        ],
+        [
+          1798781926,
+          38093
+        ],
+        [
+          1798781987,
+          38576
+        ],
+        [
+          1798782047,
+          38732
+        ],
+        [
+          1798782107,
+          38929
+        ],
+        [
+          1798782168,
+          39062
+        ],
+        [
+          1798782228,
+          39094
+        ],
+        [
+          1798782288,
+          39102
+        ],
+        [
           1798782348,
-          3069
+          40352
         ],
         [
           1798782409,
-          3387
+          40344
         ],
         [
           1798782469,
-          3644
+          41828
         ],
         [
           1798782529,
-          4396
+          42012
         ],
         [
           1798782590,
-          4798
+          42376
         ],
         [
           1798782650,
-          5147
+          42701
         ],
         [
           1798782724,
-          5575
+          43252
         ],
         [
           1798782784,
-          5918
+          43544
         ],
         [
           1798782845,
-          6265
+          46051
         ],
         [
           1798782918,
-          6577
+          46855
         ],
         [
           1798782979,
-          6738
+          47012
         ],
         [
           1798783039,
-          6803
+          48257
         ],
         [
           1798783099,
-          6815
+          48168
         ],
         [
           1798783160,
-          6830
+          48928
         ],
         [
           1798783220,
-          6867
+          48855
         ],
         [
           1798783280,
-          6898
+          49685
         ],
         [
           1798783341,
-          6895
+          49804
         ],
         [
           1798783401,
-          6905
+          51030
         ],
         [
-          1798783461,
-          6904
-        ],
-        [
-          1798783521,
-          6913
-        ],
-        [
-          1798783582,
-          6915
-        ],
-        [
-          1798783642,
-          6933
-        ],
-        [
-          1798783702,
-          6943
-        ],
-        [
-          1798783763,
-          7133
-        ],
-        [
-          1798783855,
-          7504
-        ],
-        [
-          1798783915,
-          7769
-        ],
-        [
-          1798783975,
-          8588
-        ],
-        [
-          1798784096,
-          9401
-        ],
-        [
-          1798784307,
-          10301
-        ],
-        [
-          1798784367,
-          11223
-        ],
-        [
-          1798784427,
-          11419
-        ],
-        [
-          1798784488,
-          11585
-        ],
-        [
-          1798784548,
-          12146
-        ],
-        [
-          1798784609,
-          12351
-        ],
-        [
-          1798784669,
-          12528
-        ],
-        [
-          1798784729,
-          12703
-        ],
-        [
-          1798784790,
-          12825
-        ],
-        [
-          1798784850,
-          12969
-        ],
-        [
-          1798784910,
-          13136
-        ],
-        [
-          1798784970,
-          13268
-        ],
-        [
-          1798785031,
-          13349
-        ],
-        [
-          1798785091,
-          13458
-        ],
-        [
-          1798785152,
-          13596
-        ],
-        [
-          1798785212,
-          13683
-        ],
-        [
-          1798785272,
-          13901
+          1798785333,
+          62383
         ]
       ],
       "d": [
         [
-          1798780899,
-          45
+          1798775585,
+          275
         ],
         [
-          1798780948,
-          217
+          1798775599,
+          275
         ],
         [
-          1798781009,
-          296
+          1798775659,
+          610
         ],
         [
-          1798781069,
-          409
+          1798775720,
+          697
         ],
         [
-          1798781129,
-          523
+          1798775780,
+          937
         ],
         [
-          1798781190,
-          726
+          1798775840,
+          1105
         ],
         [
-          1798781250,
-          1017
+          1798775901,
+          1364
         ],
         [
-          1798781310,
-          1121
+          1798775961,
+          1517
         ],
         [
-          1798781370,
-          1306
+          1798776021,
+          1632
         ],
         [
-          1798781431,
-          1368
+          1798776095,
+          1793
         ],
         [
-          1798781491,
-          1414
+          1798776155,
+          1936
         ],
         [
-          1798781552,
-          1456
+          1798776216,
+          2066
         ],
         [
-          1798781612,
-          1462
+          1798776276,
+          2267
         ],
         [
-          1798781672,
-          1481
+          1798776337,
+          2594
+        ],
+        [
+          1798776397,
+          3086
+        ],
+        [
+          1798776457,
+          3385
+        ],
+        [
+          1798776518,
+          3782
+        ],
+        [
+          1798776578,
+          4174
+        ],
+        [
+          1798776638,
+          4558
+        ],
+        [
+          1798776699,
+          4947
+        ],
+        [
+          1798776759,
+          5183
+        ],
+        [
+          1798776819,
+          5349
+        ],
+        [
+          1798776879,
+          5466
+        ],
+        [
+          1798776940,
+          5635
+        ],
+        [
+          1798777000,
+          5821
+        ],
+        [
+          1798777060,
+          6003
+        ],
+        [
+          1798777121,
+          6315
+        ],
+        [
+          1798777181,
+          6529
+        ],
+        [
+          1798777241,
+          6869
+        ],
+        [
+          1798777302,
+          7028
+        ],
+        [
+          1798777362,
+          7028
+        ],
+        [
+          1798777422,
+          7056
+        ],
+        [
+          1798777483,
+          7075
+        ],
+        [
+          1798777543,
+          7078
+        ],
+        [
+          1798777603,
+          7088
+        ],
+        [
+          1798777663,
+          7110
+        ],
+        [
+          1798777724,
+          7120
+        ],
+        [
+          1798777784,
+          7144
+        ],
+        [
+          1798777844,
+          7191
+        ],
+        [
+          1798777904,
+          7324
+        ],
+        [
+          1798777965,
+          7494
+        ],
+        [
+          1798778025,
+          7527
+        ],
+        [
+          1798778085,
+          7759
+        ],
+        [
+          1798778145,
+          7992
+        ],
+        [
+          1798778206,
+          8840
+        ],
+        [
+          1798778266,
+          9367
+        ],
+        [
+          1798778326,
+          9830
+        ],
+        [
+          1798778387,
+          10479
+        ],
+        [
+          1798778447,
+          10698
+        ],
+        [
+          1798778507,
+          11708
+        ],
+        [
+          1798778537,
+          12067
+        ],
+        [
+          1798778568,
+          12429
+        ],
+        [
+          1798778597,
+          12668
+        ],
+        [
+          1798778628,
+          12971
+        ],
+        [
+          1798778658,
+          13274
+        ],
+        [
+          1798778688,
+          13487
+        ],
+        [
+          1798778718,
+          13737
+        ],
+        [
+          1798778748,
+          13808
+        ],
+        [
+          1798778778,
+          14117
+        ],
+        [
+          1798778809,
+          14231
+        ],
+        [
+          1798778839,
+          14323
+        ],
+        [
+          1798778869,
+          14373
+        ],
+        [
+          1798778899,
+          14559
+        ],
+        [
+          1798778929,
+          14785
+        ],
+        [
+          1798778959,
+          14887
+        ],
+        [
+          1798778990,
+          15088
+        ],
+        [
+          1798779020,
+          15214
+        ],
+        [
+          1798779050,
+          15317
+        ],
+        [
+          1798779080,
+          15458
+        ],
+        [
+          1798779124,
+          15657
+        ],
+        [
+          1798779140,
+          15742
+        ],
+        [
+          1798779184,
+          15804
+        ],
+        [
+          1798779201,
+          15858
+        ],
+        [
+          1798779245,
+          16127
+        ],
+        [
+          1798779261,
+          16379
+        ],
+        [
+          1798779318,
+          16606
+        ],
+        [
+          1798779321,
+          16606
+        ],
+        [
+          1798779379,
+          16904
+        ],
+        [
+          1798779395,
+          16904
+        ],
+        [
+          1798779439,
+          17116
+        ],
+        [
+          1798779455,
+          17116
+        ],
+        [
+          1798779499,
+          17380
+        ],
+        [
+          1798779516,
+          17380
+        ],
+        [
+          1798779560,
+          17765
+        ],
+        [
+          1798779576,
+          17765
+        ],
+        [
+          1798779620,
+          18233
+        ],
+        [
+          1798779637,
+          18233
+        ],
+        [
+          1798779680,
+          18535
+        ],
+        [
+          1798779697,
+          18703
+        ],
+        [
+          1798779741,
+          19490
+        ],
+        [
+          1798779757,
+          19490
+        ],
+        [
+          1798779801,
+          19803
+        ],
+        [
+          1798779818,
+          19803
+        ],
+        [
+          1798779878,
+          20128
+        ],
+        [
+          1798779938,
+          20490
+        ],
+        [
+          1798779999,
+          20739
+        ],
+        [
+          1798780059,
+          20901
+        ],
+        [
+          1798780119,
+          21334
+        ],
+        [
+          1798780179,
+          21687
+        ],
+        [
+          1798780240,
+          22015
+        ],
+        [
+          1798780300,
+          22975
+        ],
+        [
+          1798780360,
+          24875
+        ],
+        [
+          1798780421,
+          26248
+        ],
+        [
+          1798780481,
+          26847
+        ],
+        [
+          1798780541,
+          27055
+        ],
+        [
+          1798780602,
+          27376
+        ],
+        [
+          1798780662,
+          27789
+        ],
+        [
+          1798780722,
+          29193
+        ],
+        [
+          1798780783,
+          29743
+        ],
+        [
+          1798780843,
+          30775
+        ],
+        [
+          1798780903,
+          31634
+        ],
+        [
+          1798780963,
+          31783
+        ],
+        [
+          1798781024,
+          32152
+        ],
+        [
+          1798781084,
+          32321
+        ],
+        [
+          1798781144,
+          32813
+        ],
+        [
+          1798781204,
+          32912
+        ],
+        [
+          1798781265,
+          33147
+        ],
+        [
+          1798781325,
+          33327
+        ],
+        [
+          1798781385,
+          33538
+        ],
+        [
+          1798781445,
+          33701
+        ],
+        [
+          1798781506,
+          34067
+        ],
+        [
+          1798781566,
+          34842
+        ],
+        [
+          1798781626,
+          35709
+        ],
+        [
+          1798781687,
+          36004
+        ],
+        [
+          1798781733,
+          36388
+        ],
+        [
+          1798781747,
+          36388
+        ],
+        [
+          1798781807,
+          37046
+        ],
+        [
+          1798781868,
+          37998
+        ],
+        [
+          1798781928,
+          38334
+        ],
+        [
+          1798781988,
+          38609
         ],
         [
           1798782048,
-          1820
+          38767
         ],
         [
           1798782109,
-          1866
+          38988
         ],
         [
           1798782169,
-          2089
+          39077
         ],
         [
           1798782229,
-          2371
+          39101
         ],
         [
           1798782290,
-          2715
+          39347
         ],
         [
           1798782350,
-          3163
+          40355
         ],
         [
           1798782424,
-          3453
+          40580
         ],
         [
           1798782484,
-          3714
+          41821
         ],
         [
           1798782545,
-          4445
+          42304
         ],
         [
           1798782618,
-          5076
+          42643
         ],
         [
           1798782679,
-          5371
+          42705
         ],
         [
           1798782739,
-          5774
+          43272
         ],
         [
           1798782799,
-          6046
+          44444
         ],
         [
           1798782860,
-          6393
+          46189
         ],
         [
           1798782920,
-          6646
+          46913
         ],
         [
           1798782980,
-          6706
+          46990
         ],
         [
           1798783041,
-          6805
+          48279
         ],
         [
           1798783101,
-          6814
+          48486
         ],
         [
-          1798783161,
-          6842
-        ],
-        [
-          1798783221,
-          6871
-        ],
-        [
-          1798783282,
-          6899
-        ],
-        [
-          1798783342,
-          6900
-        ],
-        [
-          1798783402,
-          6908
-        ],
-        [
-          1798783463,
-          6914
-        ],
-        [
-          1798783555,
-          6913
-        ],
-        [
-          1798783615,
-          6911
-        ],
-        [
-          1798783675,
-          6938
-        ],
-        [
-          1798783796,
-          7337
-        ],
-        [
-          1798784007,
-          8739
-        ],
-        [
-          1798784067,
-          9347
-        ],
-        [
-          1798784127,
-          9477
-        ],
-        [
-          1798784188,
-          9727
-        ],
-        [
-          1798784248,
-          10194
-        ],
-        [
-          1798784309,
-          10309
-        ],
-        [
-          1798784369,
-          11229
-        ],
-        [
-          1798784429,
-          11441
-        ],
-        [
-          1798784490,
-          11592
-        ],
-        [
-          1798784550,
-          12196
-        ],
-        [
-          1798784610,
-          12351
-        ],
-        [
-          1798784670,
-          12534
-        ],
-        [
-          1798784731,
-          12703
-        ],
-        [
-          1798784791,
-          12836
-        ],
-        [
-          1798784852,
-          12984
-        ],
-        [
-          1798784912,
-          13136
-        ],
-        [
-          1798784972,
-          13268
-        ]
-      ]
-    },
-    "J4xJFwttqUPnJvsYTVkhiUKsueL1rNbNVxa3objApump": {
-      "symbol": "SIP",
-      "created_ts": 1798783305.0,
-      "created_src": "Jupiter firstPool.createdAt",
-      "m": [
-        [
-          1798783582,
-          952
-        ],
-        [
-          1798783642,
-          1040
-        ],
-        [
-          1798783702,
-          1072
-        ],
-        [
-          1798783763,
-          1052
-        ],
-        [
-          1798783855,
-          1039
-        ],
-        [
-          1798783915,
-          1043
-        ],
-        [
-          1798783975,
-          1044
-        ],
-        [
-          1798784096,
-          1065
-        ],
-        [
-          1798784307,
-          1059
-        ],
-        [
-          1798784367,
-          1059
-        ],
-        [
-          1798784427,
-          1057
-        ],
-        [
-          1798784488,
-          1052
-        ],
-        [
-          1798784548,
-          1090
-        ],
-        [
-          1798784609,
-          1090
-        ],
-        [
-          1798784669,
-          1088
-        ],
-        [
-          1798784729,
-          1087
-        ],
-        [
-          1798784790,
-          1082
-        ],
-        [
-          1798784850,
-          1080
-        ],
-        [
-          1798784910,
-          1076
-        ],
-        [
-          1798784970,
-          1075
-        ],
-        [
-          1798785031,
-          1074
-        ],
-        [
-          1798785091,
-          1070
-        ],
-        [
-          1798785152,
-          1071
-        ],
-        [
-          1798785212,
-          1068
-        ],
-        [
-          1798785272,
-          1065
-        ]
-      ],
-      "d": [
-        [
-          1798783305,
-          90
-        ],
-        [
-          1798783342,
-          260
-        ],
-        [
-          1798783402,
-          430
-        ],
-        [
-          1798783463,
-          582
-        ],
-        [
-          1798783555,
-          865
-        ],
-        [
-          1798783615,
-          1019
-        ],
-        [
-          1798783675,
-          1079
-        ],
-        [
-          1798783796,
-          1042
-        ],
-        [
-          1798784007,
-          1051
-        ],
-        [
-          1798784067,
-          1067
-        ],
-        [
-          1798784127,
-          1063
-        ],
-        [
-          1798784188,
-          1064
-        ],
-        [
-          1798784248,
-          1061
-        ],
-        [
-          1798784309,
-          1057
-        ],
-        [
-          1798784369,
-          1059
-        ],
-        [
-          1798784429,
-          1056
-        ],
-        [
-          1798784490,
-          1051
-        ],
-        [
-          1798784550,
-          1092
-        ],
-        [
-          1798784610,
-          1090
-        ],
-        [
-          1798784670,
-          1088
-        ],
-        [
-          1798784731,
-          1088
-        ],
-        [
-          1798784791,
-          1083
-        ],
-        [
-          1798784852,
-          1082
-        ],
-        [
-          1798784912,
-          1076
-        ],
-        [
-          1798784972,
-          1074
-        ]
-      ]
-    },
-    "CVVfXnYcXEZs8uY8t7XrAtrDfcWK6y4CqtNb971FWXVE": {
-      "symbol": "HERPES",
-      "created_ts": 1798784385.0,
-      "created_src": "Jupiter firstPool.createdAt",
-      "m": [
-        [
-          1798784548,
-          828
-        ],
-        [
-          1798784609,
-          968
-        ],
-        [
-          1798784669,
-          1072
-        ],
-        [
-          1798784729,
-          1286
-        ],
-        [
-          1798784790,
-          1639
-        ],
-        [
-          1798784850,
-          1834
-        ],
-        [
-          1798784910,
-          1979
-        ],
-        [
-          1798784970,
-          2129
-        ],
-        [
-          1798785031,
-          2238
-        ],
-        [
-          1798785091,
-          2396
-        ],
-        [
-          1798785152,
-          2499
-        ],
-        [
-          1798785212,
-          2621
-        ],
-        [
-          1798785272,
-          2699
-        ]
-      ],
-      "d": [
-        [
-          1798784385,
-          35
-        ],
-        [
-          1798784429,
-          191
-        ],
-        [
-          1798784490,
-          527
-        ],
-        [
-          1798784550,
-          838
-        ],
-        [
-          1798784610,
-          971
-        ],
-        [
-          1798784670,
-          1076
-        ],
-        [
-          1798784731,
-          1284
-        ],
-        [
-          1798784791,
-          1640
-        ],
-        [
-          1798784852,
-          1839
-        ],
-        [
-          1798784912,
-          1979
-        ],
-        [
-          1798784972,
-          2129
-        ]
-      ]
-    },
-    "pnyH8KtEKn77tKzciuAUEzsKiMDUEzWxsf1Do47pump": {
-      "symbol": "LASTSTOP",
-      "created_ts": 1798784663.0,
-      "created_src": "Jupiter firstPool.createdAt",
-      "m": [
-        [
-          1798784790,
-          171
-        ],
-        [
-          1798784850,
-          162
-        ],
-        [
-          1798784910,
-          158
-        ],
-        [
-          1798784970,
-          150
-        ],
-        [
-          1798785031,
-          150
-        ],
-        [
-          1798785091,
-          145
-        ],
-        [
-          1798785152,
-          140
-        ],
-        [
-          1798785212,
-          139
-        ],
-        [
-          1798785272,
-          138
-        ]
-      ],
-      "d": [
-        [
-          1798784663,
-          17
-        ],
-        [
-          1798784670,
-          17
-        ],
-        [
-          1798784731,
-          17
-        ],
-        [
-          1798784791,
-          167
-        ],
-        [
-          1798784852,
-          162
-        ],
-        [
-          1798784912,
-          160
-        ],
-        [
-          1798784972,
-          153
+          1798785033,
+          61544
         ]
       ]
     }
